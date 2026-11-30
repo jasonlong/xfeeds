@@ -13,6 +13,22 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>Earendil is of the view that AI is the tool, you are the decision maker. The tools can</title>
+      <link>https://x.com/pidotdev/status/2127361270810599850</link>
+      <guid isPermaLink="true">https://x.com/pidotdev/status/2127361270810599850</guid>
+      <pubDate>Mon, 30 Nov 2026 11:17:06 GMT</pubDate>
+      <author>@pidotdev</author>
+      <description><![CDATA[<p>Earendil is of the view that AI is the tool, you are the decision maker. The tools can be incredibly capable, supermalleable, and worn to fit your hand... but you wield the hammer, the hammer does not wield you. People of Pi know.</p>]]></description>
+    </item>
+    <item>
+      <title>what makes https://exe.dev so special?</title>
+      <link>https://x.com/pidotdev/status/2127319554640707697</link>
+      <guid isPermaLink="true">https://x.com/pidotdev/status/2127319554640707697</guid>
+      <pubDate>Mon, 30 Nov 2026 08:31:20 GMT</pubDate>
+      <author>@pidotdev</author>
+      <description><![CDATA[<p>what makes https://exe.dev so special?</p>]]></description>
+    </item>
+    <item>
       <title>Keep Pi yours. Let Radius help</title>
       <link>https://x.com/pidotdev/status/2126332592572010840</link>
       <guid isPermaLink="true">https://x.com/pidotdev/status/2126332592572010840</guid>
@@ -90,7 +106,7 @@
       <guid isPermaLink="true">https://x.com/pidotdev/status/2118661763201655075</guid>
       <pubDate>Fri, 06 Nov 2026 11:08:21 GMT</pubDate>
       <author>@pidotdev</author>
-      <description><![CDATA[<p>Thanks @joelniklaus for burning this compute for all of us and sharing the learnings openly. Cost per task is a critical metric for our team so your results make us feel warm and fuzzy</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2118373780292874240/img/XlN2NzAPDJpW299Q.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Thanks @joelniklaus for burning this compute for all of us and sharing the learnings openly. Cost per task is a critical metric for our team so your results make us feel warm and fuzzy</p>]]></description>
     </item>
     <item>
       <title>What have you built so far with Pi Durable? How can we make the experience of building with</title>
@@ -795,22 +811,6 @@
       <pubDate>Sat, 22 Aug 2026 11:30:00 GMT</pubDate>
       <author>@pidotdev</author>
       <description><![CDATA[<p>ICYMI, pi-transcribe is our official package for local speech-to-text dictation in Pi <br><br>Once you install it:<br>- type /transcribe <br>- select a local model and language <br>- run CTRL + ALT + Z to start or stop dictation<br><br>Are you a typer or a talker?</p><p><img src="https://pbs.twimg.com/media/HQUGM8qWMAASC-P?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Other findings from the paper include: - agents couldn’t be trusted to not use MCP even if prompted</title>
-      <link>https://x.com/pidotdev/status/2090763464553750924</link>
-      <guid isPermaLink="true">https://x.com/pidotdev/status/2090763464553750924</guid>
-      <pubDate>Fri, 21 Aug 2026 11:30:29 GMT</pubDate>
-      <author>@pidotdev</author>
-      <description><![CDATA[<p>Other findings from the paper include:<br><br>- agents couldn’t be trusted to not use MCP even if prompted not to. Only removing the option fixed this<br><br>- for well-specified, repeatable tasks a small harness is better than a larger general purpose one<br><br>https://arxiv.org/pdf/2608.08654</p>]]></description>
-    </item>
-    <item>
-      <title>This week we read research from a team of academics that ran a software task across 7 agents</title>
-      <link>https://x.com/pidotdev/status/2090763462217551976</link>
-      <guid isPermaLink="true">https://x.com/pidotdev/status/2090763462217551976</guid>
-      <pubDate>Fri, 21 Aug 2026 11:30:28 GMT</pubDate>
-      <author>@pidotdev</author>
-      <description><![CDATA[<p>This week we read research from a team of academics that ran a software task across 7 agents and 5 models. <br><br>They found that in domains with a mature CLI ecosystem, agents without MCP baked in completed the task just as reliably and were 5-28x cheaper. <br><br>Full arXiv paper below</p><p><img src="https://pbs.twimg.com/media/HQPbDPJWMAAV8CF?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
