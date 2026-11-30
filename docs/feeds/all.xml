@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>me trying to make small talk at the club</title>
+      <link>https://x.com/almonk/status/2127537878083194937</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2127537878083194937</guid>
+      <pubDate>Mon, 30 Nov 2026 22:58:52 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p>me trying to make small talk at the club</p>]]></description>
+    </item>
+    <item>
       <title>Gutted that Rex now automatically restores running processes on launch and I can’t give out these hats anymore</title>
       <link>https://x.com/almonk/status/2127518480924922113</link>
       <guid isPermaLink="true">https://x.com/almonk/status/2127518480924922113</guid>
@@ -61,6 +69,14 @@
       <pubDate>Mon, 30 Nov 2026 15:31:34 GMT</pubDate>
       <author>@avstorm</author>
       <description><![CDATA[<p>Apple Music Replay ’26 launches a redesigned highlight reel and a new all‑time view of users’ listening.</p><p><img src="https://pbs.twimg.com/media/HYYiAHJWUAAtxH-?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
+      <title>Apple has updated the (RED) page</title>
+      <link>https://x.com/avstorm/status/2127420476431516140</link>
+      <guid isPermaLink="true">https://x.com/avstorm/status/2127420476431516140</guid>
+      <pubDate>Mon, 30 Nov 2026 15:12:21 GMT</pubDate>
+      <author>@avstorm</author>
+      <description><![CDATA[<p>Apple has updated the (RED) page</p>]]></description>
     </item>
     <item>
       <title>Here are the other ways we&apos;re using the tldraw MCP:</title>
@@ -316,7 +332,7 @@
       <guid isPermaLink="true">https://x.com/avstorm/status/2126246848830824730</guid>
       <pubDate>Fri, 27 Nov 2026 09:28:47 GMT</pubDate>
       <author>@avstorm</author>
-      <description><![CDATA[<p>Apple’s new iPhone commercials</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246363381825536/img/P9_RH__D4fq0pFQk.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246374811316225/img/i2BDgtPol36uABBV.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246389449367552/img/gEt8EoI7xNFdtn_E.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Apple’s new iPhone commercials</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246374811316225/img/i2BDgtPol36uABBV.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246389449367552/img/gEt8EoI7xNFdtn_E.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Edit: third</title>
@@ -364,7 +380,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2126032449582813307</guid>
       <pubDate>Thu, 26 Nov 2026 19:16:50 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126030160692391936/img/pEzXLPmn24EKevBX.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</p>]]></description>
     </item>
     <item>
       <title>Vidsy estimated that building a canvas themselves would have taken “90 million years”. With tldraw, they were able</title>
@@ -588,7 +604,7 @@
       <guid isPermaLink="true">https://x.com/avstorm/status/2125578194548117828</guid>
       <pubDate>Wed, 25 Nov 2026 13:11:47 GMT</pubDate>
       <author>@avstorm</author>
-      <description><![CDATA[<p>Peek has landed in Dia.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125577643210805248/img/uplt9gG72brE8Zgs.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HX-Rm7SXkAABaaM?format=jpg&amp;name=small" alt=""></p>]]></description>
+      <description><![CDATA[<p>Peek has landed in Dia.</p><p><img src="https://pbs.twimg.com/media/HX-Rm7SXkAABaaM?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
     <item>
       <title>We pulled all our telemetry data on @theo. Disappointed. Not enough usage</title>
@@ -636,7 +652,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2125302716000084235</guid>
       <pubDate>Tue, 24 Nov 2026 18:57:08 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>You can now use ⌘K to search on https://tldraw.com.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125302686140784640/img/q62ztKdfftEvJyqQ.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>You can now use ⌘K to search on https://tldraw.com.</p>]]></description>
     </item>
     <item>
       <title>libghostty-vt 1.0.2 released: correct widths for skin tone emoji, insert/delete line (IL/DL) fixes, up to 1.8x faster scrolling</title>
@@ -860,7 +876,7 @@
       <guid isPermaLink="true">https://x.com/ryolu_/status/2124473853858725907</guid>
       <pubDate>Sun, 22 Nov 2026 12:03:32 GMT</pubDate>
       <author>@ryolu_</author>
-      <description><![CDATA[<p>ryOS Karaoke, native on iOS, almost one-shotted with @airbuild<br><br>half fold the iPhone Duo and it&apos;s a tiny karaoke machine 🎤</p>]]></description>
+      <description><![CDATA[<p>ryOS Karaoke, native on iOS, almost one-shotted with @airbuild<br><br>half fold the iPhone Duo and it&apos;s a tiny karaoke machine 🎤</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2124473775895056384/img/gUMD23yqrd8IQ_pz.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>new in helium&apos;s latest update: persistent pins, something arc refugees will enjoy pinned tabs now sync across all</title>
@@ -1164,7 +1180,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2123167959686496690</guid>
       <pubDate>Wed, 18 Nov 2026 21:34:22 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex has really powerful Lua scripting that our beta group has been using to huge effect. We expanded it today with `rex.ui`: a way to build automations that require user interaction. <br><br>The way this works with multiple clients: the choice pops up on all attached clients. The first</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123043561985765377/img/ExjNTsFbWc870vHz.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Rex has really powerful Lua scripting that our beta group has been using to huge effect. We expanded it today with `rex.ui`: a way to build automations that require user interaction. <br><br>The way this works with multiple clients: the choice pops up on all attached clients. The first</p>]]></description>
     </item>
     <item>
       <title>as an aside I built the slides here in @paper with Claude in about 7 minutes. i fucking</title>
@@ -1236,7 +1252,7 @@
       <guid isPermaLink="true">https://x.com/avstorm/status/2123057619715977440</guid>
       <pubDate>Wed, 18 Nov 2026 14:15:55 GMT</pubDate>
       <author>@avstorm</author>
-      <description><![CDATA[<p>Meet the 2026 App Store Award finalists<br><br>https://apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists…</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123057517500518400/img/owrmkVtKX-rOfZLU.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Meet the 2026 App Store Award finalists<br><br>https://apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists…</p>]]></description>
     </item>
     <item>
       <title>this is also my ad for @paper i guess</title>
@@ -1564,7 +1580,7 @@
       <guid isPermaLink="true">https://x.com/avstorm/status/2122408441700556884</guid>
       <pubDate>Mon, 16 Nov 2026 19:16:19 GMT</pubDate>
       <author>@avstorm</author>
-      <description><![CDATA[<p>New iPhone Duo Face Recognition animations in iOS 27.3 Beta 2.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2122406998423597056/img/PRWewdePSpFYaU0G.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>New iPhone Duo Face Recognition animations in iOS 27.3 Beta 2.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2122406991586897920/img/HjAy-WSy06dqAauE.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2122406998423597056/img/PRWewdePSpFYaU0G.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Good morning! Today @paper launches Remote MCP This may change the industry forever. Use Paper anywhere you work:</title>
@@ -1589,22 +1605,6 @@
       <pubDate>Mon, 16 Nov 2026 18:16:52 GMT</pubDate>
       <author>@almonk</author>
       <description><![CDATA[<p>six months of @superlogical this month</p><p><img src="https://pbs.twimg.com/media/HXRBVQhXoAAatwt?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>We&apos;re in New York today and tomorrow for @thejsnation, @AICodingSummit , and @ReactSummit! Come join us in the</title>
-      <link>https://x.com/tldraw/status/2122378125715907025</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2122378125715907025</guid>
-      <pubDate>Mon, 16 Nov 2026 17:15:51 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p>We&apos;re in New York today and tomorrow for @thejsnation, @AICodingSummit , and @ReactSummit! Come join us in the expo hall to see humans and agents in action on the canvas and snag some new, rare tldraw gear.</p><p><img src="https://pbs.twimg.com/media/HXQzpRhXkAAAlfd?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Fun fact: rooms in Japanese rental listings are measured in jō, a unit based on tatami mats. Canary</title>
-      <link>https://x.com/tldraw/status/2122373382121660824</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2122373382121660824</guid>
-      <pubDate>Mon, 16 Nov 2026 16:57:00 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p>Fun fact: rooms in Japanese rental listings are measured in jō, a unit based on tatami mats.<br><br>Canary Inc.&apos;s floor plan editor calculates it automatically for every room. Here’s how they built it on the tldraw SDK:</p>]]></description>
     </item>
   </channel>
 </rss>
