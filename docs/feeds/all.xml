@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>We just published UI SDK for @angular with 50+ components. Try it and tell us what you think.</title>
+      <link>https://x.com/shadcn/status/2127503397582684536</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2127503397582684536</guid>
+      <pubDate>Mon, 30 Nov 2026 20:41:51 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>We just published UI SDK for @angular with 50+ components.<br><br>Try it and tell us what you think.</p>]]></description>
+    </item>
+    <item>
       <title>the ultimate compliment ♥️</title>
       <link>https://x.com/AREdotNA/status/2127453118308728999</link>
       <guid isPermaLink="true">https://x.com/AREdotNA/status/2127453118308728999</guid>
@@ -348,7 +356,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2126032449582813307</guid>
       <pubDate>Thu, 26 Nov 2026 19:16:50 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</p>]]></description>
+      <description><![CDATA[<p>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126030160692391936/img/pEzXLPmn24EKevBX.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Vidsy estimated that building a canvas themselves would have taken “90 million years”. With tldraw, they were able</title>
@@ -452,7 +460,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2125840476817269029</guid>
       <pubDate>Thu, 26 Nov 2026 06:34:00 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>oh in @uisdk you can make any popup responsive by using the presentation=auto prop. Popover on desktop and sheet on mobile.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125840302413852672/img/kHYTe0cQNfS3SXXo.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>oh in @uisdk you can make any popup responsive by using the presentation=auto prop. Popover on desktop and sheet on mobile.</p>]]></description>
     </item>
     <item>
       <title>I asked Claude to populate a Civilization-style game map with real data from the US. Opus 5.5 downloaded</title>
@@ -532,7 +540,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2125650883761332700</guid>
       <pubDate>Wed, 25 Nov 2026 18:00:38 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>Why do we need agent-first UI or why agents still need UI?<br><br>Handing an agent a task and waiting works for a lot of things. But some work you want to see, and do together. Like tweaking a design, trying fonts until one feels right, or filling out a form and fixing one field before</p>]]></description>
+      <description><![CDATA[<p>Why do we need agent-first UI or why agents still need UI?<br><br>Handing an agent a task and waiting works for a lot of things. But some work you want to see, and do together. Like tweaking a design, trying fonts until one feels right, or filling out a form and fixing one field before</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125648567733821440/img/LP3mnV_cRaM6f41h.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>name is 實實 shíshí means truth also a pun on 寶寶</title>
@@ -1597,14 +1605,6 @@
       <pubDate>Mon, 16 Nov 2026 15:55:00 GMT</pubDate>
       <author>@almonk</author>
       <description><![CDATA[<p>some playful new floating windows features in Rex</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2122357721227784193/img/0bqtUw1QlIm50vcS.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>learn to be like pidalf, learn to be durable</title>
-      <link>https://x.com/pidotdev/status/2122344982053085308</link>
-      <guid isPermaLink="true">https://x.com/pidotdev/status/2122344982053085308</guid>
-      <pubDate>Mon, 16 Nov 2026 15:04:09 GMT</pubDate>
-      <author>@pidotdev</author>
-      <description><![CDATA[<p>learn to be like pidalf, learn to be durable</p>]]></description>
     </item>
   </channel>
 </rss>

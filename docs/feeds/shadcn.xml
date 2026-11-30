@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>We just published UI SDK for @angular with 50+ components. Try it and tell us what you think.</title>
+      <link>https://x.com/shadcn/status/2127503397582684536</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2127503397582684536</guid>
+      <pubDate>Mon, 30 Nov 2026 20:41:51 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>We just published UI SDK for @angular with 50+ components.<br><br>Try it and tell us what you think.</p>]]></description>
+    </item>
+    <item>
       <title>I&apos;d say I&apos;m at ~90% voice now and I just started earlier this year.</title>
       <link>https://x.com/shadcn/status/2126574535583687153</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2126574535583687153</guid>
@@ -66,7 +74,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2126032449582813307</guid>
       <pubDate>Thu, 26 Nov 2026 19:16:50 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</p>]]></description>
+      <description><![CDATA[<p>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126030160692391936/img/pEzXLPmn24EKevBX.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>`cn` is now 100M downloads per month. thank you.</title>
@@ -82,7 +90,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2125840476817269029</guid>
       <pubDate>Thu, 26 Nov 2026 06:34:00 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>oh in @uisdk you can make any popup responsive by using the presentation=auto prop. Popover on desktop and sheet on mobile.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125840302413852672/img/kHYTe0cQNfS3SXXo.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>oh in @uisdk you can make any popup responsive by using the presentation=auto prop. Popover on desktop and sheet on mobile.</p>]]></description>
     </item>
     <item>
       <title>Time to watch Project Hail Mary again.</title>
@@ -98,7 +106,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2125650883761332700</guid>
       <pubDate>Wed, 25 Nov 2026 18:00:38 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>Why do we need agent-first UI or why agents still need UI?<br><br>Handing an agent a task and waiting works for a lot of things. But some work you want to see, and do together. Like tweaking a design, trying fonts until one feels right, or filling out a form and fixing one field before</p>]]></description>
+      <description><![CDATA[<p>Why do we need agent-first UI or why agents still need UI?<br><br>Handing an agent a task and waiting works for a lot of things. But some work you want to see, and do together. Like tweaking a design, trying fonts until one feels right, or filling out a form and fixing one field before</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125648567733821440/img/LP3mnV_cRaM6f41h.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>You need both. MCP and WebMCP. Not all work happens in the backend or via API. I&apos;ll explain.</title>
@@ -803,14 +811,6 @@
       <pubDate>Sun, 11 Oct 2026 06:25:07 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>Abstractions</p>]]></description>
-    </item>
-    <item>
-      <title>Most of what I do in Claude Code now are in Projects.</title>
-      <link>https://x.com/shadcn/status/2108804948750393689</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2108804948750393689</guid>
-      <pubDate>Sat, 10 Oct 2026 06:20:54 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>Most of what I do in Claude Code now are in Projects.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2108616285760499712/img/ESduThxQJik4m9hs.jpg" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
