@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>Gutted that Rex now automatically restores running processes on launch and I can’t give out these hats anymore</title>
+      <link>https://x.com/almonk/status/2127518480924922113</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2127518480924922113</guid>
+      <pubDate>Mon, 30 Nov 2026 21:41:47 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p>Gutted that Rex now automatically restores running processes on launch and I can’t give out these hats anymore</p><p><img src="https://pbs.twimg.com/media/HYZ2x76XYAAec2Y?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>We just published UI SDK for @angular with 50+ components. Try it and tell us what you think.</title>
       <link>https://x.com/shadcn/status/2127503397582684536</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2127503397582684536</guid>
@@ -452,7 +460,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2125858278999761161</guid>
       <pubDate>Thu, 26 Nov 2026 07:44:44 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>OSC7577 is our new, open protocol that allows any app to tell the runtime (Rex, in our case) how to safely restart it. This has already been excellent, not just for agent TUIs, but also web servers, and personal apps.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125712417690910720/img/FXS_6AaTz9bpqGBV.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>OSC7577 is our new, open protocol that allows any app to tell the runtime (Rex, in our case) how to safely restart it. This has already been excellent, not just for agent TUIs, but also web servers, and personal apps.</p>]]></description>
     </item>
     <item>
       <title>oh in @uisdk you can make any popup responsive by using the presentation=auto prop. Popover on desktop and</title>
@@ -628,7 +636,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2125302716000084235</guid>
       <pubDate>Tue, 24 Nov 2026 18:57:08 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>You can now use ⌘K to search on https://tldraw.com.</p>]]></description>
+      <description><![CDATA[<p>You can now use ⌘K to search on https://tldraw.com.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125302686140784640/img/q62ztKdfftEvJyqQ.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>libghostty-vt 1.0.2 released: correct widths for skin tone emoji, insert/delete line (IL/DL) fixes, up to 1.8x faster scrolling</title>
@@ -644,7 +652,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2125294789298188324</guid>
       <pubDate>Tue, 24 Nov 2026 18:25:38 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>The Rex integration for terminal browser is really good. Point at an element, and the browser sends the Rex pane agent useful context for your next change.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ?format=jpg&amp;name=240x240" alt=""></p>]]></description>
+      <description><![CDATA[<p>The Rex integration for terminal browser is really good. Point at an element, and the browser sends the Rex pane agent useful context for your next change.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125294588902453248/img/tqPrNW2q0HQ-qjWx.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ?format=jpg&amp;name=240x240" alt=""></p>]]></description>
     </item>
     <item>
       <title>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted</title>
@@ -852,7 +860,7 @@
       <guid isPermaLink="true">https://x.com/ryolu_/status/2124473853858725907</guid>
       <pubDate>Sun, 22 Nov 2026 12:03:32 GMT</pubDate>
       <author>@ryolu_</author>
-      <description><![CDATA[<p>ryOS Karaoke, native on iOS, almost one-shotted with @airbuild<br><br>half fold the iPhone Duo and it&apos;s a tiny karaoke machine 🎤</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2124473775895056384/img/gUMD23yqrd8IQ_pz.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>ryOS Karaoke, native on iOS, almost one-shotted with @airbuild<br><br>half fold the iPhone Duo and it&apos;s a tiny karaoke machine 🎤</p>]]></description>
     </item>
     <item>
       <title>new in helium&apos;s latest update: persistent pins, something arc refugees will enjoy pinned tabs now sync across all</title>
@@ -1597,14 +1605,6 @@
       <pubDate>Mon, 16 Nov 2026 16:57:00 GMT</pubDate>
       <author>@tldraw</author>
       <description><![CDATA[<p>Fun fact: rooms in Japanese rental listings are measured in jō, a unit based on tatami mats.<br><br>Canary Inc.&apos;s floor plan editor calculates it automatically for every room. Here’s how they built it on the tldraw SDK:</p>]]></description>
-    </item>
-    <item>
-      <title>some playful new floating windows features in Rex</title>
-      <link>https://x.com/almonk/status/2122357779365089661</link>
-      <guid isPermaLink="true">https://x.com/almonk/status/2122357779365089661</guid>
-      <pubDate>Mon, 16 Nov 2026 15:55:00 GMT</pubDate>
-      <author>@almonk</author>
-      <description><![CDATA[<p>some playful new floating windows features in Rex</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2122357721227784193/img/0bqtUw1QlIm50vcS.jpg" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>

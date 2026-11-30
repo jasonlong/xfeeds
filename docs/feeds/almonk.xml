@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>Gutted that Rex now automatically restores running processes on launch and I can’t give out these hats anymore</title>
+      <link>https://x.com/almonk/status/2127518480924922113</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2127518480924922113</guid>
+      <pubDate>Mon, 30 Nov 2026 21:41:47 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p>Gutted that Rex now automatically restores running processes on launch and I can’t give out these hats anymore</p><p><img src="https://pbs.twimg.com/media/HYZ2x76XYAAec2Y?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>damn wait maybe we’re hot and crazy</title>
       <link>https://x.com/almonk/status/2127070401821880756</link>
       <guid isPermaLink="true">https://x.com/almonk/status/2127070401821880756</guid>
@@ -74,7 +82,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2125858278999761161</guid>
       <pubDate>Thu, 26 Nov 2026 07:44:44 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>OSC7577 is our new, open protocol that allows any app to tell the runtime (Rex, in our case) how to safely restart it. This has already been excellent, not just for agent TUIs, but also web servers, and personal apps.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125712417690910720/img/FXS_6AaTz9bpqGBV.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>OSC7577 is our new, open protocol that allows any app to tell the runtime (Rex, in our case) how to safely restart it. This has already been excellent, not just for agent TUIs, but also web servers, and personal apps.</p>]]></description>
     </item>
     <item>
       <title>The Rex integration for terminal browser is really good. Point at an element, and the browser sends the</title>
@@ -82,7 +90,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2125294789298188324</guid>
       <pubDate>Tue, 24 Nov 2026 18:25:38 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>The Rex integration for terminal browser is really good. Point at an element, and the browser sends the Rex pane agent useful context for your next change.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ?format=jpg&amp;name=240x240" alt=""></p>]]></description>
+      <description><![CDATA[<p>The Rex integration for terminal browser is really good. Point at an element, and the browser sends the Rex pane agent useful context for your next change.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125294588902453248/img/tqPrNW2q0HQ-qjWx.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ?format=jpg&amp;name=240x240" alt=""></p>]]></description>
     </item>
     <item>
       <title>we spent a little while figuring out how we could do migrations from various products during onboarding for</title>
@@ -803,14 +811,6 @@
       <pubDate>Tue, 22 Sep 2026 22:14:01 GMT</pubDate>
       <author>@almonk</author>
       <description><![CDATA[<p>people kept asking where the yeti is… I got some devastating news</p><p><img src="https://pbs.twimg.com/media/HS2odaLXcAAe4xG?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2102443748131323904/img/nmSmFXblbOsPd71y?format=jpg&amp;name=240x240" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>spent some tokens bringing ski free to 2026</title>
-      <link>https://x.com/almonk/status/2102444573016699297</link>
-      <guid isPermaLink="true">https://x.com/almonk/status/2102444573016699297</guid>
-      <pubDate>Tue, 22 Sep 2026 17:07:02 GMT</pubDate>
-      <author>@almonk</author>
-      <description><![CDATA[<p>spent some tokens bringing ski free to 2026</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2102443748131323904/img/nmSmFXblbOsPd71y.jpg" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
