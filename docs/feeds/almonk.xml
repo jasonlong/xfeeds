@@ -13,6 +13,22 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>The death of the Cursor brand is none of my business but I do think it was the</title>
+      <link>https://x.com/almonk/status/2127820146417000560</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2127820146417000560</guid>
+      <pubDate>Tue, 01 Dec 2026 17:40:30 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p>The death of the Cursor brand is none of my business but I do think it was the perfect brand name for the era of computing we&apos;re in, and it prompted me to write this.</p>]]></description>
+    </item>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/almonk/status/2127819526259490891</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2127819526259490891</guid>
+      <pubDate>Tue, 01 Dec 2026 17:38:02 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p></p>]]></description>
+    </item>
+    <item>
       <title>me trying to make small talk at the club</title>
       <link>https://x.com/almonk/status/2127537878083194937</link>
       <guid isPermaLink="true">https://x.com/almonk/status/2127537878083194937</guid>
@@ -90,7 +106,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2125858278999761161</guid>
       <pubDate>Thu, 26 Nov 2026 07:44:44 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>OSC7577 is our new, open protocol that allows any app to tell the runtime (Rex, in our case) how to safely restart it. This has already been excellent, not just for agent TUIs, but also web servers, and personal apps.</p>]]></description>
+      <description><![CDATA[<p>OSC7577 is our new, open protocol that allows any app to tell the runtime (Rex, in our case) how to safely restart it. This has already been excellent, not just for agent TUIs, but also web servers, and personal apps.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125712417690910720/img/FXS_6AaTz9bpqGBV.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>The Rex integration for terminal browser is really good. Point at an element, and the browser sends the</title>
@@ -98,7 +114,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2125294789298188324</guid>
       <pubDate>Tue, 24 Nov 2026 18:25:38 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>The Rex integration for terminal browser is really good. Point at an element, and the browser sends the Rex pane agent useful context for your next change.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125294588902453248/img/tqPrNW2q0HQ-qjWx.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ?format=jpg&amp;name=240x240" alt=""></p>]]></description>
+      <description><![CDATA[<p>The Rex integration for terminal browser is really good. Point at an element, and the browser sends the Rex pane agent useful context for your next change.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ?format=jpg&amp;name=240x240" alt=""></p>]]></description>
     </item>
     <item>
       <title>we spent a little while figuring out how we could do migrations from various products during onboarding for</title>
@@ -795,22 +811,6 @@
       <pubDate>Fri, 25 Sep 2026 19:50:40 GMT</pubDate>
       <author>@almonk</author>
       <description><![CDATA[<p>I love the idea of complementing the user&apos;s shell. Augmenting their experience rather than attempting to hijack it.<br><br>Our latest experiment allow you to insert a path to ✨anything, anywhere✨ with instant fuzzy matching as well as traditional path navigation. <br><br>As useful for your</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2103572772110606336/img/ESWnoc9jknwY6iox.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>cooking some nice ui today</title>
-      <link>https://x.com/almonk/status/2103178867989188985</link>
-      <guid isPermaLink="true">https://x.com/almonk/status/2103178867989188985</guid>
-      <pubDate>Thu, 24 Sep 2026 17:44:51 GMT</pubDate>
-      <author>@almonk</author>
-      <description><![CDATA[<p>cooking some nice ui today</p><p><img src="https://pbs.twimg.com/media/HS_9_SsW8AAj2Kb?format=png&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Such a nice execution of a simple idea applied to a complex problem</title>
-      <link>https://x.com/almonk/status/2102910252333379906</link>
-      <guid isPermaLink="true">https://x.com/almonk/status/2102910252333379906</guid>
-      <pubDate>Wed, 23 Sep 2026 23:57:28 GMT</pubDate>
-      <author>@almonk</author>
-      <description><![CDATA[<p>Such a nice execution of a simple idea applied to a complex problem</p>]]></description>
     </item>
   </channel>
 </rss>
