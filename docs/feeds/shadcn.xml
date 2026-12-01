@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>So long, Merge pull request button.</title>
+      <link>https://x.com/shadcn/status/2127769072855080982</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2127769072855080982</guid>
+      <pubDate>Tue, 01 Dec 2026 14:17:33 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>So long, Merge pull request button.</p><p><img src="https://pbs.twimg.com/media/HYdaoVxX0AAjCxO?format=png&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>We just published UI SDK for @angular with 50+ components. Try it and tell us what you think.</title>
       <link>https://x.com/shadcn/status/2127503397582684536</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2127503397582684536</guid>
@@ -803,14 +811,6 @@
       <pubDate>Sun, 11 Oct 2026 15:28:24 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>I still spend a LOT of time figuring out the right abstractions and interfaces (user and programming).<br><br>I recently built two components for shadcn/react. Each took weeks of UX research, experimentation, and iteration to get right.<br><br>AI hasn&apos;t accelerated this part yet, at least</p>]]></description>
-    </item>
-    <item>
-      <title>Abstractions</title>
-      <link>https://x.com/shadcn/status/2109168398005338166</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2109168398005338166</guid>
-      <pubDate>Sun, 11 Oct 2026 06:25:07 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>Abstractions</p>]]></description>
     </item>
   </channel>
 </rss>
