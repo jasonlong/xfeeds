@@ -7,12 +7,44 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>pine, new agent harness by @0xca0a, using UI SDK 🔥</title>
+      <link>https://x.com/shadcn/status/2128188094880878891</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128188094880878891</guid>
+      <pubDate>Wed, 02 Dec 2026 18:02:36 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128167142965092352/img/8gJFvqHB5cbN67lB.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
+      <title>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As</title>
+      <link>https://x.com/tldraw/status/2128186970086277237</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2128186970086277237</guid>
+      <pubDate>Wed, 02 Dec 2026 17:58:08 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As of this release, you can press Cmd+K (Ctrl+K on Windows and Linux) to open the new command palette, then start typing to search and run actions, jump to pages, or change</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128186953862623232/img/F92c71LsgAFYHdYz.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
+      <title>We’ve just released version 5.7 of the tldraw SDK. This release adds a new command palette, task lists</title>
+      <link>https://x.com/tldraw/status/2128186940445090043</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2128186940445090043</guid>
+      <pubDate>Wed, 02 Dec 2026 17:58:01 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>We’ve just released version 5.7 of the tldraw SDK. This release adds a new command palette, task lists in rich text, improved comments, and precision cropping.<br><br>Check out the blog for a full breakdown, or see the highlights below:</p>]]></description>
+    </item>
+    <item>
+      <title>can p = np wait until January please? December holidays booked. non-refundable.</title>
+      <link>https://x.com/shadcn/status/2128183265689481433</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128183265689481433</guid>
+      <pubDate>Wed, 02 Dec 2026 17:43:24 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>can p = np wait until January please? December holidays booked. non-refundable.</p>]]></description>
+    </item>
+    <item>
       <title>I remember how much code you&apos;d have to write to get something like this working properly a few</title>
       <link>https://x.com/shadcn/status/2128117452911362229</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2128117452911362229</guid>
       <pubDate>Wed, 02 Dec 2026 13:21:53 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128117249017823232/img/avQm6GnNs3iSasYz.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p>]]></description>
     </item>
     <item>
       <title>cc @z0oks</title>
@@ -36,7 +68,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128096374956949855</guid>
       <pubDate>Wed, 02 Dec 2026 11:58:08 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Screens within screens</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128096342883086336/img/AeGYL0DJGofub27W.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Screens within screens</p>]]></description>
     </item>
     <item>
       <title>I guess I&apos;m doing some kinda &quot;advent of Rex&quot; miniseries. Today: screen savers, pointless software, and why that&apos;s</title>
@@ -148,7 +180,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127809717489799458</guid>
       <pubDate>Tue, 01 Dec 2026 16:59:04 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>What does an observability tool look like when AI agents work alongside engineers?<br><br>@honeycombio built Canvas, a multiplayer AI workspace, on the tldraw SDK. Select a chart, ask an agent about it, and bindings map that selection back to the Honeycomb query behind it.<br><br>Here&apos;s how</p>]]></description>
+      <description><![CDATA[<p>What does an observability tool look like when AI agents work alongside engineers?<br><br>@honeycombio built Canvas, a multiplayer AI workspace, on the tldraw SDK. Select a chart, ask an agent about it, and bindings map that selection back to the Honeycomb query behind it.<br><br>Here&apos;s how</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127809704256790530/img/hGPuA3LKZ5SOX2JP.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>After thinking about it for four years, I&apos;ve decided to remove the canvas-colored outlines from text.</title>
@@ -156,7 +188,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127802708228702692</guid>
       <pubDate>Tue, 01 Dec 2026 16:31:12 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>After thinking about it for four years, I&apos;ve decided to remove the canvas-colored outlines from text.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127802384164261888/img/na9bcxaTDm2mEqUu.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>After thinking about it for four years, I&apos;ve decided to remove the canvas-colored outlines from text.</p>]]></description>
     </item>
     <item>
       <title>Check out some of the other ways we&apos;ve been using the tldraw MCP:</title>
@@ -196,7 +228,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127733922071249002</guid>
       <pubDate>Tue, 01 Dec 2026 11:57:53 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Poetry in motion</p><p><img src="https://pbs.twimg.com/media/HXyHnxHbAAAo0vv?format=png&amp;name=240x240" alt=""></p>]]></description>
+      <description><![CDATA[<p>Poetry in motion</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127731931466833920/img/873bM5fx9yDEPaNE.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HXyHnxHbAAAo0vv?format=png&amp;name=240x240" alt=""></p>]]></description>
     </item>
     <item>
       <title>You may think I&apos;m out of touch. You may think it&apos;s because I&apos;m 10 years behind. But it&apos;s</title>
@@ -212,7 +244,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127556477418402222</guid>
       <pubDate>Tue, 01 Dec 2026 00:12:46 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>the most interesting people on this site are doing things with tldraw</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127546396035170304/img/DK8_wVkZNfvGHeTp.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>the most interesting people on this site are doing things with tldraw</p>]]></description>
     </item>
     <item>
       <title>me trying to make small talk at the club</title>
@@ -260,7 +292,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127432736545624146</guid>
       <pubDate>Mon, 30 Nov 2026 16:01:04 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Lucia will appreciate this.</p>]]></description>
+      <description><![CDATA[<p>Lucia will appreciate this.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127416058906591234/img/XRZqVbLejlFzVaCj.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Media post</title>
@@ -444,7 +476,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2126391627321393230</guid>
       <pubDate>Fri, 27 Nov 2026 19:04:05 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>The tldraw MCP works in both directions.<br><br>Sketch a rough wireframe on the canvas, point your agent at it, and have it build it.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126391609126510592/img/WB_LJ9wJqcBgjT5Z.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>The tldraw MCP works in both directions.<br><br>Sketch a rough wireframe on the canvas, point your agent at it, and have it build it.</p>]]></description>
     </item>
     <item>
       <title>Media post</title>
@@ -540,7 +572,7 @@
       <guid isPermaLink="true">https://x.com/avstorm/status/2126246848830824730</guid>
       <pubDate>Fri, 27 Nov 2026 09:28:47 GMT</pubDate>
       <author>@avstorm</author>
-      <description><![CDATA[<p>Apple’s new iPhone commercials</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246374811316225/img/i2BDgtPol36uABBV.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246389449367552/img/gEt8EoI7xNFdtn_E.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Apple’s new iPhone commercials</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246363381825536/img/P9_RH__D4fq0pFQk.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246374811316225/img/i2BDgtPol36uABBV.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246389449367552/img/gEt8EoI7xNFdtn_E.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Edit: third</title>
@@ -1573,38 +1605,6 @@
       <pubDate>Tue, 17 Nov 2026 20:39:35 GMT</pubDate>
       <author>@tldraw</author>
       <description><![CDATA[<p>build your whiteboard app with the tldraw SDK and never waste a token implementing crops for rotated images</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2122791405978324992/img/JlqHVWrInom95AVr.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Paper with Linear agents is really promising to me You could have a canvas ready to review before</title>
-      <link>https://x.com/stephenhaney/status/2122785349634339283</link>
-      <guid isPermaLink="true">https://x.com/stephenhaney/status/2122785349634339283</guid>
-      <pubDate>Tue, 17 Nov 2026 20:14:01 GMT</pubDate>
-      <author>@stephenhaney</author>
-      <description><![CDATA[<p>Paper with Linear agents is really promising to me<br><br>You could have a canvas ready to review before you pick up a ticket, or create visual audits of work that has been done by agents. You could keep the canvas in sync with code changes.<br><br>What else? It feels like new ground</p><p><img src="https://pbs.twimg.com/media/HXWRc4ybkAA_xSC?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>This is a really good video on how we&apos;re building UI SDK to be agent-first by @orcdev</title>
-      <link>https://x.com/shadcn/status/2122764933226197406</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2122764933226197406</guid>
-      <pubDate>Tue, 17 Nov 2026 18:52:53 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>This is a really good video on how we&apos;re building UI SDK to be agent-first by @orcdev</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2122701704529432577/img/HJZEUqCWHXXjX_Yu.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>The header on the GPT-6.2 Astra and Sol announcement page is 🔥</title>
-      <link>https://x.com/avstorm/status/2122756725476352161</link>
-      <guid isPermaLink="true">https://x.com/avstorm/status/2122756725476352161</guid>
-      <pubDate>Tue, 17 Nov 2026 18:20:16 GMT</pubDate>
-      <author>@avstorm</author>
-      <description><![CDATA[<p>The header on the GPT-6.2 Astra and Sol announcement page is 🔥</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2122756069084508160/img/HXtTJ0mPeI71QIwn.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>so excited to drop the magical terminal for Windows to our first alpha users today</title>
-      <link>https://x.com/almonk/status/2122744110411108399</link>
-      <guid isPermaLink="true">https://x.com/almonk/status/2122744110411108399</guid>
-      <pubDate>Tue, 17 Nov 2026 17:30:09 GMT</pubDate>
-      <author>@almonk</author>
-      <description><![CDATA[<p>so excited to drop the magical terminal for Windows to our first alpha users today</p><p><img src="https://pbs.twimg.com/media/HXWAf0aXUAAmxIo?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
