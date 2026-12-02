@@ -7,6 +7,22 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>rookie numbers 💅</title>
+      <link>https://x.com/AREdotNA/status/2128236867107868847</link>
+      <guid isPermaLink="true">https://x.com/AREdotNA/status/2128236867107868847</guid>
+      <pubDate>Wed, 02 Dec 2026 21:16:24 GMT</pubDate>
+      <author>@AREdotNA</author>
+      <description><![CDATA[<p>rookie numbers 💅</p>]]></description>
+    </item>
+    <item>
+      <title>Sat down in sunny Manhattan Beach with @julia_rosenberg for Show Me Your Stack to talk about &quot;taste&quot;, Ghostty,</title>
+      <link>https://x.com/mitchellh/status/2128231479369207842</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2128231479369207842</guid>
+      <pubDate>Wed, 02 Dec 2026 20:54:59 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>Sat down in sunny Manhattan Beach with @julia_rosenberg for Show Me Your Stack to talk about &quot;taste&quot;, Ghostty, Rex, AI, etc. I&apos;ve been a big fan of SMYS since season 1, proud to be part of it now!</p>]]></description>
+    </item>
+    <item>
       <title>great question</title>
       <link>https://x.com/AREdotNA/status/2128217104360849612</link>
       <guid isPermaLink="true">https://x.com/AREdotNA/status/2128217104360849612</guid>
@@ -940,7 +956,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125290821394276589</guid>
       <pubDate>Tue, 24 Nov 2026 18:09:52 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p>]]></description>
     </item>
     <item>
       <title>7 weeks since Paper Mono launched, and so many folks have been DMing me beautiful artwork with the</title>
@@ -1044,7 +1060,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125005793883980054</guid>
       <pubDate>Mon, 23 Nov 2026 23:17:16 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p>]]></description>
+      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125005315276218369/img/fUK0a3CIqjGJwlb6.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>It&apos;s magic being able to easily connect to a Windows Rex server from macOS (or vice versa), and</title>
@@ -1589,22 +1605,6 @@
       <pubDate>Wed, 18 Nov 2026 09:05:57 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>There&apos;s still so much UI to build.</p>]]></description>
-    </item>
-    <item>
-      <title>Before GTA VI 🕹️</title>
-      <link>https://x.com/zerocam_app/status/2122975932856021082</link>
-      <guid isPermaLink="true">https://x.com/zerocam_app/status/2122975932856021082</guid>
-      <pubDate>Wed, 18 Nov 2026 08:51:20 GMT</pubDate>
-      <author>@zerocam_app</author>
-      <description><![CDATA[<p>Before GTA VI 🕹️</p><p><img src="https://pbs.twimg.com/media/HXZTQk6XYAA5qRH?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HXW-t9bXQAAVhua?format=jpg&amp;name=240x240" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Thanks @ClementDelangue, I feel like sometimes you know me better than I know myself</title>
-      <link>https://x.com/pidotdev/status/2122950771285385694</link>
-      <guid isPermaLink="true">https://x.com/pidotdev/status/2122950771285385694</guid>
-      <pubDate>Wed, 18 Nov 2026 07:11:21 GMT</pubDate>
-      <author>@pidotdev</author>
-      <description><![CDATA[<p>Thanks @ClementDelangue, I feel like sometimes you know me better than I know myself</p><p><img src="https://pbs.twimg.com/media/HXWkpZZXYAARbeP?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
