@@ -13,6 +13,22 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>I guess you can, using ui-sdk/web components and Html.customElement. I tried it. It works and quite well. But</title>
+      <link>https://x.com/shadcn/status/2128062087297433921</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128062087297433921</guid>
+      <pubDate>Wed, 02 Dec 2026 09:41:53 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>I guess you can, using ui-sdk/web components and Html.customElement. I tried it. It works and quite well.<br><br>But I&apos;d say it&apos;s a slightly odd fit. You&apos;d end up with state/values in two places and need an adapter to sync.<br><br>If you&apos;re on Effect UI, the kit is better here.</p>]]></description>
+    </item>
+    <item>
+      <title>I need a way to add Grok Bots as widgets to my home screen. Live status and one</title>
+      <link>https://x.com/shadcn/status/2128019882092429495</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128019882092429495</guid>
+      <pubDate>Wed, 02 Dec 2026 06:54:11 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>I need a way to add Grok Bots as widgets to my home screen. Live status and one tap to open the bot.</p>]]></description>
+    </item>
+    <item>
       <title>So long, Merge pull request button.</title>
       <link>https://x.com/shadcn/status/2127769072855080982</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2127769072855080982</guid>
@@ -82,7 +98,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2126032449582813307</guid>
       <pubDate>Thu, 26 Nov 2026 19:16:50 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126030160692391936/img/pEzXLPmn24EKevBX.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</p>]]></description>
     </item>
     <item>
       <title>`cn` is now 100M downloads per month. thank you.</title>
@@ -98,7 +114,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2125840476817269029</guid>
       <pubDate>Thu, 26 Nov 2026 06:34:00 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>oh in @uisdk you can make any popup responsive by using the presentation=auto prop. Popover on desktop and sheet on mobile.</p>]]></description>
+      <description><![CDATA[<p>oh in @uisdk you can make any popup responsive by using the presentation=auto prop. Popover on desktop and sheet on mobile.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125840302413852672/img/kHYTe0cQNfS3SXXo.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Time to watch Project Hail Mary again.</title>
@@ -106,7 +122,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2125678858674262260</guid>
       <pubDate>Wed, 25 Nov 2026 19:51:47 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>Time to watch Project Hail Mary again.</p>]]></description>
+      <description><![CDATA[<p>Time to watch Project Hail Mary again.</p><p><img src="https://pbs.twimg.com/tweet_video_thumb/HX_tpeMWkAAhz0q.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Why do we need agent-first UI or why agents still need UI? Handing an agent a task and</title>
@@ -114,7 +130,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2125650883761332700</guid>
       <pubDate>Wed, 25 Nov 2026 18:00:38 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>Why do we need agent-first UI or why agents still need UI?<br><br>Handing an agent a task and waiting works for a lot of things. But some work you want to see, and do together. Like tweaking a design, trying fonts until one feels right, or filling out a form and fixing one field before</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125648567733821440/img/LP3mnV_cRaM6f41h.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Why do we need agent-first UI or why agents still need UI?<br><br>Handing an agent a task and waiting works for a lot of things. But some work you want to see, and do together. Like tweaking a design, trying fonts until one feels right, or filling out a form and fixing one field before</p>]]></description>
     </item>
     <item>
       <title>You need both. MCP and WebMCP. Not all work happens in the backend or via API. I&apos;ll explain.</title>
@@ -138,7 +154,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2125396779591925850</guid>
       <pubDate>Wed, 25 Nov 2026 01:10:54 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>AI SDK just added WebMCP support. So we tried it with @uisdk.<br><br>You say &quot;add two mugs&quot;. The model calls the page&apos;s WebMCP tools and the components update. No screenshots. No clicking around. It&apos;s really fast.<br><br>UI built with UI SDK comes with its own tools. The MCP client reads</p><p><img src="https://pbs.twimg.com/media/HX6LZtjakAA7IgH?format=jpg&amp;name=240x240" alt=""></p>]]></description>
+      <description><![CDATA[<p>AI SDK just added WebMCP support. So we tried it with @uisdk.<br><br>You say &quot;add two mugs&quot;. The model calls the page&apos;s WebMCP tools and the components update. No screenshots. No clicking around. It&apos;s really fast.<br><br>UI built with UI SDK comes with its own tools. The MCP client reads</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125395962281570304/img/0_Gb1MnFlww8rUNY.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HX6LZtjakAA7IgH?format=jpg&amp;name=240x240" alt=""></p>]]></description>
     </item>
     <item>
       <title>Media post</title>
@@ -795,22 +811,6 @@
       <pubDate>Sun, 11 Oct 2026 16:47:36 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>You can now color tag items in Copper.<br><br>https://shadcn.com/copper</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2109324742087913472/img/hPYI_gBDh0M69GpF.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2082518119344459776/img/MqXnyHAYOzdtpP98?format=jpg&amp;name=240x240" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>There will come a time when how code is written won&apos;t matter. But for now, I still care</title>
-      <link>https://x.com/shadcn/status/2109306934738420071</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2109306934738420071</guid>
-      <pubDate>Sun, 11 Oct 2026 15:35:36 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>There will come a time when how code is written won&apos;t matter. But for now, I still care that the code looks and reads right.<br><br>I&apos;m not ready to let go :)</p>]]></description>
-    </item>
-    <item>
-      <title>I still spend a LOT of time figuring out the right abstractions and interfaces (user and programming). I</title>
-      <link>https://x.com/shadcn/status/2109305120554963434</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2109305120554963434</guid>
-      <pubDate>Sun, 11 Oct 2026 15:28:24 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>I still spend a LOT of time figuring out the right abstractions and interfaces (user and programming).<br><br>I recently built two components for shadcn/react. Each took weeks of UX research, experimentation, and iteration to get right.<br><br>AI hasn&apos;t accelerated this part yet, at least</p>]]></description>
     </item>
   </channel>
 </rss>
