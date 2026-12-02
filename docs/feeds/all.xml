@@ -7,12 +7,28 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>Media post</title>
+      <link>https://x.com/shadcn/status/2128197257577304219</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128197257577304219</guid>
+      <pubDate>Wed, 02 Dec 2026 18:39:00 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p></p>]]></description>
+    </item>
+    <item>
+      <title>To help you better understand UI SDK behaviors and what you can build with them, we&apos;ve put together</title>
+      <link>https://x.com/shadcn/status/2128197253508870485</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128197253508870485</guid>
+      <pubDate>Wed, 02 Dec 2026 18:38:59 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>To help you better understand UI SDK behaviors and what you can build with them, we&apos;ve put together new docs. <br><br>One page per behavior: what it does, how to use it and 200+ examples you can try and your agent can reference.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128196525863968768/img/wO92FGGkTMqoTam5.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>pine, new agent harness by @0xca0a, using UI SDK 🔥</title>
       <link>https://x.com/shadcn/status/2128188094880878891</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2128188094880878891</guid>
       <pubDate>Wed, 02 Dec 2026 18:02:36 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128167142965092352/img/8gJFvqHB5cbN67lB.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p>]]></description>
     </item>
     <item>
       <title>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As</title>
@@ -44,7 +60,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128117452911362229</guid>
       <pubDate>Wed, 02 Dec 2026 13:21:53 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p>]]></description>
+      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128117249017823232/img/avQm6GnNs3iSasYz.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>cc @z0oks</title>
@@ -572,7 +588,7 @@
       <guid isPermaLink="true">https://x.com/avstorm/status/2126246848830824730</guid>
       <pubDate>Fri, 27 Nov 2026 09:28:47 GMT</pubDate>
       <author>@avstorm</author>
-      <description><![CDATA[<p>Apple’s new iPhone commercials</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246363381825536/img/P9_RH__D4fq0pFQk.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246374811316225/img/i2BDgtPol36uABBV.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246389449367552/img/gEt8EoI7xNFdtn_E.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Apple’s new iPhone commercials</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246374811316225/img/i2BDgtPol36uABBV.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246389449367552/img/gEt8EoI7xNFdtn_E.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Edit: third</title>
@@ -620,7 +636,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2126032449582813307</guid>
       <pubDate>Thu, 26 Nov 2026 19:16:50 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126030160692391936/img/pEzXLPmn24EKevBX.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</p>]]></description>
     </item>
     <item>
       <title>Vidsy estimated that building a canvas themselves would have taken “90 million years”. With tldraw, they were able</title>
@@ -724,7 +740,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2125840476817269029</guid>
       <pubDate>Thu, 26 Nov 2026 06:34:00 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>oh in @uisdk you can make any popup responsive by using the presentation=auto prop. Popover on desktop and sheet on mobile.</p>]]></description>
+      <description><![CDATA[<p>oh in @uisdk you can make any popup responsive by using the presentation=auto prop. Popover on desktop and sheet on mobile.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125840302413852672/img/kHYTe0cQNfS3SXXo.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>I asked Claude to populate a Civilization-style game map with real data from the US. Opus 5.5 downloaded</title>
@@ -1420,7 +1436,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2123167959686496690</guid>
       <pubDate>Wed, 18 Nov 2026 21:34:22 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex has really powerful Lua scripting that our beta group has been using to huge effect. We expanded it today with `rex.ui`: a way to build automations that require user interaction. <br><br>The way this works with multiple clients: the choice pops up on all attached clients. The first</p>]]></description>
+      <description><![CDATA[<p>Rex has really powerful Lua scripting that our beta group has been using to huge effect. We expanded it today with `rex.ui`: a way to build automations that require user interaction. <br><br>The way this works with multiple clients: the choice pops up on all attached clients. The first</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123043561985765377/img/ExjNTsFbWc870vHz.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>as an aside I built the slides here in @paper with Claude in about 7 minutes. i fucking</title>
@@ -1589,22 +1605,6 @@
       <pubDate>Wed, 18 Nov 2026 05:45:49 GMT</pubDate>
       <author>@ryolu_</author>
       <description><![CDATA[<p>crazy ideas are now possible<br>but it takes just as much care and effort</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2122706343031369728/img/dW46ym-TMyJtwCV6.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>I have been saying this to @benblumenrose for so long. I don’t understand why teams don’t look at</title>
-      <link>https://x.com/tinkadoic/status/2122828679529267252</link>
-      <guid isPermaLink="true">https://x.com/tinkadoic/status/2122828679529267252</guid>
-      <pubDate>Tue, 17 Nov 2026 23:06:12 GMT</pubDate>
-      <author>@tinkadoic</author>
-      <description><![CDATA[<p>I have been saying this to @benblumenrose for so long. I don’t understand why teams don’t look at their staffing budget as a pool and distribute differently. If I was struggling to hire the best talent, I’d hire 3 designers instead of 10. These 3 could be world class and probably</p>]]></description>
-    </item>
-    <item>
-      <title>build your whiteboard app with the tldraw SDK and never waste a token implementing crops for rotated images</title>
-      <link>https://x.com/tldraw/status/2122791783360868524</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2122791783360868524</guid>
-      <pubDate>Tue, 17 Nov 2026 20:39:35 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p>build your whiteboard app with the tldraw SDK and never waste a token implementing crops for rotated images</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2122791405978324992/img/JlqHVWrInom95AVr.jpg" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>

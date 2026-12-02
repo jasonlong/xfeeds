@@ -13,12 +13,28 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>Media post</title>
+      <link>https://x.com/shadcn/status/2128197257577304219</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128197257577304219</guid>
+      <pubDate>Wed, 02 Dec 2026 18:39:00 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p></p>]]></description>
+    </item>
+    <item>
+      <title>To help you better understand UI SDK behaviors and what you can build with them, we&apos;ve put together</title>
+      <link>https://x.com/shadcn/status/2128197253508870485</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128197253508870485</guid>
+      <pubDate>Wed, 02 Dec 2026 18:38:59 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>To help you better understand UI SDK behaviors and what you can build with them, we&apos;ve put together new docs. <br><br>One page per behavior: what it does, how to use it and 200+ examples you can try and your agent can reference.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128196525863968768/img/wO92FGGkTMqoTam5.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>pine, new agent harness by @0xca0a, using UI SDK 🔥</title>
       <link>https://x.com/shadcn/status/2128188094880878891</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2128188094880878891</guid>
       <pubDate>Wed, 02 Dec 2026 18:02:36 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128167142965092352/img/8gJFvqHB5cbN67lB.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p>]]></description>
     </item>
     <item>
       <title>can p = np wait until January please? December holidays booked. non-refundable.</title>
@@ -34,7 +50,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128117452911362229</guid>
       <pubDate>Wed, 02 Dec 2026 13:21:53 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p>]]></description>
+      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128117249017823232/img/avQm6GnNs3iSasYz.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>I guess you can, using ui-sdk/web components and Html.customElement. I tried it. It works and quite well. But</title>
@@ -122,7 +138,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2126032449582813307</guid>
       <pubDate>Thu, 26 Nov 2026 19:16:50 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126030160692391936/img/pEzXLPmn24EKevBX.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</p>]]></description>
     </item>
     <item>
       <title>`cn` is now 100M downloads per month. thank you.</title>
@@ -138,7 +154,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2125840476817269029</guid>
       <pubDate>Thu, 26 Nov 2026 06:34:00 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>oh in @uisdk you can make any popup responsive by using the presentation=auto prop. Popover on desktop and sheet on mobile.</p>]]></description>
+      <description><![CDATA[<p>oh in @uisdk you can make any popup responsive by using the presentation=auto prop. Popover on desktop and sheet on mobile.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125840302413852672/img/kHYTe0cQNfS3SXXo.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Time to watch Project Hail Mary again.</title>
@@ -795,22 +811,6 @@
       <pubDate>Tue, 13 Oct 2026 18:04:57 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>did you write code for this test?</p>]]></description>
-    </item>
-    <item>
-      <title>Yes. I work on multiple projects using multiple harnesses. And Copper is how I keep track.</title>
-      <link>https://x.com/shadcn/status/2110053067013963864</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2110053067013963864</guid>
-      <pubDate>Tue, 13 Oct 2026 17:00:28 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>Yes. I work on multiple projects using multiple harnesses. And Copper is how I keep track.</p><p><img src="https://pbs.twimg.com/media/HUhBQj9bEAA4mD9?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>who&apos;s building HumanOK job board?</title>
-      <link>https://x.com/shadcn/status/2109971274290409940</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2109971274290409940</guid>
-      <pubDate>Tue, 13 Oct 2026 11:35:27 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>who&apos;s building HumanOK job board?</p>]]></description>
     </item>
   </channel>
 </rss>
