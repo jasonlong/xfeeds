@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>I remember how much code you&apos;d have to write to get something like this working properly a few</title>
+      <link>https://x.com/shadcn/status/2128117452911362229</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128117452911362229</guid>
+      <pubDate>Wed, 02 Dec 2026 13:21:53 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128117249017823232/img/avQm6GnNs3iSasYz.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>cc @z0oks</title>
       <link>https://x.com/shuding/status/2128112932026560553</link>
       <guid isPermaLink="true">https://x.com/shuding/status/2128112932026560553</guid>
@@ -580,7 +588,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2126032449582813307</guid>
       <pubDate>Thu, 26 Nov 2026 19:16:50 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</p>]]></description>
+      <description><![CDATA[<p>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126030160692391936/img/pEzXLPmn24EKevBX.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Vidsy estimated that building a canvas themselves would have taken “90 million years”. With tldraw, they were able</title>
@@ -684,7 +692,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2125840476817269029</guid>
       <pubDate>Thu, 26 Nov 2026 06:34:00 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>oh in @uisdk you can make any popup responsive by using the presentation=auto prop. Popover on desktop and sheet on mobile.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125840302413852672/img/kHYTe0cQNfS3SXXo.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>oh in @uisdk you can make any popup responsive by using the presentation=auto prop. Popover on desktop and sheet on mobile.</p>]]></description>
     </item>
     <item>
       <title>I asked Claude to populate a Civilization-style game map with real data from the US. Opus 5.5 downloaded</title>
@@ -708,7 +716,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2125678858674262260</guid>
       <pubDate>Wed, 25 Nov 2026 19:51:47 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>Time to watch Project Hail Mary again.</p><p><img src="https://pbs.twimg.com/tweet_video_thumb/HX_tpeMWkAAhz0q.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Time to watch Project Hail Mary again.</p>]]></description>
     </item>
     <item>
       <title>Your agents can now send feedback to the team from the canvas. A new send_feedback tool means your</title>
@@ -764,7 +772,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2125650883761332700</guid>
       <pubDate>Wed, 25 Nov 2026 18:00:38 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>Why do we need agent-first UI or why agents still need UI?<br><br>Handing an agent a task and waiting works for a lot of things. But some work you want to see, and do together. Like tweaking a design, trying fonts until one feels right, or filling out a form and fixing one field before</p>]]></description>
+      <description><![CDATA[<p>Why do we need agent-first UI or why agents still need UI?<br><br>Handing an agent a task and waiting works for a lot of things. But some work you want to see, and do together. Like tweaking a design, trying fonts until one feels right, or filling out a form and fixing one field before</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125648567733821440/img/LP3mnV_cRaM6f41h.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>name is 實實 shíshí means truth also a pun on 寶寶</title>
@@ -1140,7 +1148,7 @@
       <guid isPermaLink="true">https://x.com/tinkadoic/status/2123847741352894630</guid>
       <pubDate>Fri, 20 Nov 2026 18:35:35 GMT</pubDate>
       <author>@tinkadoic</author>
-      <description><![CDATA[<p>hit us up if you find any cruft or bugs</p>]]></description>
+      <description><![CDATA[<p>hit us up if you find any cruft or bugs</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123557071723565056/img/DO1s4ZVPR6Yamusk.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>And if you&apos;re in NYC on December 11th, come celebrate with us at Index Space in Chinatown</title>
@@ -1380,7 +1388,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2123167959686496690</guid>
       <pubDate>Wed, 18 Nov 2026 21:34:22 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex has really powerful Lua scripting that our beta group has been using to huge effect. We expanded it today with `rex.ui`: a way to build automations that require user interaction. <br><br>The way this works with multiple clients: the choice pops up on all attached clients. The first</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123043561985765377/img/ExjNTsFbWc870vHz.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Rex has really powerful Lua scripting that our beta group has been using to huge effect. We expanded it today with `rex.ui`: a way to build automations that require user interaction. <br><br>The way this works with multiple clients: the choice pops up on all attached clients. The first</p>]]></description>
     </item>
     <item>
       <title>as an aside I built the slides here in @paper with Claude in about 7 minutes. i fucking</title>
@@ -1597,14 +1605,6 @@
       <pubDate>Tue, 17 Nov 2026 17:30:09 GMT</pubDate>
       <author>@almonk</author>
       <description><![CDATA[<p>so excited to drop the magical terminal for Windows to our first alpha users today</p><p><img src="https://pbs.twimg.com/media/HXWAf0aXUAAmxIo?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>👀</title>
-      <link>https://x.com/shadcn/status/2122738624013967470</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2122738624013967470</guid>
-      <pubDate>Tue, 17 Nov 2026 17:08:21 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>👀</p>]]></description>
     </item>
   </channel>
 </rss>
