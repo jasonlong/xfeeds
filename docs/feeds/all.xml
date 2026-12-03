@@ -7,6 +7,30 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>Yes. We starting with react (because we already had the foundation for this). We&apos;ll follow with support for</title>
+      <link>https://x.com/shadcn/status/2128507978080764200</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128507978080764200</guid>
+      <pubDate>Thu, 03 Dec 2026 15:13:42 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>Yes. We starting with react (because we already had the foundation for this). We&apos;ll follow with support for all frameworks.</p>]]></description>
+    </item>
+    <item>
+      <title>you can feel the acute disgust in the current &quot;untasteful&quot; tells in mass produced websites. the eyebrows, the</title>
+      <link>https://x.com/almonk/status/2128500525624688689</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2128500525624688689</guid>
+      <pubDate>Thu, 03 Dec 2026 14:44:05 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p>you can feel the acute disgust in the current &quot;untasteful&quot; tells in mass produced websites. the eyebrows, the section numbers, the purple. they&apos;re boring, and you lose trust in them immediately.</p>]]></description>
+    </item>
+    <item>
+      <title>this stuff is very impressive, but you&apos;re still not getting it. taste is a moving target, like fashion.</title>
+      <link>https://x.com/almonk/status/2128500032684827096</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2128500032684827096</guid>
+      <pubDate>Thu, 03 Dec 2026 14:42:08 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p>this stuff is very impressive, but you&apos;re still not getting it. <br>taste is a moving target, like fashion.<br><br>when we can mass produce something, even something that we previously thought looked great, it stops looking great and looks mediocre and boring. then the search for</p>]]></description>
+    </item>
+    <item>
       <title>ui-sdk is now available as a base in shadcn/ui.</title>
       <link>https://x.com/shadcn/status/2128482685714837748</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2128482685714837748</guid>
@@ -820,7 +844,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2125858278999761161</guid>
       <pubDate>Thu, 26 Nov 2026 07:44:44 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>OSC7577 is our new, open protocol that allows any app to tell the runtime (Rex, in our case) how to safely restart it. This has already been excellent, not just for agent TUIs, but also web servers, and personal apps.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125712417690910720/img/FXS_6AaTz9bpqGBV.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>OSC7577 is our new, open protocol that allows any app to tell the runtime (Rex, in our case) how to safely restart it. This has already been excellent, not just for agent TUIs, but also web servers, and personal apps.</p>]]></description>
     </item>
     <item>
       <title>oh in @uisdk you can make any popup responsive by using the presentation=auto prop. Popover on desktop and</title>
@@ -1012,7 +1036,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2125294789298188324</guid>
       <pubDate>Tue, 24 Nov 2026 18:25:38 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>The Rex integration for terminal browser is really good. Point at an element, and the browser sends the Rex pane agent useful context for your next change.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ?format=jpg&amp;name=240x240" alt=""></p>]]></description>
+      <description><![CDATA[<p>The Rex integration for terminal browser is really good. Point at an element, and the browser sends the Rex pane agent useful context for your next change.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125294588902453248/img/tqPrNW2q0HQ-qjWx.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ?format=jpg&amp;name=240x240" alt=""></p>]]></description>
     </item>
     <item>
       <title>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted</title>
@@ -1581,30 +1605,6 @@
       <pubDate>Wed, 18 Nov 2026 16:14:18 GMT</pubDate>
       <author>@avstorm</author>
       <description><![CDATA[<p>It feels pretty special to see something you’ve worked on nominated for iPhone App of the Year and iPad App of the Year ❤️<br><br>@thecosmos: custom icons<br>@elevenreader: central icons set</p>]]></description>
-    </item>
-    <item>
-      <title>Wrapping up NYC with @DavidKPiano 👋</title>
-      <link>https://x.com/tldraw/status/2123069224314884592</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2123069224314884592</guid>
-      <pubDate>Wed, 18 Nov 2026 15:02:02 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p>Wrapping up NYC with @DavidKPiano 👋</p><p><img src="https://pbs.twimg.com/media/HXaoNUHawAAyDg5?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Meet the 2026 App Store Award finalists https://apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists…</title>
-      <link>https://x.com/avstorm/status/2123057619715977440</link>
-      <guid isPermaLink="true">https://x.com/avstorm/status/2123057619715977440</guid>
-      <pubDate>Wed, 18 Nov 2026 14:15:55 GMT</pubDate>
-      <author>@avstorm</author>
-      <description><![CDATA[<p>Meet the 2026 App Store Award finalists<br><br>https://apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists…</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123057517500518400/img/owrmkVtKX-rOfZLU.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>this is also my ad for @paper i guess</title>
-      <link>https://x.com/almonk/status/2123044871955230793</link>
-      <guid isPermaLink="true">https://x.com/almonk/status/2123044871955230793</guid>
-      <pubDate>Wed, 18 Nov 2026 13:25:16 GMT</pubDate>
-      <author>@almonk</author>
-      <description><![CDATA[<p>this is also my ad for @paper i guess</p>]]></description>
     </item>
   </channel>
 </rss>
