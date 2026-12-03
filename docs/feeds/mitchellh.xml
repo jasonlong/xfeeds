@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>Herdr is not my enemy. The internet loves to manufacture drama and conflict and its distracting. Between the</title>
+      <link>https://x.com/mitchellh/status/2128628387568812186</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2128628387568812186</guid>
+      <pubDate>Thu, 03 Dec 2026 23:12:10 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>Herdr is not my enemy. The internet loves to manufacture drama and conflict and its distracting. Between the two of us today we have a meaninglessly small amount of adoption. Trading users with each other achieves nothing, we&apos;d both fail. Our joint competition is convincing</p>]]></description>
+    </item>
+    <item>
       <title>In case anyone forgot what original, creative, tasteful web design looked like, it looked like this. And it&apos;s</title>
       <link>https://x.com/mitchellh/status/2128550370628845705</link>
       <guid isPermaLink="true">https://x.com/mitchellh/status/2128550370628845705</guid>
@@ -66,7 +74,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125713695233970521</guid>
       <pubDate>Wed, 25 Nov 2026 22:10:13 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125712417690910720/img/FXS_6AaTz9bpqGBV.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p>]]></description>
     </item>
     <item>
       <title>libghostty-vt 1.0.2 released: correct widths for skin tone emoji, insert/delete line (IL/DL) fixes, up to 1.8x faster scrolling</title>
@@ -82,7 +90,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125290821394276589</guid>
       <pubDate>Tue, 24 Nov 2026 18:09:52 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p>]]></description>
+      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship</title>
@@ -130,7 +138,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2122731286175580550</guid>
       <pubDate>Tue, 17 Nov 2026 16:39:11 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>The Rex for Windows alpha begins today! I think this is a better terminal than Windows Terminal, and I think WT is pretty good. Nick did an amazing job here, I think you’re about to feel one of the snappiest, most beautifully rendered Windows apps ever. <br><br>This is all Nicks</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2122714417162825728/img/xhBXuBm0KyCxDnki.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>The Rex for Windows alpha begins today! I think this is a better terminal than Windows Terminal, and I think WT is pretty good. Nick did an amazing job here, I think you’re about to feel one of the snappiest, most beautifully rendered Windows apps ever. <br><br>This is all Nicks</p>]]></description>
     </item>
     <item>
       <title>@migueldeicaza lol. (Markov robot)</title>
@@ -154,7 +162,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2122464126240989217</guid>
       <pubDate>Mon, 16 Nov 2026 22:57:35 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex demo time: magical and automatic remote copy/paste, drag/drop, and port forwarding (e.g. open web servers running on remote machines in your local browser). Plus, showcasing some of the internal plumbing that powers this and how you can hook into it with Lua scripting.<br><br>Our</p>]]></description>
+      <description><![CDATA[<p>Rex demo time: magical and automatic remote copy/paste, drag/drop, and port forwarding (e.g. open web servers running on remote machines in your local browser). Plus, showcasing some of the internal plumbing that powers this and how you can hook into it with Lua scripting.<br><br>Our</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2122463229016502272/img/4CF0IV6Xgrr7z1Ft.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Appreciate it! I think I speak for everyone at Superlogical that we’re tired of software that feels like</title>
@@ -803,14 +811,6 @@
       <pubDate>Fri, 14 Aug 2026 21:35:26 GMT</pubDate>
       <author>@mitchellh</author>
       <description><![CDATA[<p>libghostty for WebAssembly got a lot of love recently and is now very, very, very good. I spent the day building harnesses and comparing to xterm.js and here are the results: faster at IO, faster at reflow, faster at rendering. Like, a lot a lot faster. <br><br>We now provide pre-built</p><p><img src="https://pbs.twimg.com/media/HPtnSFwboAAHICD?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HPtnTA7bYAE6600?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HPtnT8qbUAAjc6M?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HPtnUh_bYAAj8kz?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Look how good these themes are. They permeate through the app plus into the terminal. We built out</title>
-      <link>https://x.com/mitchellh/status/2088346714545750422</link>
-      <guid isPermaLink="true">https://x.com/mitchellh/status/2088346714545750422</guid>
-      <pubDate>Fri, 14 Aug 2026 19:27:11 GMT</pubDate>
-      <author>@mitchellh</author>
-      <description><![CDATA[<p>Look how good these themes are. They permeate through the app plus into the terminal. <br><br>We built out a set of 41 fully original human designer curated themes. We also built a full in browser theme editor. <br><br>The plan is to open source with a permissive license and package them all</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2088310823013752832/img/SGoa2NJ_JQGT6Qm4.jpg" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>

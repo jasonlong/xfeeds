@@ -7,6 +7,38 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>Herdr is not my enemy. The internet loves to manufacture drama and conflict and its distracting. Between the</title>
+      <link>https://x.com/mitchellh/status/2128628387568812186</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2128628387568812186</guid>
+      <pubDate>Thu, 03 Dec 2026 23:12:10 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>Herdr is not my enemy. The internet loves to manufacture drama and conflict and its distracting. Between the two of us today we have a meaninglessly small amount of adoption. Trading users with each other achieves nothing, we&apos;d both fail. Our joint competition is convincing</p>]]></description>
+    </item>
+    <item>
+      <title>I never met anyone as good at streamlining and automating everything as good as @pearkes. Our internal systems</title>
+      <link>https://x.com/almonk/status/2128619545325695013</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2128619545325695013</guid>
+      <pubDate>Thu, 03 Dec 2026 22:37:02 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p>I never met anyone as good at streamlining and automating everything as good as @pearkes. Our internal systems give us superpowers to handle a huge amount of input while still crafting great software.</p>]]></description>
+    </item>
+    <item>
+      <title>I love this little QR code boi. The web animation apis are absolutely goated.</title>
+      <link>https://x.com/almonk/status/2128604614530641954</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2128604614530641954</guid>
+      <pubDate>Thu, 03 Dec 2026 21:37:42 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p>I love this little QR code boi. The web animation apis are absolutely goated.</p>]]></description>
+    </item>
+    <item>
+      <title>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into</title>
+      <link>https://x.com/almonk/status/2128604610914848771</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2128604610914848771</guid>
+      <pubDate>Thu, 03 Dec 2026 21:37:41 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into some of the cool things about it. First off, the blocks on the site resemble Rex blocks. Hold cmd and drag, and they move like them too...</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128603994989768704/img/_64ZOZ2pHKD212Z2.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>Ok but I really want @bot x Rex integration rn</title>
       <link>https://x.com/almonk/status/2128597310523506790</link>
       <guid isPermaLink="true">https://x.com/almonk/status/2128597310523506790</guid>
@@ -412,7 +444,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2127875453444661500</guid>
       <pubDate>Tue, 01 Dec 2026 21:20:16 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>Rasmus has been such a huge influence since the very beginning. A true polymath of the digital arts.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127824564373856256/img/g8kY9hzKZphG3hZ-.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Rasmus has been such a huge influence since the very beginning. A true polymath of the digital arts.</p>]]></description>
     </item>
     <item>
       <title>The death of the Cursor brand is none of my business but I do think it was the</title>
@@ -996,7 +1028,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125713695233970521</guid>
       <pubDate>Wed, 25 Nov 2026 22:10:13 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125712417690910720/img/FXS_6AaTz9bpqGBV.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p>]]></description>
     </item>
     <item>
       <title>Time to watch Project Hail Mary again.</title>
@@ -1172,7 +1204,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125290821394276589</guid>
       <pubDate>Tue, 24 Nov 2026 18:09:52 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p>]]></description>
+      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>7 weeks since Paper Mono launched, and so many folks have been DMing me beautiful artwork with the</title>
@@ -1573,38 +1605,6 @@
       <pubDate>Thu, 19 Nov 2026 19:02:34 GMT</pubDate>
       <author>@avstorm</author>
       <description><![CDATA[<p></p>]]></description>
-    </item>
-    <item>
-      <title>A very warm welcome to @GoodnotesApp, the latest tldraw SDK customer! @stevenchan built Goodnotes as a student, launched</title>
-      <link>https://x.com/tldraw/status/2123490758540062921</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2123490758540062921</guid>
-      <pubDate>Thu, 19 Nov 2026 18:57:04 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p>A very warm welcome to @GoodnotesApp, the latest tldraw SDK customer!<br><br>@stevenchan built Goodnotes as a student, launched it in 2011 and ran it alone for five years. 25M+ people now use it monthly, and we’re excited to help as the team builds the @GoodSystemsHQ productivity OS.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123490745692938240/img/qfneC_0948-1H9is.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Media post</title>
-      <link>https://x.com/shadcn/status/2123473769369047102</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2123473769369047102</guid>
-      <pubDate>Thu, 19 Nov 2026 17:49:33 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p></p>]]></description>
-    </item>
-    <item>
-      <title>How we’re building UI SDK to be agent-first, part 2: Agentic behavior is built right into definePrimitive. The</title>
-      <link>https://x.com/shadcn/status/2123473765803888785</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2123473765803888785</guid>
-      <pubDate>Thu, 19 Nov 2026 17:49:32 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>How we’re building UI SDK to be agent-first, part 2:<br><br>Agentic behavior is built right into definePrimitive. The pieces that make up your UI tell agents what they can and can’t do using actions.</p><p><img src="https://pbs.twimg.com/media/HXgX9NkagAAjU88?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HXaIoAhbUAA_QK7?format=jpg&amp;name=360x360" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Docker got a rebrand</title>
-      <link>https://x.com/avstorm/status/2123471265167999156</link>
-      <guid isPermaLink="true">https://x.com/avstorm/status/2123471265167999156</guid>
-      <pubDate>Thu, 19 Nov 2026 17:39:36 GMT</pubDate>
-      <author>@avstorm</author>
-      <description><![CDATA[<p>Docker got a rebrand</p><p><img src="https://pbs.twimg.com/media/HXgVuhBWcAAyixb?format=png&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
