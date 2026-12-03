@@ -13,12 +13,20 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>ui-sdk is now available as a base in shadcn/ui.</title>
+      <link>https://x.com/shadcn/status/2128482685714837748</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128482685714837748</guid>
+      <pubDate>Thu, 03 Dec 2026 13:33:12 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>ui-sdk is now available as a base in shadcn/ui.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128482335523786752/img/pLXiTESN-q2ZNLC-.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>1) What This is built using UI SDK and then agents using the tools to operate the mixer</title>
       <link>https://x.com/shadcn/status/2128467563319267600</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2128467563319267600</guid>
       <pubDate>Thu, 03 Dec 2026 12:33:06 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>1) What<br><br>This is built using UI SDK and then agents using the tools to operate the mixer 🤯<br><br>Insane demo.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128464217237757952/img/D6-fIEGXCLIwNM69.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>1) What<br><br>This is built using UI SDK and then agents using the tools to operate the mixer 🤯<br><br>Insane demo.</p>]]></description>
     </item>
     <item>
       <title>Media post</title>
@@ -34,7 +42,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128197253508870485</guid>
       <pubDate>Wed, 02 Dec 2026 18:38:59 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>To help you better understand UI SDK behaviors and what you can build with them, we&apos;ve put together new docs. <br><br>One page per behavior: what it does, how to use it and 200+ examples you can try and your agent can reference.</p>]]></description>
+      <description><![CDATA[<p>To help you better understand UI SDK behaviors and what you can build with them, we&apos;ve put together new docs. <br><br>One page per behavior: what it does, how to use it and 200+ examples you can try and your agent can reference.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128196525863968768/img/wO92FGGkTMqoTam5.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>pine, new agent harness by @0xca0a, using UI SDK 🔥</title>
@@ -42,7 +50,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128188094880878891</guid>
       <pubDate>Wed, 02 Dec 2026 18:02:36 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128167142965092352/img/8gJFvqHB5cbN67lB.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p>]]></description>
     </item>
     <item>
       <title>can p = np wait until January please? December holidays booked. non-refundable.</title>
@@ -58,7 +66,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128117452911362229</guid>
       <pubDate>Wed, 02 Dec 2026 13:21:53 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p>]]></description>
+      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128117249017823232/img/avQm6GnNs3iSasYz.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>I guess you can, using ui-sdk/web components and Html.customElement. I tried it. It works and quite well. But</title>
@@ -803,14 +811,6 @@
       <pubDate>Wed, 14 Oct 2026 16:16:16 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>Claude Code&apos;s &quot;Pin as chapter&quot; is brilliant.</p><p><img src="https://pbs.twimg.com/media/HUmpZxjWYAAEoej?format=png&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Rethink the Unit of Distribution.</title>
-      <link>https://x.com/shadcn/status/2110291505147793623</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2110291505147793623</guid>
-      <pubDate>Wed, 14 Oct 2026 08:47:56 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>Rethink the Unit of Distribution.</p>]]></description>
     </item>
   </channel>
 </rss>
