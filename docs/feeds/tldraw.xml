@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>Don&apos;t worry, tldraw does not use encryption</title>
+      <link>https://x.com/tldraw/status/2128404354348744738</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2128404354348744738</guid>
+      <pubDate>Thu, 03 Dec 2026 08:21:56 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>Don&apos;t worry, tldraw does not use encryption</p>]]></description>
+    </item>
+    <item>
       <title>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As</title>
       <link>https://x.com/tldraw/status/2128186970086277237</link>
       <guid isPermaLink="true">https://x.com/tldraw/status/2128186970086277237</guid>
@@ -34,7 +42,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128096374956949855</guid>
       <pubDate>Wed, 02 Dec 2026 11:58:08 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Screens within screens</p>]]></description>
+      <description><![CDATA[<p>Screens within screens</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128096342883086336/img/AeGYL0DJGofub27W.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Welcome to your tldraw wrapped 2027 🎁 Arrow Freak You made 529 arrows this year. Way to go!</title>
@@ -146,7 +154,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2126391627321393230</guid>
       <pubDate>Fri, 27 Nov 2026 19:04:05 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>The tldraw MCP works in both directions.<br><br>Sketch a rough wireframe on the canvas, point your agent at it, and have it build it.</p>]]></description>
+      <description><![CDATA[<p>The tldraw MCP works in both directions.<br><br>Sketch a rough wireframe on the canvas, point your agent at it, and have it build it.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126391609126510592/img/WB_LJ9wJqcBgjT5Z.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>gas fees $0</title>
@@ -803,14 +811,6 @@
       <pubDate>Mon, 12 Oct 2026 16:02:02 GMT</pubDate>
       <author>@tldraw</author>
       <description><![CDATA[<p>Coding agents generally are built for a chat log. Working with them on a canvas is a different problem: they need to see what’s there, where it is, and what’s off-screen.<br><br>@max__drake wrote up how we’ve been building the harness that gives them that context:</p>]]></description>
-    </item>
-    <item>
-      <title>Everyone at tldraw builds internal tools, even the non-technical employees. In the process, Spencer, our US sales lead,</title>
-      <link>https://x.com/tldraw/status/2108588590448132270</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2108588590448132270</guid>
-      <pubDate>Fri, 09 Oct 2026 16:01:10 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p>Everyone at tldraw builds internal tools, even the non-technical employees.  In the process, Spencer, our US sales lead, has learned a few things about getting your PRs merged. Here are his takeaways:</p>]]></description>
     </item>
   </channel>
 </rss>

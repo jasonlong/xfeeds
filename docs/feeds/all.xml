@@ -7,6 +7,46 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>1) What This is built using UI SDK and then agents using the tools to operate the mixer</title>
+      <link>https://x.com/shadcn/status/2128467563319267600</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128467563319267600</guid>
+      <pubDate>Thu, 03 Dec 2026 12:33:06 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>1) What<br><br>This is built using UI SDK and then agents using the tools to operate the mixer 🤯<br><br>Insane demo.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128464217237757952/img/D6-fIEGXCLIwNM69.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
+      <title>me on yr timeline today, telling you to use Rex</title>
+      <link>https://x.com/almonk/status/2128440635502088638</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2128440635502088638</guid>
+      <pubDate>Thu, 03 Dec 2026 10:46:06 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p>me on yr timeline today, telling you to use Rex</p><p><img src="https://pbs.twimg.com/media/HYm9b6SWcAAxClx?format=png&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
+      <title>happy post quantum thursday to those who celebrate</title>
+      <link>https://x.com/almonk/status/2128440206600945988</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2128440206600945988</guid>
+      <pubDate>Thu, 03 Dec 2026 10:44:24 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p>happy post quantum thursday to those who celebrate</p>]]></description>
+    </item>
+    <item>
+      <title>Don&apos;t worry, tldraw does not use encryption</title>
+      <link>https://x.com/tldraw/status/2128404354348744738</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2128404354348744738</guid>
+      <pubDate>Thu, 03 Dec 2026 08:21:56 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>Don&apos;t worry, tldraw does not use encryption</p>]]></description>
+    </item>
+    <item>
+      <title>The craft and strategy behind Google’s new visual language. https://design.google/library/google-ai-era-visual-identity…</title>
+      <link>https://x.com/avstorm/status/2128391031288893876</link>
+      <guid isPermaLink="true">https://x.com/avstorm/status/2128391031288893876</guid>
+      <pubDate>Thu, 03 Dec 2026 07:29:00 GMT</pubDate>
+      <author>@avstorm</author>
+      <description><![CDATA[<p>The craft and strategy behind Google’s new visual language.<br><br>https://design.google/library/google-ai-era-visual-identity…</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128390629004541952/img/kxbvrXEfuszgTywp.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>Sometimes you need to look at the way things have been for decades and say &quot;let&apos;s change that.&quot;</title>
       <link>https://x.com/mitchellh/status/2128267464119320889</link>
       <guid isPermaLink="true">https://x.com/mitchellh/status/2128267464119320889</guid>
@@ -60,7 +100,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128197253508870485</guid>
       <pubDate>Wed, 02 Dec 2026 18:38:59 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>To help you better understand UI SDK behaviors and what you can build with them, we&apos;ve put together new docs. <br><br>One page per behavior: what it does, how to use it and 200+ examples you can try and your agent can reference.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128196525863968768/img/wO92FGGkTMqoTam5.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>To help you better understand UI SDK behaviors and what you can build with them, we&apos;ve put together new docs. <br><br>One page per behavior: what it does, how to use it and 200+ examples you can try and your agent can reference.</p>]]></description>
     </item>
     <item>
       <title>pine, new agent harness by @0xca0a, using UI SDK 🔥</title>
@@ -68,7 +108,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128188094880878891</guid>
       <pubDate>Wed, 02 Dec 2026 18:02:36 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p>]]></description>
+      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128167142965092352/img/8gJFvqHB5cbN67lB.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As</title>
@@ -100,7 +140,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128117452911362229</guid>
       <pubDate>Wed, 02 Dec 2026 13:21:53 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128117249017823232/img/avQm6GnNs3iSasYz.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p>]]></description>
     </item>
     <item>
       <title>cc @z0oks</title>
@@ -124,7 +164,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128096374956949855</guid>
       <pubDate>Wed, 02 Dec 2026 11:58:08 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Screens within screens</p>]]></description>
+      <description><![CDATA[<p>Screens within screens</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128096342883086336/img/AeGYL0DJGofub27W.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>I guess I&apos;m doing some kinda &quot;advent of Rex&quot; miniseries. Today: screen savers, pointless software, and why that&apos;s</title>
@@ -212,7 +252,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2127875453444661500</guid>
       <pubDate>Tue, 01 Dec 2026 21:20:16 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>Rasmus has been such a huge influence since the very beginning. A true polymath of the digital arts.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127824564373856256/img/g8kY9hzKZphG3hZ-.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Rasmus has been such a huge influence since the very beginning. A true polymath of the digital arts.</p>]]></description>
     </item>
     <item>
       <title>The death of the Cursor brand is none of my business but I do think it was the</title>
@@ -276,7 +316,7 @@
       <guid isPermaLink="true">https://x.com/avstorm/status/2127759775127716287</guid>
       <pubDate>Tue, 01 Dec 2026 13:40:36 GMT</pubDate>
       <author>@avstorm</author>
-      <description><![CDATA[<p>The paintbrush cleaning cup in AltoPaint is so satisfying. Made by @ericjkunz</p>]]></description>
+      <description><![CDATA[<p>The paintbrush cleaning cup in AltoPaint is so satisfying. Made by @ericjkunz</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127757412761231360/img/4KLnEehTtEVanGRP.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Poetry in motion</title>
@@ -532,7 +572,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2126391627321393230</guid>
       <pubDate>Fri, 27 Nov 2026 19:04:05 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>The tldraw MCP works in both directions.<br><br>Sketch a rough wireframe on the canvas, point your agent at it, and have it build it.</p>]]></description>
+      <description><![CDATA[<p>The tldraw MCP works in both directions.<br><br>Sketch a rough wireframe on the canvas, point your agent at it, and have it build it.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126391609126510592/img/WB_LJ9wJqcBgjT5Z.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Media post</title>
@@ -628,7 +668,7 @@
       <guid isPermaLink="true">https://x.com/avstorm/status/2126246848830824730</guid>
       <pubDate>Fri, 27 Nov 2026 09:28:47 GMT</pubDate>
       <author>@avstorm</author>
-      <description><![CDATA[<p>Apple’s new iPhone commercials</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246374811316225/img/i2BDgtPol36uABBV.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246389449367552/img/gEt8EoI7xNFdtn_E.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Apple’s new iPhone commercials</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246363381825536/img/P9_RH__D4fq0pFQk.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246374811316225/img/i2BDgtPol36uABBV.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126246389449367552/img/gEt8EoI7xNFdtn_E.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Edit: third</title>
@@ -676,7 +716,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2126032449582813307</guid>
       <pubDate>Thu, 26 Nov 2026 19:16:50 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</p>]]></description>
+      <description><![CDATA[<p>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126030160692391936/img/pEzXLPmn24EKevBX.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Vidsy estimated that building a canvas themselves would have taken “90 million years”. With tldraw, they were able</title>
@@ -900,7 +940,7 @@
       <guid isPermaLink="true">https://x.com/avstorm/status/2125578194548117828</guid>
       <pubDate>Wed, 25 Nov 2026 13:11:47 GMT</pubDate>
       <author>@avstorm</author>
-      <description><![CDATA[<p>Peek has landed in Dia.</p><p><img src="https://pbs.twimg.com/media/HX-Rm7SXkAABaaM?format=jpg&amp;name=small" alt=""></p>]]></description>
+      <description><![CDATA[<p>Peek has landed in Dia.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125577643210805248/img/uplt9gG72brE8Zgs.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HX-Rm7SXkAABaaM?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
     <item>
       <title>We pulled all our telemetry data on @theo. Disappointed. Not enough usage</title>
@@ -964,7 +1004,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2125294789298188324</guid>
       <pubDate>Tue, 24 Nov 2026 18:25:38 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>The Rex integration for terminal browser is really good. Point at an element, and the browser sends the Rex pane agent useful context for your next change.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125294588902453248/img/tqPrNW2q0HQ-qjWx.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ?format=jpg&amp;name=240x240" alt=""></p>]]></description>
+      <description><![CDATA[<p>The Rex integration for terminal browser is really good. Point at an element, and the browser sends the Rex pane agent useful context for your next change.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ?format=jpg&amp;name=240x240" alt=""></p>]]></description>
     </item>
     <item>
       <title>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted</title>
@@ -1236,7 +1276,7 @@
       <guid isPermaLink="true">https://x.com/tinkadoic/status/2123847741352894630</guid>
       <pubDate>Fri, 20 Nov 2026 18:35:35 GMT</pubDate>
       <author>@tinkadoic</author>
-      <description><![CDATA[<p>hit us up if you find any cruft or bugs</p>]]></description>
+      <description><![CDATA[<p>hit us up if you find any cruft or bugs</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123557071723565056/img/DO1s4ZVPR6Yamusk.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>And if you&apos;re in NYC on December 11th, come celebrate with us at Index Space in Chinatown</title>
@@ -1548,7 +1588,7 @@
       <guid isPermaLink="true">https://x.com/avstorm/status/2123057619715977440</guid>
       <pubDate>Wed, 18 Nov 2026 14:15:55 GMT</pubDate>
       <author>@avstorm</author>
-      <description><![CDATA[<p>Meet the 2026 App Store Award finalists<br><br>https://apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists…</p>]]></description>
+      <description><![CDATA[<p>Meet the 2026 App Store Award finalists<br><br>https://apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists…</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123057517500518400/img/owrmkVtKX-rOfZLU.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>this is also my ad for @paper i guess</title>
@@ -1565,46 +1605,6 @@
       <pubDate>Wed, 18 Nov 2026 13:23:41 GMT</pubDate>
       <author>@almonk</author>
       <description><![CDATA[<p>posted this into our Rex discord today... the new `𝚛𝚎𝚡.𝚞𝚒` primitives provides a new set of simple but powerful methods to build interactive scripts within Rex that require user interaction.<br><br>Now you can build the workflow of your dreams, that little action you always wanted</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123043561985765377/img/ExjNTsFbWc870vHz.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Media post</title>
-      <link>https://x.com/shadcn/status/2123035042175959407</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2123035042175959407</guid>
-      <pubDate>Wed, 18 Nov 2026 12:46:12 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p></p>]]></description>
-    </item>
-    <item>
-      <title>Alright let&apos;s talk about how we&apos;re building @uisdk to be agent-first. UI SDK has first-class WebMCP support. UI</title>
-      <link>https://x.com/shadcn/status/2123034938211815730</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2123034938211815730</guid>
-      <pubDate>Wed, 18 Nov 2026 12:45:48 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>Alright let&apos;s talk about how we&apos;re building @uisdk to be agent-first.<br><br>UI SDK has first-class WebMCP support. UI built with the SDK comes with its own tools. Agents read your components and call their actions directly. No screenshots. No clicking around.<br><br>In our benchmark: ~50%</p><p><img src="https://pbs.twimg.com/media/HXaIoAhbUAA_QK7?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Langs with &gt;5% accuracy improvements this time: cmake, rust (95~100%) hlsl, docker, powershell, make, coffeescript, wasm, wgsl (90~95%)</title>
-      <link>https://x.com/shuding/status/2123018153899049300</link>
-      <guid isPermaLink="true">https://x.com/shuding/status/2123018153899049300</guid>
-      <pubDate>Wed, 18 Nov 2026 11:39:06 GMT</pubDate>
-      <author>@shuding</author>
-      <description><![CDATA[<p>Langs with &gt;5% accuracy improvements this time:<br><br>cmake, rust (95~100%)<br>hlsl, docker, powershell, make, coffeescript, wasm, wgsl (90~95%)<br>haxe, bat, objective-c, less, nim (80~90%)</p>]]></description>
-    </item>
-    <item>
-      <title>gpu-lexer@v0.0.6 Top 25 lang accuracy: 92.20% → 93.88% Size: 28.5KB → 30.3KB Time for three.min.js (×10): 220.5ms →</title>
-      <link>https://x.com/shuding/status/2123004359114146137</link>
-      <guid isPermaLink="true">https://x.com/shuding/status/2123004359114146137</guid>
-      <pubDate>Wed, 18 Nov 2026 10:44:17 GMT</pubDate>
-      <author>@shuding</author>
-      <description><![CDATA[<p>gpu-lexer@v0.0.6<br><br>Top 25 lang accuracy: 92.20% → 93.88%<br>Size: 28.5KB → 30.3KB<br>Time for three.min.js (×10): 220.5ms → 187.0ms</p><p><img src="https://pbs.twimg.com/media/HXJz68yaUAAACbd?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>zerocam 7 soon on App Store</title>
-      <link>https://x.com/zerocam_app/status/2123003902174093353</link>
-      <guid isPermaLink="true">https://x.com/zerocam_app/status/2123003902174093353</guid>
-      <pubDate>Wed, 18 Nov 2026 10:42:28 GMT</pubDate>
-      <author>@zerocam_app</author>
-      <description><![CDATA[<p>zerocam 7 soon on App Store</p><p><img src="https://pbs.twimg.com/media/HXZgY0raAAEnuut?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HXZgjwraQAAV37f?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
