@@ -7,6 +7,22 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>Sometimes you need to look at the way things have been for decades and say &quot;let&apos;s change that.&quot;</title>
+      <link>https://x.com/mitchellh/status/2128267464119320889</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2128267464119320889</guid>
+      <pubDate>Wed, 02 Dec 2026 23:17:59 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>Sometimes you need to look at the way things have been for decades and say &quot;let&apos;s change that.&quot; Maybe it was always wrong, or maybe the world changed around it. Either way, don&apos;t mistake historical decisions (even from very smart people) as immutable. You can just do things.</p>]]></description>
+    </item>
+    <item>
+      <title>One of the first things I talked about with regards to Rex is the very different architecture compared</title>
+      <link>https://x.com/mitchellh/status/2128264539456278960</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2128264539456278960</guid>
+      <pubDate>Wed, 02 Dec 2026 23:06:22 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>One of the first things I talked about with regards to Rex is the very different architecture compared to traditional multiplexers. I posted that video before we had any testers, and now we&apos;ve had over 100,000 daily active testers proving the model works and is better. These</p><p><img src="https://pbs.twimg.com/media/HYkadz9aYAApyg3?format=png&amp;name=360x360" alt=""></p><p><img src="https://pbs.twimg.com/media/HYkae3xbIAA0eeP?format=png&amp;name=360x360" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>rookie numbers 💅</title>
       <link>https://x.com/AREdotNA/status/2128236867107868847</link>
       <guid isPermaLink="true">https://x.com/AREdotNA/status/2128236867107868847</guid>
@@ -196,7 +212,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2127875453444661500</guid>
       <pubDate>Tue, 01 Dec 2026 21:20:16 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>Rasmus has been such a huge influence since the very beginning. A true polymath of the digital arts.</p>]]></description>
+      <description><![CDATA[<p>Rasmus has been such a huge influence since the very beginning. A true polymath of the digital arts.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127824564373856256/img/g8kY9hzKZphG3hZ-.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>The death of the Cursor brand is none of my business but I do think it was the</title>
@@ -228,7 +244,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127802708228702692</guid>
       <pubDate>Tue, 01 Dec 2026 16:31:12 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>After thinking about it for four years, I&apos;ve decided to remove the canvas-colored outlines from text.</p>]]></description>
+      <description><![CDATA[<p>After thinking about it for four years, I&apos;ve decided to remove the canvas-colored outlines from text.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127802384164261888/img/na9bcxaTDm2mEqUu.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Check out some of the other ways we&apos;ve been using the tldraw MCP:</title>
@@ -244,7 +260,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127801686261698573</guid>
       <pubDate>Tue, 01 Dec 2026 16:27:09 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Some problems are easier to understand if you can visualize them.<br><br>With the tldraw MCP, you can ask your agent to lay a complex topic out on the canvas instead of handing you another wall of text.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127801634185195520/img/JSMR05V3phOERjt5.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Some problems are easier to understand if you can visualize them.<br><br>With the tldraw MCP, you can ask your agent to lay a complex topic out on the canvas instead of handing you another wall of text.</p>]]></description>
     </item>
     <item>
       <title>So long, Merge pull request button.</title>
@@ -260,7 +276,7 @@
       <guid isPermaLink="true">https://x.com/avstorm/status/2127759775127716287</guid>
       <pubDate>Tue, 01 Dec 2026 13:40:36 GMT</pubDate>
       <author>@avstorm</author>
-      <description><![CDATA[<p>The paintbrush cleaning cup in AltoPaint is so satisfying. Made by @ericjkunz</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127757412761231360/img/4KLnEehTtEVanGRP.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>The paintbrush cleaning cup in AltoPaint is so satisfying. Made by @ericjkunz</p>]]></description>
     </item>
     <item>
       <title>Poetry in motion</title>
@@ -756,7 +772,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2125858278999761161</guid>
       <pubDate>Thu, 26 Nov 2026 07:44:44 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>OSC7577 is our new, open protocol that allows any app to tell the runtime (Rex, in our case) how to safely restart it. This has already been excellent, not just for agent TUIs, but also web servers, and personal apps.</p>]]></description>
+      <description><![CDATA[<p>OSC7577 is our new, open protocol that allows any app to tell the runtime (Rex, in our case) how to safely restart it. This has already been excellent, not just for agent TUIs, but also web servers, and personal apps.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125712417690910720/img/FXS_6AaTz9bpqGBV.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>oh in @uisdk you can make any popup responsive by using the presentation=auto prop. Popover on desktop and</title>
@@ -780,7 +796,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125713695233970521</guid>
       <pubDate>Wed, 25 Nov 2026 22:10:13 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125712417690910720/img/FXS_6AaTz9bpqGBV.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p>]]></description>
     </item>
     <item>
       <title>Time to watch Project Hail Mary again.</title>
@@ -956,7 +972,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125290821394276589</guid>
       <pubDate>Tue, 24 Nov 2026 18:09:52 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p>]]></description>
+      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>7 weeks since Paper Mono launched, and so many folks have been DMing me beautiful artwork with the</title>
@@ -1060,7 +1076,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125005793883980054</guid>
       <pubDate>Mon, 23 Nov 2026 23:17:16 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125005315276218369/img/fUK0a3CIqjGJwlb6.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p>]]></description>
     </item>
     <item>
       <title>It&apos;s magic being able to easily connect to a Windows Rex server from macOS (or vice versa), and</title>
@@ -1460,7 +1476,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2123167959686496690</guid>
       <pubDate>Wed, 18 Nov 2026 21:34:22 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex has really powerful Lua scripting that our beta group has been using to huge effect. We expanded it today with `rex.ui`: a way to build automations that require user interaction. <br><br>The way this works with multiple clients: the choice pops up on all attached clients. The first</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123043561985765377/img/ExjNTsFbWc870vHz.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Rex has really powerful Lua scripting that our beta group has been using to huge effect. We expanded it today with `rex.ui`: a way to build automations that require user interaction. <br><br>The way this works with multiple clients: the choice pops up on all attached clients. The first</p>]]></description>
     </item>
     <item>
       <title>as an aside I built the slides here in @paper with Claude in about 7 minutes. i fucking</title>
@@ -1589,22 +1605,6 @@
       <pubDate>Wed, 18 Nov 2026 10:42:28 GMT</pubDate>
       <author>@zerocam_app</author>
       <description><![CDATA[<p>zerocam 7 soon on App Store</p><p><img src="https://pbs.twimg.com/media/HXZgY0raAAEnuut?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HXZgjwraQAAV37f?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>the world we live in now: extremely smart and aggressive hacking agents and poorly written slop services. gonna</title>
-      <link>https://x.com/almonk/status/2122992593630040366</link>
-      <guid isPermaLink="true">https://x.com/almonk/status/2122992593630040366</guid>
-      <pubDate>Wed, 18 Nov 2026 09:57:32 GMT</pubDate>
-      <author>@almonk</author>
-      <description><![CDATA[<p>the world we live in now: extremely smart and aggressive hacking agents and poorly written slop services. gonna be a fun couple of years.</p>]]></description>
-    </item>
-    <item>
-      <title>There&apos;s still so much UI to build.</title>
-      <link>https://x.com/shadcn/status/2122979613689401643</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2122979613689401643</guid>
-      <pubDate>Wed, 18 Nov 2026 09:05:57 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>There&apos;s still so much UI to build.</p>]]></description>
     </item>
   </channel>
 </rss>
