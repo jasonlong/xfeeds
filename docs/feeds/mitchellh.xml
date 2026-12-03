@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>In case anyone forgot what original, creative, tasteful web design looked like, it looked like this. And it&apos;s</title>
+      <link>https://x.com/mitchellh/status/2128550370628845705</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2128550370628845705</guid>
+      <pubDate>Thu, 03 Dec 2026 18:02:09 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>In case anyone forgot what original, creative, tasteful web design looked like, it looked like this. And it&apos;s beautiful. And thoughtful. And is filled with fun little easter eggs (try cmd-dragging some blocks, also those &quot;pucks&quot; are draggable maybe). https://superlogical.com/rex</p><p><img src="https://pbs.twimg.com/media/HYogwR2a4AAAp5g?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HYogxabbQAAyrw-?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HYogyS_akAEoNf_?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HYogy4lbMAAM61x?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux</title>
       <link>https://x.com/mitchellh/status/2128542537535365125</link>
       <guid isPermaLink="true">https://x.com/mitchellh/status/2128542537535365125</guid>
@@ -114,7 +122,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2123167959686496690</guid>
       <pubDate>Wed, 18 Nov 2026 21:34:22 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex has really powerful Lua scripting that our beta group has been using to huge effect. We expanded it today with `rex.ui`: a way to build automations that require user interaction. <br><br>The way this works with multiple clients: the choice pops up on all attached clients. The first</p>]]></description>
+      <description><![CDATA[<p>Rex has really powerful Lua scripting that our beta group has been using to huge effect. We expanded it today with `rex.ui`: a way to build automations that require user interaction. <br><br>The way this works with multiple clients: the choice pops up on all attached clients. The first</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123043561985765377/img/ExjNTsFbWc870vHz.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>The Rex for Windows alpha begins today! I think this is a better terminal than Windows Terminal, and</title>
@@ -122,7 +130,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2122731286175580550</guid>
       <pubDate>Tue, 17 Nov 2026 16:39:11 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>The Rex for Windows alpha begins today! I think this is a better terminal than Windows Terminal, and I think WT is pretty good. Nick did an amazing job here, I think you’re about to feel one of the snappiest, most beautifully rendered Windows apps ever. <br><br>This is all Nicks</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2122714417162825728/img/xhBXuBm0KyCxDnki.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>The Rex for Windows alpha begins today! I think this is a better terminal than Windows Terminal, and I think WT is pretty good. Nick did an amazing job here, I think you’re about to feel one of the snappiest, most beautifully rendered Windows apps ever. <br><br>This is all Nicks</p>]]></description>
     </item>
     <item>
       <title>@migueldeicaza lol. (Markov robot)</title>
@@ -146,7 +154,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2122464126240989217</guid>
       <pubDate>Mon, 16 Nov 2026 22:57:35 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex demo time: magical and automatic remote copy/paste, drag/drop, and port forwarding (e.g. open web servers running on remote machines in your local browser). Plus, showcasing some of the internal plumbing that powers this and how you can hook into it with Lua scripting.<br><br>Our</p>]]></description>
+      <description><![CDATA[<p>Rex demo time: magical and automatic remote copy/paste, drag/drop, and port forwarding (e.g. open web servers running on remote machines in your local browser). Plus, showcasing some of the internal plumbing that powers this and how you can hook into it with Lua scripting.<br><br>Our</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2122463229016502272/img/4CF0IV6Xgrr7z1Ft.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Appreciate it! I think I speak for everyone at Superlogical that we’re tired of software that feels like</title>
@@ -803,14 +811,6 @@
       <pubDate>Fri, 14 Aug 2026 19:27:11 GMT</pubDate>
       <author>@mitchellh</author>
       <description><![CDATA[<p>Look how good these themes are. They permeate through the app plus into the terminal. <br><br>We built out a set of 41 fully original human designer curated themes. We also built a full in browser theme editor. <br><br>The plan is to open source with a permissive license and package them all</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2088310823013752832/img/SGoa2NJ_JQGT6Qm4.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>I&apos;m so incredibly tired of seeing low-effort AI-designed web pages. I basically bounce off any new product immediately</title>
-      <link>https://x.com/mitchellh/status/2087939678695805147</link>
-      <guid isPermaLink="true">https://x.com/mitchellh/status/2087939678695805147</guid>
-      <pubDate>Thu, 13 Aug 2026 16:29:46 GMT</pubDate>
-      <author>@mitchellh</author>
-      <description><![CDATA[<p>I&apos;m so incredibly tired of seeing low-effort AI-designed web pages. I basically bounce off any new product immediately when I see it (never get a chance to judge the product itself). Lots of thin lines, glowy styles, inconsistent fonts, lots of monospace. You know who you are.</p>]]></description>
     </item>
   </channel>
 </rss>
