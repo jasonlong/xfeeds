@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>This really blew up. So here&apos;s a little more since there&apos;s some curiosity... The sound for the video</title>
+      <link>https://x.com/almonk/status/2128916054646628354</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2128916054646628354</guid>
+      <pubDate>Fri, 04 Dec 2026 18:15:15 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p>This really blew up. So here&apos;s a little more since there&apos;s some curiosity...<br><br>The sound for the video is also entirely synthesised in Web Audio with reverb and other effects added per track. This is part of the reason I didn&apos;t use something like Blender directly: web technologies</p><p><img src="https://pbs.twimg.com/media/HYttO5lWgAE742_?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HYttaa7W0AApBbZ?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HYrzxo_WoAE9620?format=jpg&amp;name=240x240" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>Here are some of the other ways we&apos;ve been using the tldraw MCP:</title>
       <link>https://x.com/tldraw/status/2128897424324493422</link>
       <guid isPermaLink="true">https://x.com/tldraw/status/2128897424324493422</guid>
@@ -100,7 +108,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2128604614530641954</guid>
       <pubDate>Thu, 03 Dec 2026 21:37:42 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>I love this little QR code boi. The web animation apis are absolutely goated.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128604196110749697/img/pTMRKiWy0tyxjxI3.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>I love this little QR code boi. The web animation apis are absolutely goated.</p>]]></description>
     </item>
     <item>
       <title>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into</title>
@@ -268,7 +276,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128482685714837748</guid>
       <pubDate>Thu, 03 Dec 2026 13:33:12 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>ui-sdk is now available as a base in shadcn/ui.</p>]]></description>
+      <description><![CDATA[<p>ui-sdk is now available as a base in shadcn/ui.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128482335523786752/img/pLXiTESN-q2ZNLC-.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>1) What This is built using UI SDK and then agents using the tools to operate the mixer</title>
@@ -516,7 +524,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2127875453444661500</guid>
       <pubDate>Tue, 01 Dec 2026 21:20:16 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>Rasmus has been such a huge influence since the very beginning. A true polymath of the digital arts.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127824564373856256/img/g8kY9hzKZphG3hZ-.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Rasmus has been such a huge influence since the very beginning. A true polymath of the digital arts.</p>]]></description>
     </item>
     <item>
       <title>The death of the Cursor brand is none of my business but I do think it was the</title>
@@ -564,7 +572,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127801686261698573</guid>
       <pubDate>Tue, 01 Dec 2026 16:27:09 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Some problems are easier to understand if you can visualize them.<br><br>With the tldraw MCP, you can ask your agent to lay a complex topic out on the canvas instead of handing you another wall of text.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127801634185195520/img/JSMR05V3phOERjt5.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Some problems are easier to understand if you can visualize them.<br><br>With the tldraw MCP, you can ask your agent to lay a complex topic out on the canvas instead of handing you another wall of text.</p>]]></description>
     </item>
     <item>
       <title>So long, Merge pull request button.</title>
@@ -588,7 +596,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127733922071249002</guid>
       <pubDate>Tue, 01 Dec 2026 11:57:53 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Poetry in motion</p><p><img src="https://pbs.twimg.com/media/HXyHnxHbAAAo0vv?format=png&amp;name=240x240" alt=""></p>]]></description>
+      <description><![CDATA[<p>Poetry in motion</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127731931466833920/img/873bM5fx9yDEPaNE.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HXyHnxHbAAAo0vv?format=png&amp;name=240x240" alt=""></p>]]></description>
     </item>
     <item>
       <title>You may think I&apos;m out of touch. You may think it&apos;s because I&apos;m 10 years behind. But it&apos;s</title>
@@ -604,7 +612,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127556477418402222</guid>
       <pubDate>Tue, 01 Dec 2026 00:12:46 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>the most interesting people on this site are doing things with tldraw</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127546396035170304/img/DK8_wVkZNfvGHeTp.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>the most interesting people on this site are doing things with tldraw</p>]]></description>
     </item>
     <item>
       <title>me trying to make small talk at the club</title>
@@ -652,7 +660,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127432736545624146</guid>
       <pubDate>Mon, 30 Nov 2026 16:01:04 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Lucia will appreciate this.</p>]]></description>
+      <description><![CDATA[<p>Lucia will appreciate this.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127416058906591234/img/XRZqVbLejlFzVaCj.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Media post</title>
@@ -1100,7 +1108,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125713695233970521</guid>
       <pubDate>Wed, 25 Nov 2026 22:10:13 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p>]]></description>
+      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125712417690910720/img/FXS_6AaTz9bpqGBV.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Time to watch Project Hail Mary again.</title>
@@ -1597,14 +1605,6 @@
       <pubDate>Fri, 20 Nov 2026 16:20:20 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>How we&apos;re building UI SDK to be agent-first, part 3:<br><br>We&apos;ve built in observability and history. Every change in your UI tells you what changed and who made it, you or the agent.<br><br>That gives you seek and undo for free. Go back to any point, or undo only the agent’s work.</p><p><img src="https://pbs.twimg.com/media/HXlNF4wbgAAo-u7?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>It’s time for a Wunderlist comeback.</title>
-      <link>https://x.com/avstorm/status/2123765754470265118</link>
-      <guid isPermaLink="true">https://x.com/avstorm/status/2123765754470265118</guid>
-      <pubDate>Fri, 20 Nov 2026 13:09:48 GMT</pubDate>
-      <author>@avstorm</author>
-      <description><![CDATA[<p>It’s time for a Wunderlist comeback.</p><p><img src="https://pbs.twimg.com/media/HXkhsRdWcAA7Z5R?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>

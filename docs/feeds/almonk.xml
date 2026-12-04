@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>This really blew up. So here&apos;s a little more since there&apos;s some curiosity... The sound for the video</title>
+      <link>https://x.com/almonk/status/2128916054646628354</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2128916054646628354</guid>
+      <pubDate>Fri, 04 Dec 2026 18:15:15 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p>This really blew up. So here&apos;s a little more since there&apos;s some curiosity...<br><br>The sound for the video is also entirely synthesised in Web Audio with reverb and other effects added per track. This is part of the reason I didn&apos;t use something like Blender directly: web technologies</p><p><img src="https://pbs.twimg.com/media/HYttO5lWgAE742_?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HYttaa7W0AApBbZ?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HYrzxo_WoAE9620?format=jpg&amp;name=240x240" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>A lot of people asked about how I made this video and the various UI videos on the</title>
       <link>https://x.com/almonk/status/2128782424326738428</link>
       <guid isPermaLink="true">https://x.com/almonk/status/2128782424326738428</guid>
@@ -34,7 +42,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2128604614530641954</guid>
       <pubDate>Thu, 03 Dec 2026 21:37:42 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>I love this little QR code boi. The web animation apis are absolutely goated.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128604196110749697/img/pTMRKiWy0tyxjxI3.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>I love this little QR code boi. The web animation apis are absolutely goated.</p>]]></description>
     </item>
     <item>
       <title>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into</title>
@@ -106,7 +114,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2127875453444661500</guid>
       <pubDate>Tue, 01 Dec 2026 21:20:16 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>Rasmus has been such a huge influence since the very beginning. A true polymath of the digital arts.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127824564373856256/img/g8kY9hzKZphG3hZ-.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Rasmus has been such a huge influence since the very beginning. A true polymath of the digital arts.</p>]]></description>
     </item>
     <item>
       <title>The death of the Cursor brand is none of my business but I do think it was the</title>
@@ -803,14 +811,6 @@
       <pubDate>Tue, 06 Oct 2026 09:27:56 GMT</pubDate>
       <author>@almonk</author>
       <description><![CDATA[<p>So much this. ai is an incredible photocopier for software, but a photocopy only gets you so far.</p>]]></description>
-    </item>
-    <item>
-      <title>Circa 2013 I think. Found this gem in the camera roll from my first week @GoCardless. @greybaker @harrymarr</title>
-      <link>https://x.com/almonk/status/2107163305542611304</link>
-      <guid isPermaLink="true">https://x.com/almonk/status/2107163305542611304</guid>
-      <pubDate>Mon, 05 Oct 2026 17:37:35 GMT</pubDate>
-      <author>@almonk</author>
-      <description><![CDATA[<p>Circa 2013 I think. Found this gem in the camera roll from my first week @GoCardless. @greybaker @harrymarr @hirokitakeuchi @t_blom @milosgajdos @nabeelqu @feelepxyz @mattjackrob crowded round something or other.</p><p><img src="https://pbs.twimg.com/media/HT4l24MWIAAMRks?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
