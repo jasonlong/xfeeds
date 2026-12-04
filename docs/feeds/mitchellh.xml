@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>I have Coldplay&apos;s &quot;Fix You&quot; stuck in repeat in my head whenever I&apos;m working with AI agents, and</title>
+      <link>https://x.com/mitchellh/status/2128939881149907351</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2128939881149907351</guid>
+      <pubDate>Fri, 04 Dec 2026 19:49:56 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>I have Coldplay&apos;s &quot;Fix You&quot; stuck in repeat in my head whenever I&apos;m working with AI agents, and they&apos;re confidently just doing their flawed, crappy work, and I&apos;m just doing my best to fix them. The lyrics are perfect for it:<br><br>&gt; When you try your best, but you don’t succeed<br>&gt; When</p>]]></description>
+    </item>
+    <item>
       <title>This is a prime example of a true professional augmented with AI. Well worth a read. I can’t</title>
       <link>https://x.com/mitchellh/status/2128880025663680999</link>
       <guid isPermaLink="true">https://x.com/mitchellh/status/2128880025663680999</guid>
@@ -98,7 +106,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125290821394276589</guid>
       <pubDate>Tue, 24 Nov 2026 18:09:52 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p>]]></description>
     </item>
     <item>
       <title>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship</title>
@@ -106,7 +114,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125005793883980054</guid>
       <pubDate>Mon, 23 Nov 2026 23:17:16 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p>]]></description>
+      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125005315276218369/img/fUK0a3CIqjGJwlb6.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>It&apos;s magic being able to easily connect to a Windows Rex server from macOS (or vice versa), and</title>
@@ -803,14 +811,6 @@
       <pubDate>Sun, 16 Aug 2026 21:34:00 GMT</pubDate>
       <author>@mitchellh</author>
       <description><![CDATA[<p>Something I routinely am in awe about is the compute amplification every commit has today vs. 20 years ago, at least personally. <br><br>Back then, my personal computer was only non-idle when I was working locally. I ran tests locally. When I pushed, there was no CI. The tests</p>]]></description>
-    </item>
-    <item>
-      <title>A couple more notes on this: First, the xterm.js benchmarks were very noisy. A lot of the results</title>
-      <link>https://x.com/mitchellh/status/2088383346439336232</link>
-      <guid isPermaLink="true">https://x.com/mitchellh/status/2088383346439336232</guid>
-      <pubDate>Fri, 14 Aug 2026 21:52:44 GMT</pubDate>
-      <author>@mitchellh</author>
-      <description><![CDATA[<p>A couple more notes on this:<br><br>First, the xterm.js benchmarks were very noisy. A lot of the results relied on whether they got lucky with the V8 JIT/inliner. e.g. the frame times for ASCII ranged from 20us to 100us (!!!). For the purpose of optimism, I only used the fastest times</p><p><img src="https://pbs.twimg.com/media/HPtnSFwboAAHICD?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HPtnTA7bYAE6600?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HPtnT8qbUAAjc6M?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HPtnUh_bYAAj8kz?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>

@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>I have Coldplay&apos;s &quot;Fix You&quot; stuck in repeat in my head whenever I&apos;m working with AI agents, and</title>
+      <link>https://x.com/mitchellh/status/2128939881149907351</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2128939881149907351</guid>
+      <pubDate>Fri, 04 Dec 2026 19:49:56 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>I have Coldplay&apos;s &quot;Fix You&quot; stuck in repeat in my head whenever I&apos;m working with AI agents, and they&apos;re confidently just doing their flawed, crappy work, and I&apos;m just doing my best to fix them. The lyrics are perfect for it:<br><br>&gt; When you try your best, but you don’t succeed<br>&gt; When</p>]]></description>
+    </item>
+    <item>
       <title>So how long before GitHub puts the README above the code view? I say in a few months.</title>
       <link>https://x.com/shadcn/status/2128926143340503219</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2128926143340503219</guid>
@@ -1292,7 +1300,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125290821394276589</guid>
       <pubDate>Tue, 24 Nov 2026 18:09:52 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p>]]></description>
     </item>
     <item>
       <title>7 weeks since Paper Mono launched, and so many folks have been DMing me beautiful artwork with the</title>
@@ -1396,7 +1404,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125005793883980054</guid>
       <pubDate>Mon, 23 Nov 2026 23:17:16 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p>]]></description>
+      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125005315276218369/img/fUK0a3CIqjGJwlb6.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>It&apos;s magic being able to easily connect to a Windows Rex server from macOS (or vice versa), and</title>
@@ -1597,14 +1605,6 @@
       <pubDate>Fri, 20 Nov 2026 17:10:09 GMT</pubDate>
       <author>@paper</author>
       <description><![CDATA[<p>Lovable friends: you can now prompt directly to and from Paper! 🎉</p><p><img src="https://pbs.twimg.com/media/HXjzVOdXIAAt7-M?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Media post</title>
-      <link>https://x.com/shadcn/status/2123813709047087254</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2123813709047087254</guid>
-      <pubDate>Fri, 20 Nov 2026 16:20:21 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p></p>]]></description>
     </item>
   </channel>
 </rss>
