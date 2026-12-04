@@ -7,6 +7,30 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>Alright let&apos;s talk about how we&apos;re building @uisdk to be agent-first. UI SDK has first-class WebMCP support. UI</title>
+      <link>https://x.com/shadcn/status/2128869009710076272</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128869009710076272</guid>
+      <pubDate>Fri, 04 Dec 2026 15:08:19 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>Alright let&apos;s talk about how we&apos;re building @uisdk to be agent-first.<br><br>UI SDK has first-class WebMCP support. UI built with the SDK comes with its own tools. Agents read your components and call their actions directly. No screenshots. No clicking around.<br><br>In our benchmark: ~50%</p><p><img src="https://pbs.twimg.com/media/HXaIoAhbUAA_QK7?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
+      <title>If you&apos;re wondering why we&apos;re building @uisdk, why we&apos;re rethinking the primitives and why we rebuilt the component</title>
+      <link>https://x.com/shadcn/status/2128869004983030215</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128869004983030215</guid>
+      <pubDate>Fri, 04 Dec 2026 15:08:17 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>If you&apos;re wondering why we&apos;re building @uisdk, why we&apos;re rethinking the primitives and why we rebuilt the component library layer, watch this clip from @mitchellh <br><br>&quot;No human interaction should be possible without that same interaction being computer-driveable...&quot;</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128866283194138624/img/R9F0u55dyA7iAstt.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
+      <title>We&apos;ve long admired the team over at Good Systems - the creators of @GoodnotesApp - so we&apos;re very</title>
+      <link>https://x.com/tldraw/status/2128866433111339068</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2128866433111339068</guid>
+      <pubDate>Fri, 04 Dec 2026 14:58:04 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>We&apos;ve long admired the team over at Good Systems - the creators of<br>@GoodnotesApp - so we&apos;re very excited to be powering exciting products launching soon. Watch this space, more to come.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128866417189732352/img/GK7chS8gvQs4_KC3.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>I&apos;ve created starter kits for @laravel and @uisdk. Available for Laravel PHP, Rust and Go. UI SDK means</title>
       <link>https://x.com/shadcn/status/2128842469789856087</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2128842469789856087</guid>
@@ -212,7 +236,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128482685714837748</guid>
       <pubDate>Thu, 03 Dec 2026 13:33:12 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>ui-sdk is now available as a base in shadcn/ui.</p>]]></description>
+      <description><![CDATA[<p>ui-sdk is now available as a base in shadcn/ui.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128482335523786752/img/pLXiTESN-q2ZNLC-.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>1) What This is built using UI SDK and then agents using the tools to operate the mixer</title>
@@ -220,7 +244,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128467563319267600</guid>
       <pubDate>Thu, 03 Dec 2026 12:33:06 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>1) What<br><br>This is built using UI SDK and then agents using the tools to operate the mixer 🤯<br><br>Insane demo.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128464217237757952/img/D6-fIEGXCLIwNM69.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>1) What<br><br>This is built using UI SDK and then agents using the tools to operate the mixer 🤯<br><br>Insane demo.</p>]]></description>
     </item>
     <item>
       <title>me on yr timeline today, telling you to use Rex</title>
@@ -252,7 +276,7 @@
       <guid isPermaLink="true">https://x.com/avstorm/status/2128391031288893876</guid>
       <pubDate>Thu, 03 Dec 2026 07:29:00 GMT</pubDate>
       <author>@avstorm</author>
-      <description><![CDATA[<p>The craft and strategy behind Google’s new visual language.<br><br>https://design.google/library/google-ai-era-visual-identity…</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128390629004541952/img/kxbvrXEfuszgTywp.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>The craft and strategy behind Google’s new visual language.<br><br>https://design.google/library/google-ai-era-visual-identity…</p>]]></description>
     </item>
     <item>
       <title>Sometimes you need to look at the way things have been for decades and say &quot;let&apos;s change that.&quot;</title>
@@ -316,7 +340,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128188094880878891</guid>
       <pubDate>Wed, 02 Dec 2026 18:02:36 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128167142965092352/img/8gJFvqHB5cbN67lB.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p>]]></description>
     </item>
     <item>
       <title>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As</title>
@@ -324,7 +348,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128186970086277237</guid>
       <pubDate>Wed, 02 Dec 2026 17:58:08 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As of this release, you can press Cmd+K (Ctrl+K on Windows and Linux) to open the new command palette, then start typing to search and run actions, jump to pages, or change</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128186953862623232/img/F92c71LsgAFYHdYz.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As of this release, you can press Cmd+K (Ctrl+K on Windows and Linux) to open the new command palette, then start typing to search and run actions, jump to pages, or change</p>]]></description>
     </item>
     <item>
       <title>We’ve just released version 5.7 of the tldraw SDK. This release adds a new command palette, task lists</title>
@@ -348,7 +372,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128117452911362229</guid>
       <pubDate>Wed, 02 Dec 2026 13:21:53 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p>]]></description>
+      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128117249017823232/img/avQm6GnNs3iSasYz.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>cc @z0oks</title>
@@ -372,7 +396,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128096374956949855</guid>
       <pubDate>Wed, 02 Dec 2026 11:58:08 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Screens within screens</p>]]></description>
+      <description><![CDATA[<p>Screens within screens</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128096342883086336/img/AeGYL0DJGofub27W.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>I guess I&apos;m doing some kinda &quot;advent of Rex&quot; miniseries. Today: screen savers, pointless software, and why that&apos;s</title>
@@ -484,7 +508,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127809717489799458</guid>
       <pubDate>Tue, 01 Dec 2026 16:59:04 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>What does an observability tool look like when AI agents work alongside engineers?<br><br>@honeycombio built Canvas, a multiplayer AI workspace, on the tldraw SDK. Select a chart, ask an agent about it, and bindings map that selection back to the Honeycomb query behind it.<br><br>Here&apos;s how</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127809704256790530/img/hGPuA3LKZ5SOX2JP.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>What does an observability tool look like when AI agents work alongside engineers?<br><br>@honeycombio built Canvas, a multiplayer AI workspace, on the tldraw SDK. Select a chart, ask an agent about it, and bindings map that selection back to the Honeycomb query behind it.<br><br>Here&apos;s how</p>]]></description>
     </item>
     <item>
       <title>After thinking about it for four years, I&apos;ve decided to remove the canvas-colored outlines from text.</title>
@@ -492,7 +516,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127802708228702692</guid>
       <pubDate>Tue, 01 Dec 2026 16:31:12 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>After thinking about it for four years, I&apos;ve decided to remove the canvas-colored outlines from text.</p>]]></description>
+      <description><![CDATA[<p>After thinking about it for four years, I&apos;ve decided to remove the canvas-colored outlines from text.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127802384164261888/img/na9bcxaTDm2mEqUu.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Check out some of the other ways we&apos;ve been using the tldraw MCP:</title>
@@ -532,7 +556,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127733922071249002</guid>
       <pubDate>Tue, 01 Dec 2026 11:57:53 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Poetry in motion</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127731931466833920/img/873bM5fx9yDEPaNE.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HXyHnxHbAAAo0vv?format=png&amp;name=240x240" alt=""></p>]]></description>
+      <description><![CDATA[<p>Poetry in motion</p><p><img src="https://pbs.twimg.com/media/HXyHnxHbAAAo0vv?format=png&amp;name=240x240" alt=""></p>]]></description>
     </item>
     <item>
       <title>You may think I&apos;m out of touch. You may think it&apos;s because I&apos;m 10 years behind. But it&apos;s</title>
@@ -548,7 +572,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127556477418402222</guid>
       <pubDate>Tue, 01 Dec 2026 00:12:46 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>the most interesting people on this site are doing things with tldraw</p>]]></description>
+      <description><![CDATA[<p>the most interesting people on this site are doing things with tldraw</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127546396035170304/img/DK8_wVkZNfvGHeTp.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>me trying to make small talk at the club</title>
@@ -596,7 +620,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127432736545624146</guid>
       <pubDate>Mon, 30 Nov 2026 16:01:04 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Lucia will appreciate this.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127416058906591234/img/XRZqVbLejlFzVaCj.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Lucia will appreciate this.</p>]]></description>
     </item>
     <item>
       <title>Media post</title>
@@ -780,7 +804,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2126391627321393230</guid>
       <pubDate>Fri, 27 Nov 2026 19:04:05 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>The tldraw MCP works in both directions.<br><br>Sketch a rough wireframe on the canvas, point your agent at it, and have it build it.</p>]]></description>
+      <description><![CDATA[<p>The tldraw MCP works in both directions.<br><br>Sketch a rough wireframe on the canvas, point your agent at it, and have it build it.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126391609126510592/img/WB_LJ9wJqcBgjT5Z.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Media post</title>
@@ -1581,30 +1605,6 @@
       <pubDate>Thu, 19 Nov 2026 20:40:25 GMT</pubDate>
       <author>@mitchellh</author>
       <description><![CDATA[<p>This is super cool, and exposes a recently shipped feature I&apos;ve been meaning to share: Rex now works across SSH, including one command to install over SSH: `rex server install ssh://&lt;address&gt;` and then you&apos;re up and running! Works in all our clients too.</p>]]></description>
-    </item>
-    <item>
-      <title>Rex on your vms</title>
-      <link>https://x.com/almonk/status/2123515762639790482</link>
-      <guid isPermaLink="true">https://x.com/almonk/status/2123515762639790482</guid>
-      <pubDate>Thu, 19 Nov 2026 20:36:25 GMT</pubDate>
-      <author>@almonk</author>
-      <description><![CDATA[<p>Rex on your vms</p>]]></description>
-    </item>
-    <item>
-      <title>I had the displeasure of being introduced as a “fan of design” today</title>
-      <link>https://x.com/almonk/status/2123502684070392256</link>
-      <guid isPermaLink="true">https://x.com/almonk/status/2123502684070392256</guid>
-      <pubDate>Thu, 19 Nov 2026 19:44:27 GMT</pubDate>
-      <author>@almonk</author>
-      <description><![CDATA[<p>I had the displeasure of being introduced as a “fan of design” today</p>]]></description>
-    </item>
-    <item>
-      <title>we’ll hang this in the first @superlogical studio</title>
-      <link>https://x.com/almonk/status/2123502411516203264</link>
-      <guid isPermaLink="true">https://x.com/almonk/status/2123502411516203264</guid>
-      <pubDate>Thu, 19 Nov 2026 19:43:22 GMT</pubDate>
-      <author>@almonk</author>
-      <description><![CDATA[<p>we’ll hang this in the first @superlogical studio</p>]]></description>
     </item>
   </channel>
 </rss>

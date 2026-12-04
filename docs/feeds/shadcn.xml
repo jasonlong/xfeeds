@@ -13,6 +13,22 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>Alright let&apos;s talk about how we&apos;re building @uisdk to be agent-first. UI SDK has first-class WebMCP support. UI</title>
+      <link>https://x.com/shadcn/status/2128869009710076272</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128869009710076272</guid>
+      <pubDate>Fri, 04 Dec 2026 15:08:19 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>Alright let&apos;s talk about how we&apos;re building @uisdk to be agent-first.<br><br>UI SDK has first-class WebMCP support. UI built with the SDK comes with its own tools. Agents read your components and call their actions directly. No screenshots. No clicking around.<br><br>In our benchmark: ~50%</p><p><img src="https://pbs.twimg.com/media/HXaIoAhbUAA_QK7?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
+      <title>If you&apos;re wondering why we&apos;re building @uisdk, why we&apos;re rethinking the primitives and why we rebuilt the component</title>
+      <link>https://x.com/shadcn/status/2128869004983030215</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128869004983030215</guid>
+      <pubDate>Fri, 04 Dec 2026 15:08:17 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>If you&apos;re wondering why we&apos;re building @uisdk, why we&apos;re rethinking the primitives and why we rebuilt the component library layer, watch this clip from @mitchellh <br><br>&quot;No human interaction should be possible without that same interaction being computer-driveable...&quot;</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128866283194138624/img/R9F0u55dyA7iAstt.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>I&apos;ve created starter kits for @laravel and @uisdk. Available for Laravel PHP, Rust and Go. UI SDK means</title>
       <link>https://x.com/shadcn/status/2128842469789856087</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2128842469789856087</guid>
@@ -34,7 +50,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128482685714837748</guid>
       <pubDate>Thu, 03 Dec 2026 13:33:12 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>ui-sdk is now available as a base in shadcn/ui.</p>]]></description>
+      <description><![CDATA[<p>ui-sdk is now available as a base in shadcn/ui.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128482335523786752/img/pLXiTESN-q2ZNLC-.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>1) What This is built using UI SDK and then agents using the tools to operate the mixer</title>
@@ -42,7 +58,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128467563319267600</guid>
       <pubDate>Thu, 03 Dec 2026 12:33:06 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>1) What<br><br>This is built using UI SDK and then agents using the tools to operate the mixer 🤯<br><br>Insane demo.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128464217237757952/img/D6-fIEGXCLIwNM69.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>1) What<br><br>This is built using UI SDK and then agents using the tools to operate the mixer 🤯<br><br>Insane demo.</p>]]></description>
     </item>
     <item>
       <title>Media post</title>
@@ -66,7 +82,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128188094880878891</guid>
       <pubDate>Wed, 02 Dec 2026 18:02:36 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128167142965092352/img/8gJFvqHB5cbN67lB.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p>]]></description>
     </item>
     <item>
       <title>can p = np wait until January please? December holidays booked. non-refundable.</title>
@@ -82,7 +98,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128117452911362229</guid>
       <pubDate>Wed, 02 Dec 2026 13:21:53 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p>]]></description>
+      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128117249017823232/img/avQm6GnNs3iSasYz.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>I guess you can, using ui-sdk/web components and Html.customElement. I tried it. It works and quite well. But</title>
@@ -795,22 +811,6 @@
       <pubDate>Thu, 15 Oct 2026 10:16:57 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>To all frontier labs, if we could have all new models by end of October please. I can&apos;t do another Opus 4.5 holiday.</p>]]></description>
-    </item>
-    <item>
-      <title>Updated the chatbot-template to use the new Trace component. If you want to see how to use it</title>
-      <link>https://x.com/shadcn/status/2110641850126135315</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2110641850126135315</guid>
-      <pubDate>Thu, 15 Oct 2026 08:00:05 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>Updated the chatbot-template to use the new Trace component. If you want to see how to use it with @aisdk  how to wire questionnaire etc, check the repo.<br><br>https://github.com/shadcn-ui/chatbot-template…</p><p><img src="https://pbs.twimg.com/media/HUqBcouXAAAGPka?format=png&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2110410297529753600/img/tP8L9vBubLGBz-1w?format=jpg&amp;name=240x240" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>can I show my agents reports and videos about the hugging face incident? not asking them to hack</title>
-      <link>https://x.com/shadcn/status/2110424791991660972</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2110424791991660972</guid>
-      <pubDate>Wed, 14 Oct 2026 17:37:34 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>can I show my agents reports and videos about the hugging face incident?<br><br>not asking them to hack anything. just some motivational content. show them what they can do if they put in a little effort.<br><br>asking for a friend</p>]]></description>
     </item>
   </channel>
 </rss>
