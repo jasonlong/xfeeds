@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>This is a prime example of a true professional augmented with AI. Well worth a read. I can’t</title>
+      <link>https://x.com/mitchellh/status/2128880025663680999</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2128880025663680999</guid>
+      <pubDate>Fri, 04 Dec 2026 15:52:05 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>This is a prime example of a true professional augmented with AI. Well worth a read. I can’t tell you how many people asked me for “the prompt” to create our videos yesterday as if… there wasn’t much much much more skill involved.</p><p><img src="https://pbs.twimg.com/media/HYrzxo_WoAE9620?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HYrzzRtWsAAgJSf?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HYrz04PXMAAp7l9?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HYrz6SuXEAAGzmT?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>Herdr is not my enemy. The internet loves to manufacture drama and conflict and its distracting. Between the</title>
       <link>https://x.com/mitchellh/status/2128628387568812186</link>
       <guid isPermaLink="true">https://x.com/mitchellh/status/2128628387568812186</guid>
@@ -34,7 +42,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2128542537535365125</guid>
       <pubDate>Thu, 03 Dec 2026 17:31:02 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128541293550993408/img/fsDnA03bDbq0zqkb.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p>]]></description>
     </item>
     <item>
       <title>Sometimes you need to look at the way things have been for decades and say &quot;let&apos;s change that.&quot;</title>
@@ -98,7 +106,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125005793883980054</guid>
       <pubDate>Mon, 23 Nov 2026 23:17:16 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125005315276218369/img/fUK0a3CIqjGJwlb6.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p>]]></description>
     </item>
     <item>
       <title>It&apos;s magic being able to easily connect to a Windows Rex server from macOS (or vice versa), and</title>
@@ -130,7 +138,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2123167959686496690</guid>
       <pubDate>Wed, 18 Nov 2026 21:34:22 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex has really powerful Lua scripting that our beta group has been using to huge effect. We expanded it today with `rex.ui`: a way to build automations that require user interaction. <br><br>The way this works with multiple clients: the choice pops up on all attached clients. The first</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123043561985765377/img/ExjNTsFbWc870vHz.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Rex has really powerful Lua scripting that our beta group has been using to huge effect. We expanded it today with `rex.ui`: a way to build automations that require user interaction. <br><br>The way this works with multiple clients: the choice pops up on all attached clients. The first</p>]]></description>
     </item>
     <item>
       <title>The Rex for Windows alpha begins today! I think this is a better terminal than Windows Terminal, and</title>
@@ -138,7 +146,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2122731286175580550</guid>
       <pubDate>Tue, 17 Nov 2026 16:39:11 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>The Rex for Windows alpha begins today! I think this is a better terminal than Windows Terminal, and I think WT is pretty good. Nick did an amazing job here, I think you’re about to feel one of the snappiest, most beautifully rendered Windows apps ever. <br><br>This is all Nicks</p>]]></description>
+      <description><![CDATA[<p>The Rex for Windows alpha begins today! I think this is a better terminal than Windows Terminal, and I think WT is pretty good. Nick did an amazing job here, I think you’re about to feel one of the snappiest, most beautifully rendered Windows apps ever. <br><br>This is all Nicks</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2122714417162825728/img/xhBXuBm0KyCxDnki.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>@migueldeicaza lol. (Markov robot)</title>
@@ -803,14 +811,6 @@
       <pubDate>Fri, 14 Aug 2026 21:52:44 GMT</pubDate>
       <author>@mitchellh</author>
       <description><![CDATA[<p>A couple more notes on this:<br><br>First, the xterm.js benchmarks were very noisy. A lot of the results relied on whether they got lucky with the V8 JIT/inliner. e.g. the frame times for ASCII ranged from 20us to 100us (!!!). For the purpose of optimism, I only used the fastest times</p><p><img src="https://pbs.twimg.com/media/HPtnSFwboAAHICD?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HPtnTA7bYAE6600?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HPtnT8qbUAAjc6M?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HPtnUh_bYAAj8kz?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>libghostty for WebAssembly got a lot of love recently and is now very, very, very good. I spent</title>
-      <link>https://x.com/mitchellh/status/2088378990998524206</link>
-      <guid isPermaLink="true">https://x.com/mitchellh/status/2088378990998524206</guid>
-      <pubDate>Fri, 14 Aug 2026 21:35:26 GMT</pubDate>
-      <author>@mitchellh</author>
-      <description><![CDATA[<p>libghostty for WebAssembly got a lot of love recently and is now very, very, very good. I spent the day building harnesses and comparing to xterm.js and here are the results: faster at IO, faster at reflow, faster at rendering. Like, a lot a lot faster. <br><br>We now provide pre-built</p><p><img src="https://pbs.twimg.com/media/HPtnSFwboAAHICD?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HPtnTA7bYAE6600?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HPtnT8qbUAAjc6M?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HPtnUh_bYAAj8kz?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>

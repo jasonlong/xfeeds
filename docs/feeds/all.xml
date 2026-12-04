@@ -7,6 +7,22 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>god is moving</title>
+      <link>https://x.com/AREdotNA/status/2128884165944672404</link>
+      <guid isPermaLink="true">https://x.com/AREdotNA/status/2128884165944672404</guid>
+      <pubDate>Fri, 04 Dec 2026 16:08:32 GMT</pubDate>
+      <author>@AREdotNA</author>
+      <description><![CDATA[<p>god is moving</p><p><img src="https://pbs.twimg.com/media/HYs8rZDXgAAsBZC?format=jpg&amp;name=360x360" alt=""></p><p><img src="https://pbs.twimg.com/media/HYs8zDSWMAArEvX?format=jpg&amp;name=360x360" alt=""></p><p><img src="https://pbs.twimg.com/media/HYs84KhXQAA3rHB?format=jpg&amp;name=360x360" alt=""></p>]]></description>
+    </item>
+    <item>
+      <title>This is a prime example of a true professional augmented with AI. Well worth a read. I can’t</title>
+      <link>https://x.com/mitchellh/status/2128880025663680999</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2128880025663680999</guid>
+      <pubDate>Fri, 04 Dec 2026 15:52:05 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>This is a prime example of a true professional augmented with AI. Well worth a read. I can’t tell you how many people asked me for “the prompt” to create our videos yesterday as if… there wasn’t much much much more skill involved.</p><p><img src="https://pbs.twimg.com/media/HYrzxo_WoAE9620?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HYrzzRtWsAAgJSf?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HYrz04PXMAAp7l9?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HYrz6SuXEAAGzmT?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>Alright let&apos;s talk about how we&apos;re building @uisdk to be agent-first. UI SDK has first-class WebMCP support. UI</title>
       <link>https://x.com/shadcn/status/2128869009710076272</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2128869009710076272</guid>
@@ -156,7 +172,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2128542537535365125</guid>
       <pubDate>Thu, 03 Dec 2026 17:31:02 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128541293550993408/img/fsDnA03bDbq0zqkb.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p>]]></description>
     </item>
     <item>
       <title>After 2 months of beta testing, today we&apos;re releasing Rex for everyone. No more waitlist. It&apos;s time. https://superlogical.com/rex</title>
@@ -1348,7 +1364,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125005793883980054</guid>
       <pubDate>Mon, 23 Nov 2026 23:17:16 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125005315276218369/img/fUK0a3CIqjGJwlb6.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p>]]></description>
     </item>
     <item>
       <title>It&apos;s magic being able to easily connect to a Windows Rex server from macOS (or vice versa), and</title>
@@ -1589,22 +1605,6 @@
       <pubDate>Thu, 19 Nov 2026 22:20:43 GMT</pubDate>
       <author>@paper</author>
       <description><![CDATA[<p>Did you see that Paper shipped support for Cloud Agents this week?<br><br>Check out this tutorial from @harcourttt on how to get the most from Paper&apos;s remote MCP<br><br>Design from any agent, any place, any time</p><p><img src="https://pbs.twimg.com/media/HXhV63UasAA0DIM?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Thumbs? Nailed.</title>
-      <link>https://x.com/paper/status/2123538750080962602</link>
-      <guid isPermaLink="true">https://x.com/paper/status/2123538750080962602</guid>
-      <pubDate>Thu, 19 Nov 2026 22:07:46 GMT</pubDate>
-      <author>@paper</author>
-      <description><![CDATA[<p>Thumbs? Nailed.</p><p><img src="https://pbs.twimg.com/media/HXgp18hXkAAemR8?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>This is super cool, and exposes a recently shipped feature I&apos;ve been meaning to share: Rex now works</title>
-      <link>https://x.com/mitchellh/status/2123516770812387809</link>
-      <guid isPermaLink="true">https://x.com/mitchellh/status/2123516770812387809</guid>
-      <pubDate>Thu, 19 Nov 2026 20:40:25 GMT</pubDate>
-      <author>@mitchellh</author>
-      <description><![CDATA[<p>This is super cool, and exposes a recently shipped feature I&apos;ve been meaning to share: Rex now works across SSH, including one command to install over SSH: `rex server install ssh://&lt;address&gt;` and then you&apos;re up and running! Works in all our clients too.</p>]]></description>
     </item>
   </channel>
 </rss>
