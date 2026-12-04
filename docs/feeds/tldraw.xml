@@ -13,12 +13,28 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>Here are some of the other ways we&apos;ve been using the tldraw MCP:</title>
+      <link>https://x.com/tldraw/status/2128897424324493422</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2128897424324493422</guid>
+      <pubDate>Fri, 04 Dec 2026 17:01:13 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>Here are some of the other ways we&apos;ve been using the tldraw MCP:</p>]]></description>
+    </item>
+    <item>
+      <title>Every other week, we run our team retro on a tldraw file. Team members vote on what to</title>
+      <link>https://x.com/tldraw/status/2128897412442059147</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2128897412442059147</guid>
+      <pubDate>Fri, 04 Dec 2026 17:01:10 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>Every other week, we run our team retro on a tldraw file. Team members vote on what to discuss by adding shapes to sticky notes.<br><br>Before, we&apos;d nominate someone to count them and decide a running order. Now, the MCP does it for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128897376685531136/img/CsYMibKqsHJvMFNv.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>We&apos;ve long admired the team over at Good Systems - the creators of @GoodnotesApp - so we&apos;re very</title>
       <link>https://x.com/tldraw/status/2128866433111339068</link>
       <guid isPermaLink="true">https://x.com/tldraw/status/2128866433111339068</guid>
       <pubDate>Fri, 04 Dec 2026 14:58:04 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>We&apos;ve long admired the team over at Good Systems - the creators of<br>@GoodnotesApp - so we&apos;re very excited to be powering exciting products launching soon. Watch this space, more to come.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128866417189732352/img/GK7chS8gvQs4_KC3.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>We&apos;ve long admired the team over at Good Systems - the creators of<br>@GoodnotesApp - so we&apos;re very excited to be powering exciting products launching soon. Watch this space, more to come.</p>]]></description>
     </item>
     <item>
       <title>Download free for Mac, Linux, and Windows</title>
@@ -50,7 +66,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128186970086277237</guid>
       <pubDate>Wed, 02 Dec 2026 17:58:08 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As of this release, you can press Cmd+K (Ctrl+K on Windows and Linux) to open the new command palette, then start typing to search and run actions, jump to pages, or change</p>]]></description>
+      <description><![CDATA[<p>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As of this release, you can press Cmd+K (Ctrl+K on Windows and Linux) to open the new command palette, then start typing to search and run actions, jump to pages, or change</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128186953862623232/img/F92c71LsgAFYHdYz.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>We’ve just released version 5.7 of the tldraw SDK. This release adds a new command palette, task lists</title>
@@ -66,7 +82,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128096374956949855</guid>
       <pubDate>Wed, 02 Dec 2026 11:58:08 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Screens within screens</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128096342883086336/img/AeGYL0DJGofub27W.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Screens within screens</p>]]></description>
     </item>
     <item>
       <title>Welcome to your tldraw wrapped 2027 🎁 Arrow Freak You made 529 arrows this year. Way to go!</title>
@@ -82,7 +98,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127809717489799458</guid>
       <pubDate>Tue, 01 Dec 2026 16:59:04 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>What does an observability tool look like when AI agents work alongside engineers?<br><br>@honeycombio built Canvas, a multiplayer AI workspace, on the tldraw SDK. Select a chart, ask an agent about it, and bindings map that selection back to the Honeycomb query behind it.<br><br>Here&apos;s how</p>]]></description>
+      <description><![CDATA[<p>What does an observability tool look like when AI agents work alongside engineers?<br><br>@honeycombio built Canvas, a multiplayer AI workspace, on the tldraw SDK. Select a chart, ask an agent about it, and bindings map that selection back to the Honeycomb query behind it.<br><br>Here&apos;s how</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127809704256790530/img/hGPuA3LKZ5SOX2JP.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>After thinking about it for four years, I&apos;ve decided to remove the canvas-colored outlines from text.</title>
@@ -795,22 +811,6 @@
       <pubDate>Tue, 13 Oct 2026 17:20:31 GMT</pubDate>
       <author>@tldraw</author>
       <description><![CDATA[<p>You can now run embeds inside the new tldraw plugin for @ChatGPT. Here&apos;s Astra rendering an ESP32 pet cat app, with her behaviour drawn as a statechart underneath, so it can be checked before it&apos;s flashed.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2110058083565404160/img/9dbM6IXR4Lsu2JJG.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Media post</title>
-      <link>https://x.com/tldraw/status/2110045020921246132</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2110045020921246132</guid>
-      <pubDate>Tue, 13 Oct 2026 16:28:30 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p></p>]]></description>
-    </item>
-    <item>
-      <title>&apos;Don&apos;t invent your own process&apos; was one of the most important things @spencertasch, tldraw&apos;s US sales lead, learned</title>
-      <link>https://x.com/tldraw/status/2110022520854462631</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2110022520854462631</guid>
-      <pubDate>Tue, 13 Oct 2026 14:59:05 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p>&apos;Don&apos;t invent your own process&apos; was one of the most important things @spencertasch, tldraw&apos;s US sales lead, learned when trying to get his PRs merged.<br><br>Here&apos;s what else he&apos;s discovered so far:</p>]]></description>
     </item>
   </channel>
 </rss>
