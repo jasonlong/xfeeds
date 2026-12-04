@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>So how long before GitHub puts the README above the code view? I say in a few months.</title>
+      <link>https://x.com/shadcn/status/2128926143340503219</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128926143340503219</guid>
+      <pubDate>Fri, 04 Dec 2026 18:55:20 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>So how long before GitHub puts the README above the code view? I say in a few months.</p>]]></description>
+    </item>
+    <item>
       <title>This really blew up. So here&apos;s a little more since there&apos;s some curiosity... The sound for the video</title>
       <link>https://x.com/almonk/status/2128916054646628354</link>
       <guid isPermaLink="true">https://x.com/almonk/status/2128916054646628354</guid>
@@ -1597,14 +1605,6 @@
       <pubDate>Fri, 20 Nov 2026 16:20:21 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p></p>]]></description>
-    </item>
-    <item>
-      <title>How we&apos;re building UI SDK to be agent-first, part 3: We&apos;ve built in observability and history. Every change</title>
-      <link>https://x.com/shadcn/status/2123813706396205232</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2123813706396205232</guid>
-      <pubDate>Fri, 20 Nov 2026 16:20:20 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>How we&apos;re building UI SDK to be agent-first, part 3:<br><br>We&apos;ve built in observability and history. Every change in your UI tells you what changed and who made it, you or the agent.<br><br>That gives you seek and undo for free. Go back to any point, or undo only the agent’s work.</p><p><img src="https://pbs.twimg.com/media/HXlNF4wbgAAo-u7?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>

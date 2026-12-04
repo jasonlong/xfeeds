@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>So how long before GitHub puts the README above the code view? I say in a few months.</title>
+      <link>https://x.com/shadcn/status/2128926143340503219</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128926143340503219</guid>
+      <pubDate>Fri, 04 Dec 2026 18:55:20 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>So how long before GitHub puts the README above the code view? I say in a few months.</p>]]></description>
+    </item>
+    <item>
       <title>Alright let&apos;s talk about how we&apos;re building @uisdk to be agent-first. UI SDK has first-class WebMCP support. UI</title>
       <link>https://x.com/shadcn/status/2128869009710076272</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2128869009710076272</guid>
@@ -803,14 +811,6 @@
       <pubDate>Fri, 16 Oct 2026 07:57:55 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>Browse and discover GitHub registries.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2110987900191961088/img/WNp9_Au6BbjksbLx.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>To all frontier labs, if we could have all new models by end of October please. I can&apos;t</title>
-      <link>https://x.com/shadcn/status/2110676291636617405</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2110676291636617405</guid>
-      <pubDate>Thu, 15 Oct 2026 10:16:57 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>To all frontier labs, if we could have all new models by end of October please. I can&apos;t do another Opus 4.5 holiday.</p>]]></description>
     </item>
   </channel>
 </rss>
