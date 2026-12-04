@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>I&apos;ve created starter kits for @laravel and @uisdk. Available for Laravel PHP, Rust and Go. UI SDK means</title>
+      <link>https://x.com/shadcn/status/2128842469789856087</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128842469789856087</guid>
+      <pubDate>Fri, 04 Dec 2026 13:22:51 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>I&apos;ve created starter kits for @laravel and @uisdk. Available for Laravel PHP, Rust and Go.<br><br>UI SDK means 50+ components with the same API &amp; behaviors in your React, Vue or Svelte frontend.<br><br>Create with laravel new, then add the kit files with npx shadcn.</p>]]></description>
+    </item>
+    <item>
       <title>A lot of people asked about how I made this video and the various UI videos on the</title>
       <link>https://x.com/almonk/status/2128782424326738428</link>
       <guid isPermaLink="true">https://x.com/almonk/status/2128782424326738428</guid>
@@ -204,7 +212,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128482685714837748</guid>
       <pubDate>Thu, 03 Dec 2026 13:33:12 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>ui-sdk is now available as a base in shadcn/ui.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128482335523786752/img/pLXiTESN-q2ZNLC-.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>ui-sdk is now available as a base in shadcn/ui.</p>]]></description>
     </item>
     <item>
       <title>1) What This is built using UI SDK and then agents using the tools to operate the mixer</title>
@@ -212,7 +220,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128467563319267600</guid>
       <pubDate>Thu, 03 Dec 2026 12:33:06 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>1) What<br><br>This is built using UI SDK and then agents using the tools to operate the mixer 🤯<br><br>Insane demo.</p>]]></description>
+      <description><![CDATA[<p>1) What<br><br>This is built using UI SDK and then agents using the tools to operate the mixer 🤯<br><br>Insane demo.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128464217237757952/img/D6-fIEGXCLIwNM69.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>me on yr timeline today, telling you to use Rex</title>
@@ -308,7 +316,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128188094880878891</guid>
       <pubDate>Wed, 02 Dec 2026 18:02:36 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p>]]></description>
+      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128167142965092352/img/8gJFvqHB5cbN67lB.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As</title>
@@ -340,7 +348,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128117452911362229</guid>
       <pubDate>Wed, 02 Dec 2026 13:21:53 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128117249017823232/img/avQm6GnNs3iSasYz.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p>]]></description>
     </item>
     <item>
       <title>cc @z0oks</title>
@@ -1597,14 +1605,6 @@
       <pubDate>Thu, 19 Nov 2026 19:43:22 GMT</pubDate>
       <author>@almonk</author>
       <description><![CDATA[<p>we’ll hang this in the first @superlogical studio</p>]]></description>
-    </item>
-    <item>
-      <title>I shared a terminal specification proposal with a group of people today including people working on Claude Code</title>
-      <link>https://x.com/mitchellh/status/2123499707867766977</link>
-      <guid isPermaLink="true">https://x.com/mitchellh/status/2123499707867766977</guid>
-      <pubDate>Thu, 19 Nov 2026 19:32:37 GMT</pubDate>
-      <author>@mitchellh</author>
-      <description><![CDATA[<p>I shared a terminal specification proposal with a group of people today including people working on Claude Code and totally forgot its their IPO day so this is the current status of Slack.</p><p><img src="https://pbs.twimg.com/media/HXgvLzZawAAnJnm?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>

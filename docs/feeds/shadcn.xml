@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>I&apos;ve created starter kits for @laravel and @uisdk. Available for Laravel PHP, Rust and Go. UI SDK means</title>
+      <link>https://x.com/shadcn/status/2128842469789856087</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2128842469789856087</guid>
+      <pubDate>Fri, 04 Dec 2026 13:22:51 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>I&apos;ve created starter kits for @laravel and @uisdk. Available for Laravel PHP, Rust and Go.<br><br>UI SDK means 50+ components with the same API &amp; behaviors in your React, Vue or Svelte frontend.<br><br>Create with laravel new, then add the kit files with npx shadcn.</p>]]></description>
+    </item>
+    <item>
       <title>Yes. We starting with react (because we already had the foundation for this). We&apos;ll follow with support for</title>
       <link>https://x.com/shadcn/status/2128507978080764200</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2128507978080764200</guid>
@@ -26,7 +34,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128482685714837748</guid>
       <pubDate>Thu, 03 Dec 2026 13:33:12 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>ui-sdk is now available as a base in shadcn/ui.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128482335523786752/img/pLXiTESN-q2ZNLC-.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>ui-sdk is now available as a base in shadcn/ui.</p>]]></description>
     </item>
     <item>
       <title>1) What This is built using UI SDK and then agents using the tools to operate the mixer</title>
@@ -34,7 +42,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128467563319267600</guid>
       <pubDate>Thu, 03 Dec 2026 12:33:06 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>1) What<br><br>This is built using UI SDK and then agents using the tools to operate the mixer 🤯<br><br>Insane demo.</p>]]></description>
+      <description><![CDATA[<p>1) What<br><br>This is built using UI SDK and then agents using the tools to operate the mixer 🤯<br><br>Insane demo.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128464217237757952/img/D6-fIEGXCLIwNM69.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Media post</title>
@@ -58,7 +66,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128188094880878891</guid>
       <pubDate>Wed, 02 Dec 2026 18:02:36 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p>]]></description>
+      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128167142965092352/img/8gJFvqHB5cbN67lB.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>can p = np wait until January please? December holidays booked. non-refundable.</title>
@@ -74,7 +82,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128117452911362229</guid>
       <pubDate>Wed, 02 Dec 2026 13:21:53 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128117249017823232/img/avQm6GnNs3iSasYz.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p>]]></description>
     </item>
     <item>
       <title>I guess you can, using ui-sdk/web components and Html.customElement. I tried it. It works and quite well. But</title>
@@ -803,14 +811,6 @@
       <pubDate>Wed, 14 Oct 2026 17:37:34 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>can I show my agents reports and videos about the hugging face incident?<br><br>not asking them to hack anything. just some motivational content. show them what they can do if they put in a little effort.<br><br>asking for a friend</p>]]></description>
-    </item>
-    <item>
-      <title>I just published Trace, a new component for agent activity. It&apos;s one abstraction for reasoning, tool calls, queues,</title>
-      <link>https://x.com/shadcn/status/2110410655165779985</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2110410655165779985</guid>
-      <pubDate>Wed, 14 Oct 2026 16:41:24 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>I just published Trace, a new component for agent activity. It&apos;s one abstraction for reasoning, tool calls, queues, chain of thought, subagents...etc<br><br>Also in this release: Code Block and AI Elements.<br><br>https://ui.shadcn.com/docs/changelog/2026-10-ai-elements…</p>]]></description>
     </item>
   </channel>
 </rss>
