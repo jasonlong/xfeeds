@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>We&apos;re working with the Google Chrome team to make WebMCP in UI SDK better and faster. We&apos;ve already</title>
+      <link>https://x.com/shadcn/status/2129228618672808118</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2129228618672808118</guid>
+      <pubDate>Sat, 05 Dec 2026 14:57:16 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>We&apos;re working with the Google Chrome team to make WebMCP in UI SDK better and faster. <br><br>We&apos;ve already shipped some big improvements, with more coming. Thank you @andreban.</p>]]></description>
+    </item>
+    <item>
       <title>Media post</title>
       <link>https://x.com/stephenhaney/status/2128989396057960756</link>
       <guid isPermaLink="true">https://x.com/stephenhaney/status/2128989396057960756</guid>
@@ -100,7 +108,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128869004983030215</guid>
       <pubDate>Fri, 04 Dec 2026 15:08:17 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>If you&apos;re wondering why we&apos;re building @uisdk, why we&apos;re rethinking the primitives and why we rebuilt the component library layer, watch this clip from @mitchellh <br><br>&quot;No human interaction should be possible without that same interaction being computer-driveable...&quot;</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128866283194138624/img/R9F0u55dyA7iAstt.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>If you&apos;re wondering why we&apos;re building @uisdk, why we&apos;re rethinking the primitives and why we rebuilt the component library layer, watch this clip from @mitchellh <br><br>&quot;No human interaction should be possible without that same interaction being computer-driveable...&quot;</p>]]></description>
     </item>
     <item>
       <title>We&apos;ve long admired the team over at Good Systems - the creators of @GoodnotesApp - so we&apos;re very</title>
@@ -316,7 +324,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128482685714837748</guid>
       <pubDate>Thu, 03 Dec 2026 13:33:12 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>ui-sdk is now available as a base in shadcn/ui.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128482335523786752/img/pLXiTESN-q2ZNLC-.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>ui-sdk is now available as a base in shadcn/ui.</p>]]></description>
     </item>
     <item>
       <title>1) What This is built using UI SDK and then agents using the tools to operate the mixer</title>
@@ -324,7 +332,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128467563319267600</guid>
       <pubDate>Thu, 03 Dec 2026 12:33:06 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>1) What<br><br>This is built using UI SDK and then agents using the tools to operate the mixer 🤯<br><br>Insane demo.</p>]]></description>
+      <description><![CDATA[<p>1) What<br><br>This is built using UI SDK and then agents using the tools to operate the mixer 🤯<br><br>Insane demo.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128464217237757952/img/D6-fIEGXCLIwNM69.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>me on yr timeline today, telling you to use Rex</title>
@@ -1324,7 +1332,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125290821394276589</guid>
       <pubDate>Tue, 24 Nov 2026 18:09:52 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p>]]></description>
+      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>7 weeks since Paper Mono launched, and so many folks have been DMing me beautiful artwork with the</title>
@@ -1428,7 +1436,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125005793883980054</guid>
       <pubDate>Mon, 23 Nov 2026 23:17:16 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125005315276218369/img/fUK0a3CIqjGJwlb6.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p>]]></description>
     </item>
     <item>
       <title>It&apos;s magic being able to easily connect to a Windows Rex server from macOS (or vice versa), and</title>
@@ -1597,14 +1605,6 @@
       <pubDate>Fri, 20 Nov 2026 18:20:56 GMT</pubDate>
       <author>@AREdotNA</author>
       <description><![CDATA[<p>And if you&apos;re in NYC on December 11th, come celebrate with us at Index Space in Chinatown</p><p><img src="https://pbs.twimg.com/media/HXloyiyWsAAsaGR?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HXll-_cW0AEg3jL?format=jpg&amp;name=240x240" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>https://rsvp.are.na/annual-score-nyc…</title>
-      <link>https://x.com/AREdotNA/status/2123844056375562316</link>
-      <guid isPermaLink="true">https://x.com/AREdotNA/status/2123844056375562316</guid>
-      <pubDate>Fri, 20 Nov 2026 18:20:56 GMT</pubDate>
-      <author>@AREdotNA</author>
-      <description><![CDATA[<p>https://rsvp.are.na/annual-score-nyc…</p>]]></description>
     </item>
   </channel>
 </rss>
