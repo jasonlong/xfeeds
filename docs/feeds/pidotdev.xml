@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>Papa, what’s cookin’ in the kitchen?</title>
+      <link>https://x.com/pidotdev/status/2129241263098781811</link>
+      <guid isPermaLink="true">https://x.com/pidotdev/status/2129241263098781811</guid>
+      <pubDate>Sat, 05 Dec 2026 15:47:31 GMT</pubDate>
+      <author>@pidotdev</author>
+      <description><![CDATA[<p>Papa, what’s cookin’ in the kitchen?</p>]]></description>
+    </item>
+    <item>
       <title>Earendil is of the view that AI is the tool, you are the decision maker. The tools can</title>
       <link>https://x.com/pidotdev/status/2127361270810599850</link>
       <guid isPermaLink="true">https://x.com/pidotdev/status/2127361270810599850</guid>
@@ -803,14 +811,6 @@
       <pubDate>Sat, 22 Aug 2026 11:30:01 GMT</pubDate>
       <author>@pidotdev</author>
       <description><![CDATA[<p>Get started here</p>]]></description>
-    </item>
-    <item>
-      <title>ICYMI, pi-transcribe is our official package for local speech-to-text dictation in Pi Once you install it: - type</title>
-      <link>https://x.com/pidotdev/status/2091125733955608985</link>
-      <guid isPermaLink="true">https://x.com/pidotdev/status/2091125733955608985</guid>
-      <pubDate>Sat, 22 Aug 2026 11:30:00 GMT</pubDate>
-      <author>@pidotdev</author>
-      <description><![CDATA[<p>ICYMI, pi-transcribe is our official package for local speech-to-text dictation in Pi <br><br>Once you install it:<br>- type /transcribe <br>- select a local model and language <br>- run CTRL + ALT + Z to start or stop dictation<br><br>Are you a typer or a talker?</p><p><img src="https://pbs.twimg.com/media/HQUGM8qWMAASC-P?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>

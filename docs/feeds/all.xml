@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>Papa, what’s cookin’ in the kitchen?</title>
+      <link>https://x.com/pidotdev/status/2129241263098781811</link>
+      <guid isPermaLink="true">https://x.com/pidotdev/status/2129241263098781811</guid>
+      <pubDate>Sat, 05 Dec 2026 15:47:31 GMT</pubDate>
+      <author>@pidotdev</author>
+      <description><![CDATA[<p>Papa, what’s cookin’ in the kitchen?</p>]]></description>
+    </item>
+    <item>
       <title>We&apos;re working with the Google Chrome team to make WebMCP in UI SDK better and faster. We&apos;ve already</title>
       <link>https://x.com/shadcn/status/2129228618672808118</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2129228618672808118</guid>
@@ -1332,7 +1340,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125290821394276589</guid>
       <pubDate>Tue, 24 Nov 2026 18:09:52 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p>]]></description>
     </item>
     <item>
       <title>7 weeks since Paper Mono launched, and so many folks have been DMing me beautiful artwork with the</title>
@@ -1436,7 +1444,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125005793883980054</guid>
       <pubDate>Mon, 23 Nov 2026 23:17:16 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p>]]></description>
+      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125005315276218369/img/fUK0a3CIqjGJwlb6.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>It&apos;s magic being able to easily connect to a Windows Rex server from macOS (or vice versa), and</title>
@@ -1597,14 +1605,6 @@
       <pubDate>Fri, 20 Nov 2026 18:35:35 GMT</pubDate>
       <author>@tinkadoic</author>
       <description><![CDATA[<p>hit us up if you find any cruft or bugs</p>]]></description>
-    </item>
-    <item>
-      <title>And if you&apos;re in NYC on December 11th, come celebrate with us at Index Space in Chinatown</title>
-      <link>https://x.com/AREdotNA/status/2123844054152511858</link>
-      <guid isPermaLink="true">https://x.com/AREdotNA/status/2123844054152511858</guid>
-      <pubDate>Fri, 20 Nov 2026 18:20:56 GMT</pubDate>
-      <author>@AREdotNA</author>
-      <description><![CDATA[<p>And if you&apos;re in NYC on December 11th, come celebrate with us at Index Space in Chinatown</p><p><img src="https://pbs.twimg.com/media/HXloyiyWsAAsaGR?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HXll-_cW0AEg3jL?format=jpg&amp;name=240x240" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
