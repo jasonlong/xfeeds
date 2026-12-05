@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big</title>
+      <link>https://x.com/shuding/status/2129345270387458332</link>
+      <guid isPermaLink="true">https://x.com/shuding/status/2129345270387458332</guid>
+      <pubDate>Sat, 05 Dec 2026 22:40:48 GMT</pubDate>
+      <author>@shuding</author>
+      <description><![CDATA[<p>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move our dining systems to post-wasabi (maybe more appropriately called post-omakase) standards.</p>]]></description>
+    </item>
+    <item>
       <title>software as language</title>
       <link>https://x.com/agusegui/status/2129254006706827630</link>
       <guid isPermaLink="true">https://x.com/agusegui/status/2129254006706827630</guid>
@@ -1348,7 +1356,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125290821394276589</guid>
       <pubDate>Tue, 24 Nov 2026 18:09:52 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p>]]></description>
+      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>7 weeks since Paper Mono launched, and so many folks have been DMing me beautiful artwork with the</title>
@@ -1452,7 +1460,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125005793883980054</guid>
       <pubDate>Mon, 23 Nov 2026 23:17:16 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125005315276218369/img/fUK0a3CIqjGJwlb6.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p>]]></description>
     </item>
     <item>
       <title>It&apos;s magic being able to easily connect to a Windows Rex server from macOS (or vice versa), and</title>
@@ -1597,14 +1605,6 @@
       <pubDate>Fri, 20 Nov 2026 23:50:21 GMT</pubDate>
       <author>@Gavmn</author>
       <description><![CDATA[<p>Excited to ship some CarPlay updates. Now you can call your Dot from CarPlay 📞</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123923474649579520/img/rPRwLrSOvTiVl1Qh.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>silliest placeholder ever @Ian8ach https://openai.design</title>
-      <link>https://x.com/tinkadoic/status/2123848769007767882</link>
-      <guid isPermaLink="true">https://x.com/tinkadoic/status/2123848769007767882</guid>
-      <pubDate>Fri, 20 Nov 2026 18:39:40 GMT</pubDate>
-      <author>@tinkadoic</author>
-      <description><![CDATA[<p>silliest placeholder ever @Ian8ach https://openai.design</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123848710908170240/img/7QMHceqDEJtelfXZ.jpg" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
