@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>software as language</title>
+      <link>https://x.com/agusegui/status/2129254006706827630</link>
+      <guid isPermaLink="true">https://x.com/agusegui/status/2129254006706827630</guid>
+      <pubDate>Sat, 05 Dec 2026 16:38:09 GMT</pubDate>
+      <author>@agusegui</author>
+      <description><![CDATA[<p>software as language</p>]]></description>
+    </item>
+    <item>
       <title>Papa, what’s cookin’ in the kitchen?</title>
       <link>https://x.com/pidotdev/status/2129241263098781811</link>
       <guid isPermaLink="true">https://x.com/pidotdev/status/2129241263098781811</guid>
@@ -1597,14 +1605,6 @@
       <pubDate>Fri, 20 Nov 2026 18:39:40 GMT</pubDate>
       <author>@tinkadoic</author>
       <description><![CDATA[<p>silliest placeholder ever @Ian8ach https://openai.design</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123848710908170240/img/7QMHceqDEJtelfXZ.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>hit us up if you find any cruft or bugs</title>
-      <link>https://x.com/tinkadoic/status/2123847741352894630</link>
-      <guid isPermaLink="true">https://x.com/tinkadoic/status/2123847741352894630</guid>
-      <pubDate>Fri, 20 Nov 2026 18:35:35 GMT</pubDate>
-      <author>@tinkadoic</author>
-      <description><![CDATA[<p>hit us up if you find any cruft or bugs</p>]]></description>
     </item>
   </channel>
 </rss>
