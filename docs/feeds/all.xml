@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>don’t overthink it</title>
+      <link>https://x.com/almonk/status/2129566536348143625</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2129566536348143625</guid>
+      <pubDate>Sun, 06 Dec 2026 13:20:02 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p>don’t overthink it</p><p><img src="https://pbs.twimg.com/media/G977KXpXcAATUUz?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>Working on something...</title>
       <link>https://x.com/zerocam_app/status/2129518590688714782</link>
       <guid isPermaLink="true">https://x.com/zerocam_app/status/2129518590688714782</guid>
@@ -220,7 +228,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2128604614530641954</guid>
       <pubDate>Thu, 03 Dec 2026 21:37:42 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>I love this little QR code boi. The web animation apis are absolutely goated.</p>]]></description>
+      <description><![CDATA[<p>I love this little QR code boi. The web animation apis are absolutely goated.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128604196110749697/img/pTMRKiWy0tyxjxI3.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into</title>
@@ -228,7 +236,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2128604610914848771</guid>
       <pubDate>Thu, 03 Dec 2026 21:37:41 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into some of the cool things about it. First off, the blocks on the site resemble Rex blocks. Hold cmd and drag, and they move like them too...</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128603994989768704/img/_64ZOZ2pHKD212Z2.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into some of the cool things about it. First off, the blocks on the site resemble Rex blocks. Hold cmd and drag, and they move like them too...</p>]]></description>
     </item>
     <item>
       <title>Ok but I really want @bot x Rex integration rn</title>
@@ -636,7 +644,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2127875453444661500</guid>
       <pubDate>Tue, 01 Dec 2026 21:20:16 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>Rasmus has been such a huge influence since the very beginning. A true polymath of the digital arts.</p>]]></description>
+      <description><![CDATA[<p>Rasmus has been such a huge influence since the very beginning. A true polymath of the digital arts.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127824564373856256/img/g8kY9hzKZphG3hZ-.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>The death of the Cursor brand is none of my business but I do think it was the</title>
@@ -1396,7 +1404,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125290821394276589</guid>
       <pubDate>Tue, 24 Nov 2026 18:09:52 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p>]]></description>
+      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>7 weeks since Paper Mono launched, and so many folks have been DMing me beautiful artwork with the</title>
@@ -1597,14 +1605,6 @@
       <pubDate>Sun, 22 Nov 2026 12:03:32 GMT</pubDate>
       <author>@ryolu_</author>
       <description><![CDATA[<p>ryOS Karaoke, native on iOS, almost one-shotted with @airbuild<br><br>half fold the iPhone Duo and it&apos;s a tiny karaoke machine 🎤</p>]]></description>
-    </item>
-    <item>
-      <title>new in helium&apos;s latest update: persistent pins, something arc refugees will enjoy pinned tabs now sync across all</title>
-      <link>https://x.com/heliumbrowser/status/2124236460471820692</link>
-      <guid isPermaLink="true">https://x.com/heliumbrowser/status/2124236460471820692</guid>
-      <pubDate>Sat, 21 Nov 2026 20:20:13 GMT</pubDate>
-      <author>@heliumbrowser</author>
-      <description><![CDATA[<p>new in helium&apos;s latest update: persistent pins, something arc refugees will enjoy<br><br>pinned tabs now sync across all sessions and windows within the profile, hibernate and go back to pinned url on close. plus a bunch of tiny details that make them feel &quot;right&quot;<br><br>drag and drop to</p><p><img src="https://pbs.twimg.com/media/HXrMvqRXAAA0TCr?format=png&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
