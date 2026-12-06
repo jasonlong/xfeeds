@@ -7,6 +7,46 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>we do know one thing: if you see this tweet, you probably want your browser to be fast,</title>
+      <link>https://x.com/heliumbrowser/status/2129664938977190246</link>
+      <guid isPermaLink="true">https://x.com/heliumbrowser/status/2129664938977190246</guid>
+      <pubDate>Sun, 06 Dec 2026 19:51:03 GMT</pubDate>
+      <author>@heliumbrowser</author>
+      <description><![CDATA[<p>we do know one thing: if you see this tweet, you probably want your browser to be fast, private, and reliable<br><br>try helium: https://helium.computer, it&apos;s all of those things at once</p>]]></description>
+    </item>
+    <item>
+      <title>It’s crazy how many VC outreach emails are like “we have money and we have funded tech companies.”</title>
+      <link>https://x.com/mitchellh/status/2129654043643686951</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2129654043643686951</guid>
+      <pubDate>Sun, 06 Dec 2026 19:07:45 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>It’s crazy how many VC outreach emails are like “we have money and we have funded tech companies.” Yes? That’s like the base definition, right? Lol. Imagine: hi grocery store why should I shop with you? Well we have food. Oh okay.</p>]]></description>
+    </item>
+    <item>
+      <title>here’s your helium wrapped for 2026: hours spent browsing: we don’t know most popular websites: we don’t know</title>
+      <link>https://x.com/heliumbrowser/status/2129653118996484602</link>
+      <guid isPermaLink="true">https://x.com/heliumbrowser/status/2129653118996484602</guid>
+      <pubDate>Sun, 06 Dec 2026 19:04:05 GMT</pubDate>
+      <author>@heliumbrowser</author>
+      <description><![CDATA[<p>here’s your helium wrapped for 2026:<br><br>hours spent browsing: we don’t know<br>most popular websites: we don’t know<br>total number of users: we don’t know</p>]]></description>
+    </item>
+    <item>
+      <title>Media post</title>
+      <link>https://x.com/tldraw/status/2129611756150694284</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2129611756150694284</guid>
+      <pubDate>Sun, 06 Dec 2026 16:19:43 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p></p>]]></description>
+    </item>
+    <item>
+      <title>you guys like eduslop</title>
+      <link>https://x.com/tldraw/status/2129596603908628923</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2129596603908628923</guid>
+      <pubDate>Sun, 06 Dec 2026 15:19:31 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>you guys like eduslop</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2129596476518998017/img/W1GLpIP01pHZtXGT.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>don’t overthink it</title>
       <link>https://x.com/almonk/status/2129566536348143625</link>
       <guid isPermaLink="true">https://x.com/almonk/status/2129566536348143625</guid>
@@ -148,7 +188,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128897412442059147</guid>
       <pubDate>Fri, 04 Dec 2026 17:01:10 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Every other week, we run our team retro on a tldraw file. Team members vote on what to discuss by adding shapes to sticky notes.<br><br>Before, we&apos;d nominate someone to count them and decide a running order. Now, the MCP does it for us.</p>]]></description>
+      <description><![CDATA[<p>Every other week, we run our team retro on a tldraw file. Team members vote on what to discuss by adding shapes to sticky notes.<br><br>Before, we&apos;d nominate someone to count them and decide a running order. Now, the MCP does it for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128897376685531136/img/CsYMibKqsHJvMFNv.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>god is moving</title>
@@ -188,7 +228,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128866433111339068</guid>
       <pubDate>Fri, 04 Dec 2026 14:58:04 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>We&apos;ve long admired the team over at Good Systems - the creators of<br>@GoodnotesApp - so we&apos;re very excited to be powering exciting products launching soon. Watch this space, more to come.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128866417189732352/img/GK7chS8gvQs4_KC3.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>We&apos;ve long admired the team over at Good Systems - the creators of<br>@GoodnotesApp - so we&apos;re very excited to be powering exciting products launching soon. Watch this space, more to come.</p>]]></description>
     </item>
     <item>
       <title>I&apos;ve created starter kits for @laravel and @uisdk. Available for Laravel PHP, Rust and Go. UI SDK means</title>
@@ -316,7 +356,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2128542537535365125</guid>
       <pubDate>Thu, 03 Dec 2026 17:31:02 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p>]]></description>
+      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128541293550993408/img/fsDnA03bDbq0zqkb.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>After 2 months of beta testing, today we&apos;re releasing Rex for everyone. No more waitlist. It&apos;s time. https://superlogical.com/rex</title>
@@ -668,7 +708,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127809717489799458</guid>
       <pubDate>Tue, 01 Dec 2026 16:59:04 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>What does an observability tool look like when AI agents work alongside engineers?<br><br>@honeycombio built Canvas, a multiplayer AI workspace, on the tldraw SDK. Select a chart, ask an agent about it, and bindings map that selection back to the Honeycomb query behind it.<br><br>Here&apos;s how</p>]]></description>
+      <description><![CDATA[<p>What does an observability tool look like when AI agents work alongside engineers?<br><br>@honeycombio built Canvas, a multiplayer AI workspace, on the tldraw SDK. Select a chart, ask an agent about it, and bindings map that selection back to the Honeycomb query behind it.<br><br>Here&apos;s how</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127809704256790530/img/hGPuA3LKZ5SOX2JP.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>After thinking about it for four years, I&apos;ve decided to remove the canvas-colored outlines from text.</title>
@@ -676,7 +716,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127802708228702692</guid>
       <pubDate>Tue, 01 Dec 2026 16:31:12 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>After thinking about it for four years, I&apos;ve decided to remove the canvas-colored outlines from text.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127802384164261888/img/na9bcxaTDm2mEqUu.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>After thinking about it for four years, I&apos;ve decided to remove the canvas-colored outlines from text.</p>]]></description>
     </item>
     <item>
       <title>Check out some of the other ways we&apos;ve been using the tldraw MCP:</title>
@@ -716,7 +756,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127733922071249002</guid>
       <pubDate>Tue, 01 Dec 2026 11:57:53 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Poetry in motion</p><p><img src="https://pbs.twimg.com/media/HXyHnxHbAAAo0vv?format=png&amp;name=240x240" alt=""></p>]]></description>
+      <description><![CDATA[<p>Poetry in motion</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127731931466833920/img/873bM5fx9yDEPaNE.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HXyHnxHbAAAo0vv?format=png&amp;name=240x240" alt=""></p>]]></description>
     </item>
     <item>
       <title>You may think I&apos;m out of touch. You may think it&apos;s because I&apos;m 10 years behind. But it&apos;s</title>
@@ -932,7 +972,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2126422477551341657</guid>
       <pubDate>Fri, 27 Nov 2026 21:06:40 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>And when we get WebMCP support in Claude, every artifact you generate can be operated by agents.</p><p><img src="https://pbs.twimg.com/media/HYKHvLvXgAAN4cu?format=jpg&amp;name=small" alt=""></p>]]></description>
+      <description><![CDATA[<p>And when we get WebMCP support in Claude, every artifact you generate can be operated by agents.</p>]]></description>
     </item>
     <item>
       <title>Media post</title>
@@ -1565,46 +1605,6 @@
       <pubDate>Mon, 23 Nov 2026 18:12:32 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>UI SDK + @solid_js is pretty 🔥</p><p><img src="https://pbs.twimg.com/media/HXzIQC7bIAAycMy?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>@ladybirdbrowser is so exciting. after a year of chromium wrappers, Arc-knockoffs of varying quality and many lacklustre launches,</title>
-      <link>https://x.com/almonk/status/2124927901288042776</link>
-      <guid isPermaLink="true">https://x.com/almonk/status/2124927901288042776</guid>
-      <pubDate>Mon, 23 Nov 2026 18:07:45 GMT</pubDate>
-      <author>@almonk</author>
-      <description><![CDATA[<p>@ladybirdbrowser is so exciting. after a year of chromium wrappers, Arc-knockoffs of varying quality and many lacklustre launches, here is a foundational new browser engine. excited to see this develop https://ladybird.org</p><p><img src="https://pbs.twimg.com/media/HX1CU9DXgAA7kVr?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>If you get the foundation right, your agents get to have fun. UI SDK handles the hard part.</title>
-      <link>https://x.com/shadcn/status/2124880771404169429</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2124880771404169429</guid>
-      <pubDate>Mon, 23 Nov 2026 15:00:28 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>If you get the foundation right, your agents get to have fun. UI SDK handles the hard part.<br><br>Bring the whimsy back to interfaces.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2124758753861910528/img/RO9GMsKQSK3Y1Q6s.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>love letters in my DMs</title>
-      <link>https://x.com/almonk/status/2124841750787403890</link>
-      <guid isPermaLink="true">https://x.com/almonk/status/2124841750787403890</guid>
-      <pubDate>Mon, 23 Nov 2026 12:25:25 GMT</pubDate>
-      <author>@almonk</author>
-      <description><![CDATA[<p>love letters in my DMs</p><p><img src="https://pbs.twimg.com/media/HXz0Ty3XwAE6VvP?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Drawing is faster than describing. @testingcatalog spotted @runwayml testing storyboard prototypes back in 2024: sketch on a canvas,</title>
-      <link>https://x.com/tldraw/status/2124834851170005458</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2124834851170005458</guid>
-      <pubDate>Mon, 23 Nov 2026 11:58:00 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p>Drawing is faster than describing.<br><br>@testingcatalog spotted @runwayml testing storyboard prototypes back in 2024: sketch on a canvas, turn it into an image, animate it with a video model.<br><br>The sketch stops being a reference attached to a prompt; it was the prompt.<br><br>More and more</p>]]></description>
-    </item>
-    <item>
-      <title>ryOS Karaoke, native on iOS, almost one-shotted with @airbuild half fold the iPhone Duo and it&apos;s a tiny</title>
-      <link>https://x.com/ryolu_/status/2124473853858725907</link>
-      <guid isPermaLink="true">https://x.com/ryolu_/status/2124473853858725907</guid>
-      <pubDate>Sun, 22 Nov 2026 12:03:32 GMT</pubDate>
-      <author>@ryolu_</author>
-      <description><![CDATA[<p>ryOS Karaoke, native on iOS, almost one-shotted with @airbuild<br><br>half fold the iPhone Duo and it&apos;s a tiny karaoke machine 🎤</p>]]></description>
     </item>
   </channel>
 </rss>

@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>It’s crazy how many VC outreach emails are like “we have money and we have funded tech companies.”</title>
+      <link>https://x.com/mitchellh/status/2129654043643686951</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2129654043643686951</guid>
+      <pubDate>Sun, 06 Dec 2026 19:07:45 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>It’s crazy how many VC outreach emails are like “we have money and we have funded tech companies.” Yes? That’s like the base definition, right? Lol. Imagine: hi grocery store why should I shop with you? Well we have food. Oh okay.</p>]]></description>
+    </item>
+    <item>
       <title>I have Coldplay&apos;s &quot;Fix You&quot; stuck in repeat in my head whenever I&apos;m working with AI agents, and</title>
       <link>https://x.com/mitchellh/status/2128939881149907351</link>
       <guid isPermaLink="true">https://x.com/mitchellh/status/2128939881149907351</guid>
@@ -50,7 +58,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2128542537535365125</guid>
       <pubDate>Thu, 03 Dec 2026 17:31:02 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p>]]></description>
+      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128541293550993408/img/fsDnA03bDbq0zqkb.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Sometimes you need to look at the way things have been for decades and say &quot;let&apos;s change that.&quot;</title>
@@ -803,14 +811,6 @@
       <pubDate>Mon, 17 Aug 2026 13:58:23 GMT</pubDate>
       <author>@mitchellh</author>
       <description><![CDATA[<p>I&apos;ve moved on to optimizing libghostty Wasm runtime memory usage and I am learning a lot! The first discovery: Zig&apos;s `std.heap.MemoryPool` is very bad for Wasm! We replaced it with a custom Wasm-specific pool that lowered libghostty&apos;s required terminal memory by 75% without any</p>]]></description>
-    </item>
-    <item>
-      <title>Something I routinely am in awe about is the compute amplification every commit has today vs. 20 years</title>
-      <link>https://x.com/mitchellh/status/2089103408330576056</link>
-      <guid isPermaLink="true">https://x.com/mitchellh/status/2089103408330576056</guid>
-      <pubDate>Sun, 16 Aug 2026 21:34:00 GMT</pubDate>
-      <author>@mitchellh</author>
-      <description><![CDATA[<p>Something I routinely am in awe about is the compute amplification every commit has today vs. 20 years ago, at least personally. <br><br>Back then, my personal computer was only non-idle when I was working locally. I ran tests locally. When I pushed, there was no CI. The tests</p>]]></description>
     </item>
   </channel>
 </rss>
