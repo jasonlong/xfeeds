@@ -13,6 +13,22 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>*almost all</title>
+      <link>https://x.com/tldraw/status/2129513377068130619</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2129513377068130619</guid>
+      <pubDate>Sun, 06 Dec 2026 09:48:48 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>*almost all</p>]]></description>
+    </item>
+    <item>
+      <title>Any canvas impl is 90% tablestakes features that users already expect: select, rotate, undo redo, copy paste, collaboration...</title>
+      <link>https://x.com/tldraw/status/2129513372987318724</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2129513372987318724</guid>
+      <pubDate>Sun, 06 Dec 2026 09:48:47 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>Any canvas impl is 90% tablestakes features that users already expect: select, rotate, undo redo, copy paste, collaboration... There are hundreds of these, some are insanely complex, and no one will notice unless you get em wrong<br><br>The tldraw SDK gives you them all* for free**</p><p><img src="https://pbs.twimg.com/media/HY2NH8yWoAAKiut?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>Here are some of the other ways we&apos;ve been using the tldraw MCP:</title>
       <link>https://x.com/tldraw/status/2128897424324493422</link>
       <guid isPermaLink="true">https://x.com/tldraw/status/2128897424324493422</guid>
@@ -26,7 +42,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128897412442059147</guid>
       <pubDate>Fri, 04 Dec 2026 17:01:10 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Every other week, we run our team retro on a tldraw file. Team members vote on what to discuss by adding shapes to sticky notes.<br><br>Before, we&apos;d nominate someone to count them and decide a running order. Now, the MCP does it for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128897376685531136/img/CsYMibKqsHJvMFNv.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Every other week, we run our team retro on a tldraw file. Team members vote on what to discuss by adding shapes to sticky notes.<br><br>Before, we&apos;d nominate someone to count them and decide a running order. Now, the MCP does it for us.</p>]]></description>
     </item>
     <item>
       <title>We&apos;ve long admired the team over at Good Systems - the creators of @GoodnotesApp - so we&apos;re very</title>
@@ -34,7 +50,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128866433111339068</guid>
       <pubDate>Fri, 04 Dec 2026 14:58:04 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>We&apos;ve long admired the team over at Good Systems - the creators of<br>@GoodnotesApp - so we&apos;re very excited to be powering exciting products launching soon. Watch this space, more to come.</p>]]></description>
+      <description><![CDATA[<p>We&apos;ve long admired the team over at Good Systems - the creators of<br>@GoodnotesApp - so we&apos;re very excited to be powering exciting products launching soon. Watch this space, more to come.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128866417189732352/img/GK7chS8gvQs4_KC3.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Download free for Mac, Linux, and Windows</title>
@@ -66,7 +82,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128186970086277237</guid>
       <pubDate>Wed, 02 Dec 2026 17:58:08 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As of this release, you can press Cmd+K (Ctrl+K on Windows and Linux) to open the new command palette, then start typing to search and run actions, jump to pages, or change</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128186953862623232/img/F92c71LsgAFYHdYz.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As of this release, you can press Cmd+K (Ctrl+K on Windows and Linux) to open the new command palette, then start typing to search and run actions, jump to pages, or change</p>]]></description>
     </item>
     <item>
       <title>We’ve just released version 5.7 of the tldraw SDK. This release adds a new command palette, task lists</title>
@@ -82,7 +98,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128096374956949855</guid>
       <pubDate>Wed, 02 Dec 2026 11:58:08 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Screens within screens</p>]]></description>
+      <description><![CDATA[<p>Screens within screens</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128096342883086336/img/AeGYL0DJGofub27W.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Welcome to your tldraw wrapped 2027 🎁 Arrow Freak You made 529 arrows this year. Way to go!</title>
@@ -98,7 +114,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127809717489799458</guid>
       <pubDate>Tue, 01 Dec 2026 16:59:04 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>What does an observability tool look like when AI agents work alongside engineers?<br><br>@honeycombio built Canvas, a multiplayer AI workspace, on the tldraw SDK. Select a chart, ask an agent about it, and bindings map that selection back to the Honeycomb query behind it.<br><br>Here&apos;s how</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127809704256790530/img/hGPuA3LKZ5SOX2JP.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>What does an observability tool look like when AI agents work alongside engineers?<br><br>@honeycombio built Canvas, a multiplayer AI workspace, on the tldraw SDK. Select a chart, ask an agent about it, and bindings map that selection back to the Honeycomb query behind it.<br><br>Here&apos;s how</p>]]></description>
     </item>
     <item>
       <title>After thinking about it for four years, I&apos;ve decided to remove the canvas-colored outlines from text.</title>
@@ -122,7 +138,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127801686261698573</guid>
       <pubDate>Tue, 01 Dec 2026 16:27:09 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Some problems are easier to understand if you can visualize them.<br><br>With the tldraw MCP, you can ask your agent to lay a complex topic out on the canvas instead of handing you another wall of text.</p>]]></description>
+      <description><![CDATA[<p>Some problems are easier to understand if you can visualize them.<br><br>With the tldraw MCP, you can ask your agent to lay a complex topic out on the canvas instead of handing you another wall of text.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127801634185195520/img/JSMR05V3phOERjt5.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Poetry in motion</title>
@@ -130,7 +146,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127733922071249002</guid>
       <pubDate>Tue, 01 Dec 2026 11:57:53 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Poetry in motion</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127731931466833920/img/873bM5fx9yDEPaNE.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HXyHnxHbAAAo0vv?format=png&amp;name=240x240" alt=""></p>]]></description>
+      <description><![CDATA[<p>Poetry in motion</p><p><img src="https://pbs.twimg.com/media/HXyHnxHbAAAo0vv?format=png&amp;name=240x240" alt=""></p>]]></description>
     </item>
     <item>
       <title>You may think I&apos;m out of touch. You may think it&apos;s because I&apos;m 10 years behind. But it&apos;s</title>
@@ -146,7 +162,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127556477418402222</guid>
       <pubDate>Tue, 01 Dec 2026 00:12:46 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>the most interesting people on this site are doing things with tldraw</p>]]></description>
+      <description><![CDATA[<p>the most interesting people on this site are doing things with tldraw</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127546396035170304/img/DK8_wVkZNfvGHeTp.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>.@Vidsy makes video ads for enterprise brands such as Amazon, PepsiCo, and Unilever. They used to wait a</title>
@@ -795,22 +811,6 @@
       <pubDate>Tue, 13 Oct 2026 22:05:58 GMT</pubDate>
       <author>@tldraw</author>
       <description><![CDATA[<p>crazy thread</p><p><img src="https://pbs.twimg.com/media/HUgmo3oWMAAKLKv?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Get it here: https://chatgpt.com/plugins/plugin_asdk_app_6ab242dbeb5c8191ba5277534ef0c570?open_in_app…</title>
-      <link>https://x.com/tldraw/status/2110058131640504486</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2110058131640504486</guid>
-      <pubDate>Tue, 13 Oct 2026 17:20:36 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p>Get it here: https://chatgpt.com/plugins/plugin_asdk_app_6ab242dbeb5c8191ba5277534ef0c570?open_in_app…</p><p><img src="https://pbs.twimg.com/media/HUhusCNbwAAcfpe?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>You can now run embeds inside the new tldraw plugin for @ChatGPT. Here&apos;s Astra rendering an ESP32 pet</title>
-      <link>https://x.com/tldraw/status/2110058113865044037</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2110058113865044037</guid>
-      <pubDate>Tue, 13 Oct 2026 17:20:31 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p>You can now run embeds inside the new tldraw plugin for @ChatGPT. Here&apos;s Astra rendering an ESP32 pet cat app, with her behaviour drawn as a statechart underneath, so it can be checked before it&apos;s flashed.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2110058083565404160/img/9dbM6IXR4Lsu2JJG.jpg" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>

@@ -7,6 +7,46 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>Working on something...</title>
+      <link>https://x.com/zerocam_app/status/2129518590688714782</link>
+      <guid isPermaLink="true">https://x.com/zerocam_app/status/2129518590688714782</guid>
+      <pubDate>Sun, 06 Dec 2026 10:09:31 GMT</pubDate>
+      <author>@zerocam_app</author>
+      <description><![CDATA[<p>Working on something...</p>]]></description>
+    </item>
+    <item>
+      <title>*almost all</title>
+      <link>https://x.com/tldraw/status/2129513377068130619</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2129513377068130619</guid>
+      <pubDate>Sun, 06 Dec 2026 09:48:48 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>*almost all</p>]]></description>
+    </item>
+    <item>
+      <title>Any canvas impl is 90% tablestakes features that users already expect: select, rotate, undo redo, copy paste, collaboration...</title>
+      <link>https://x.com/tldraw/status/2129513372987318724</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2129513372987318724</guid>
+      <pubDate>Sun, 06 Dec 2026 09:48:47 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>Any canvas impl is 90% tablestakes features that users already expect: select, rotate, undo redo, copy paste, collaboration... There are hundreds of these, some are insanely complex, and no one will notice unless you get em wrong<br><br>The tldraw SDK gives you them all* for free**</p><p><img src="https://pbs.twimg.com/media/HY2NH8yWoAAKiut?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
+      <title>Piece of wood shaved and sanded to fit perfectly inside a poly bag, Nishimoto Ryota.</title>
+      <link>https://x.com/Gavmn/status/2129364780175839548</link>
+      <guid isPermaLink="true">https://x.com/Gavmn/status/2129364780175839548</guid>
+      <pubDate>Sat, 05 Dec 2026 23:58:19 GMT</pubDate>
+      <author>@Gavmn</author>
+      <description><![CDATA[<p>Piece of wood shaved and sanded to fit perfectly inside a poly bag, Nishimoto Ryota.</p><p><img src="https://pbs.twimg.com/media/HYpJ9-qbIAA9xeV?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
+      <title>this is why this little piece of wood has been living rent free in my head</title>
+      <link>https://x.com/Gavmn/status/2129364744058667014</link>
+      <guid isPermaLink="true">https://x.com/Gavmn/status/2129364744058667014</guid>
+      <pubDate>Sat, 05 Dec 2026 23:58:11 GMT</pubDate>
+      <author>@Gavmn</author>
+      <description><![CDATA[<p>this is why this little piece of wood has been living rent free in my head</p><p><img src="https://pbs.twimg.com/media/HY0F8yXbkAAwqKC?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big</title>
       <link>https://x.com/shuding/status/2129345270387458332</link>
       <guid isPermaLink="true">https://x.com/shuding/status/2129345270387458332</guid>
@@ -100,7 +140,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128897412442059147</guid>
       <pubDate>Fri, 04 Dec 2026 17:01:10 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Every other week, we run our team retro on a tldraw file. Team members vote on what to discuss by adding shapes to sticky notes.<br><br>Before, we&apos;d nominate someone to count them and decide a running order. Now, the MCP does it for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128897376685531136/img/CsYMibKqsHJvMFNv.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Every other week, we run our team retro on a tldraw file. Team members vote on what to discuss by adding shapes to sticky notes.<br><br>Before, we&apos;d nominate someone to count them and decide a running order. Now, the MCP does it for us.</p>]]></description>
     </item>
     <item>
       <title>god is moving</title>
@@ -140,7 +180,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128866433111339068</guid>
       <pubDate>Fri, 04 Dec 2026 14:58:04 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>We&apos;ve long admired the team over at Good Systems - the creators of<br>@GoodnotesApp - so we&apos;re very excited to be powering exciting products launching soon. Watch this space, more to come.</p>]]></description>
+      <description><![CDATA[<p>We&apos;ve long admired the team over at Good Systems - the creators of<br>@GoodnotesApp - so we&apos;re very excited to be powering exciting products launching soon. Watch this space, more to come.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128866417189732352/img/GK7chS8gvQs4_KC3.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>I&apos;ve created starter kits for @laravel and @uisdk. Available for Laravel PHP, Rust and Go. UI SDK means</title>
@@ -460,7 +500,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128186970086277237</guid>
       <pubDate>Wed, 02 Dec 2026 17:58:08 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As of this release, you can press Cmd+K (Ctrl+K on Windows and Linux) to open the new command palette, then start typing to search and run actions, jump to pages, or change</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128186953862623232/img/F92c71LsgAFYHdYz.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As of this release, you can press Cmd+K (Ctrl+K on Windows and Linux) to open the new command palette, then start typing to search and run actions, jump to pages, or change</p>]]></description>
     </item>
     <item>
       <title>We’ve just released version 5.7 of the tldraw SDK. This release adds a new command palette, task lists</title>
@@ -508,7 +548,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128096374956949855</guid>
       <pubDate>Wed, 02 Dec 2026 11:58:08 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Screens within screens</p>]]></description>
+      <description><![CDATA[<p>Screens within screens</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128096342883086336/img/AeGYL0DJGofub27W.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>I guess I&apos;m doing some kinda &quot;advent of Rex&quot; miniseries. Today: screen savers, pointless software, and why that&apos;s</title>
@@ -620,7 +660,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127809717489799458</guid>
       <pubDate>Tue, 01 Dec 2026 16:59:04 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>What does an observability tool look like when AI agents work alongside engineers?<br><br>@honeycombio built Canvas, a multiplayer AI workspace, on the tldraw SDK. Select a chart, ask an agent about it, and bindings map that selection back to the Honeycomb query behind it.<br><br>Here&apos;s how</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127809704256790530/img/hGPuA3LKZ5SOX2JP.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>What does an observability tool look like when AI agents work alongside engineers?<br><br>@honeycombio built Canvas, a multiplayer AI workspace, on the tldraw SDK. Select a chart, ask an agent about it, and bindings map that selection back to the Honeycomb query behind it.<br><br>Here&apos;s how</p>]]></description>
     </item>
     <item>
       <title>After thinking about it for four years, I&apos;ve decided to remove the canvas-colored outlines from text.</title>
@@ -644,7 +684,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127801686261698573</guid>
       <pubDate>Tue, 01 Dec 2026 16:27:09 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Some problems are easier to understand if you can visualize them.<br><br>With the tldraw MCP, you can ask your agent to lay a complex topic out on the canvas instead of handing you another wall of text.</p>]]></description>
+      <description><![CDATA[<p>Some problems are easier to understand if you can visualize them.<br><br>With the tldraw MCP, you can ask your agent to lay a complex topic out on the canvas instead of handing you another wall of text.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127801634185195520/img/JSMR05V3phOERjt5.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>So long, Merge pull request button.</title>
@@ -668,7 +708,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127733922071249002</guid>
       <pubDate>Tue, 01 Dec 2026 11:57:53 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Poetry in motion</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127731931466833920/img/873bM5fx9yDEPaNE.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HXyHnxHbAAAo0vv?format=png&amp;name=240x240" alt=""></p>]]></description>
+      <description><![CDATA[<p>Poetry in motion</p><p><img src="https://pbs.twimg.com/media/HXyHnxHbAAAo0vv?format=png&amp;name=240x240" alt=""></p>]]></description>
     </item>
     <item>
       <title>You may think I&apos;m out of touch. You may think it&apos;s because I&apos;m 10 years behind. But it&apos;s</title>
@@ -684,7 +724,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2127556477418402222</guid>
       <pubDate>Tue, 01 Dec 2026 00:12:46 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>the most interesting people on this site are doing things with tldraw</p>]]></description>
+      <description><![CDATA[<p>the most interesting people on this site are doing things with tldraw</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127546396035170304/img/DK8_wVkZNfvGHeTp.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>me trying to make small talk at the club</title>
@@ -1356,7 +1396,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125290821394276589</guid>
       <pubDate>Tue, 24 Nov 2026 18:09:52 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p>]]></description>
     </item>
     <item>
       <title>7 weeks since Paper Mono launched, and so many folks have been DMing me beautiful artwork with the</title>
@@ -1460,7 +1500,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125005793883980054</guid>
       <pubDate>Mon, 23 Nov 2026 23:17:16 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p>]]></description>
+      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125005315276218369/img/fUK0a3CIqjGJwlb6.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>It&apos;s magic being able to easily connect to a Windows Rex server from macOS (or vice versa), and</title>
@@ -1565,46 +1605,6 @@
       <pubDate>Sat, 21 Nov 2026 20:20:13 GMT</pubDate>
       <author>@heliumbrowser</author>
       <description><![CDATA[<p>new in helium&apos;s latest update: persistent pins, something arc refugees will enjoy<br><br>pinned tabs now sync across all sessions and windows within the profile, hibernate and go back to pinned url on close. plus a bunch of tiny details that make them feel &quot;right&quot;<br><br>drag and drop to</p><p><img src="https://pbs.twimg.com/media/HXrMvqRXAAA0TCr?format=png&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>In @uisdk, you don&apos;t wrap components. You import a primitive (with behaviors) and create its parts in your</title>
-      <link>https://x.com/shadcn/status/2124152543727243399</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2124152543727243399</guid>
-      <pubDate>Sat, 21 Nov 2026 14:46:45 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>In @uisdk, you don&apos;t wrap components. You import a primitive (with behaviors) and create its parts in your framework, with your own tags and names.<br><br>The same code works in React, Vue, Svelte, Solid and Web Components. <br><br>Ask your agent to build you a component library.</p><p><img src="https://pbs.twimg.com/media/HXqBA6BboAAXwEE?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Media post</title>
-      <link>https://x.com/shadcn/status/2124149088702914946</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2124149088702914946</guid>
-      <pubDate>Sat, 21 Nov 2026 14:33:02 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p></p>]]></description>
-    </item>
-    <item>
-      <title>UI SDK. For your agent. For your framework.</title>
-      <link>https://x.com/shadcn/status/2124112971949601181</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2124112971949601181</guid>
-      <pubDate>Sat, 21 Nov 2026 12:09:31 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>UI SDK. For your agent. For your framework.</p><p><img src="https://pbs.twimg.com/media/HXkH_-FWUAAQm0Z?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>This guy 🤯</title>
-      <link>https://x.com/shadcn/status/2124037630224679269</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2124037630224679269</guid>
-      <pubDate>Sat, 21 Nov 2026 07:10:08 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>This guy 🤯</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2124035823389593600/img/9HzxCeGNG3UyUJQs.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2124035823402135553/img/4Xp7cx_NkLpqI166.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2124035823385350145/img/TIHqZMaDcpN3QeCV.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Excited to ship some CarPlay updates. Now you can call your Dot from CarPlay 📞</title>
-      <link>https://x.com/Gavmn/status/2123926954370076881</link>
-      <guid isPermaLink="true">https://x.com/Gavmn/status/2123926954370076881</guid>
-      <pubDate>Fri, 20 Nov 2026 23:50:21 GMT</pubDate>
-      <author>@Gavmn</author>
-      <description><![CDATA[<p>Excited to ship some CarPlay updates. Now you can call your Dot from CarPlay 📞</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123923474649579520/img/rPRwLrSOvTiVl1Qh.jpg" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
