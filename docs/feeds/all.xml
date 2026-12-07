@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>Looks like this page got lost somewhere in Cupertino. Still works in Safari. https://apple.com/perspective/</title>
+      <link>https://x.com/avstorm/status/2129967245950656636</link>
+      <guid isPermaLink="true">https://x.com/avstorm/status/2129967245950656636</guid>
+      <pubDate>Mon, 07 Dec 2026 15:52:18 GMT</pubDate>
+      <author>@avstorm</author>
+      <description><![CDATA[<p>Looks like this page got lost somewhere in Cupertino. Still works in Safari.<br><br>https://apple.com/perspective/</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2129965899578785795/img/gadXuMlow_nwxvFT.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>went on a Taiwanese podcast where i shared my life story, how hot pot with @ivanhzhao and Grok</title>
       <link>https://x.com/ryolu_/status/2129929845006303729</link>
       <guid isPermaLink="true">https://x.com/ryolu_/status/2129929845006303729</guid>
@@ -580,7 +588,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128186970086277237</guid>
       <pubDate>Wed, 02 Dec 2026 17:58:08 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As of this release, you can press Cmd+K (Ctrl+K on Windows and Linux) to open the new command palette, then start typing to search and run actions, jump to pages, or change</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128186953862623232/img/F92c71LsgAFYHdYz.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As of this release, you can press Cmd+K (Ctrl+K on Windows and Linux) to open the new command palette, then start typing to search and run actions, jump to pages, or change</p>]]></description>
     </item>
     <item>
       <title>We’ve just released version 5.7 of the tldraw SDK. This release adds a new command palette, task lists</title>
@@ -1404,7 +1412,7 @@
       <guid isPermaLink="true">https://x.com/avstorm/status/2125578194548117828</guid>
       <pubDate>Wed, 25 Nov 2026 13:11:47 GMT</pubDate>
       <author>@avstorm</author>
-      <description><![CDATA[<p>Peek has landed in Dia.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125577643210805248/img/uplt9gG72brE8Zgs.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HX-Rm7SXkAABaaM?format=jpg&amp;name=small" alt=""></p>]]></description>
+      <description><![CDATA[<p>Peek has landed in Dia.</p><p><img src="https://pbs.twimg.com/media/HX-Rm7SXkAABaaM?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
     <item>
       <title>We pulled all our telemetry data on @theo. Disappointed. Not enough usage</title>
@@ -1597,14 +1605,6 @@
       <pubDate>Mon, 23 Nov 2026 19:01:33 GMT</pubDate>
       <author>@stephenhaney</author>
       <description><![CDATA[<p>I&apos;m really excited about this: your design tool can now be a real, integrated, part of your product-making stack<br><br>what can we do with design tools that embrace being open and connected, with designs flowing in and out? breaking down the walled gardens<br><br>I think it&apos;s still early on</p><p><img src="https://pbs.twimg.com/media/HX1OaHla4AAM4tH?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Check out @harcourttt break it down here And let us know if you use this flow 🙏</title>
-      <link>https://x.com/paper/status/2124941033721274404</link>
-      <guid isPermaLink="true">https://x.com/paper/status/2124941033721274404</guid>
-      <pubDate>Mon, 23 Nov 2026 18:59:56 GMT</pubDate>
-      <author>@paper</author>
-      <description><![CDATA[<p>Check out @harcourttt break it down here<br><br>And let us know if you use this flow 🙏</p>]]></description>
     </item>
   </channel>
 </rss>
