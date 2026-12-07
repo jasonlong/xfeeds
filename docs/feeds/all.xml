@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>In the next version of Rex Server, Lua scripting gets new capabilities and improved ergonomics. People are doing</title>
+      <link>https://x.com/mitchellh/status/2130050786050908635</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2130050786050908635</guid>
+      <pubDate>Mon, 07 Dec 2026 21:24:16 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>In the next version of Rex Server, Lua scripting gets new capabilities and improved ergonomics. People are doing really cool stuff with Lua and agents are great at writing it, but we hope this unlocks more and makes the code look cleaner. :)<br><br>The &quot;remote session execution&quot; API is</p><p><img src="https://pbs.twimg.com/media/HY90SS6bEAAlCuT?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HY90SS8b0AAO6LM?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HY90SS-aYAAFclx?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HY90SS6bAAAo7gZ?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>Dark app icon</title>
       <link>https://x.com/avstorm/status/2130019070778941830</link>
       <guid isPermaLink="true">https://x.com/avstorm/status/2130019070778941830</guid>
@@ -436,7 +444,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2128542537535365125</guid>
       <pubDate>Thu, 03 Dec 2026 17:31:02 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128541293550993408/img/fsDnA03bDbq0zqkb.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p>]]></description>
     </item>
     <item>
       <title>After 2 months of beta testing, today we&apos;re releasing Rex for everyone. No more waitlist. It&apos;s time. https://superlogical.com/rex</title>
@@ -1348,7 +1356,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125713695233970521</guid>
       <pubDate>Wed, 25 Nov 2026 22:10:13 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125712417690910720/img/FXS_6AaTz9bpqGBV.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p>]]></description>
     </item>
     <item>
       <title>Time to watch Project Hail Mary again.</title>
@@ -1524,7 +1532,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125290821394276589</guid>
       <pubDate>Tue, 24 Nov 2026 18:09:52 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p>]]></description>
+      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>7 weeks since Paper Mono launched, and so many folks have been DMing me beautiful artwork with the</title>
@@ -1597,14 +1605,6 @@
       <pubDate>Tue, 24 Nov 2026 12:01:33 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>psa: this is not from us. I don&apos;t sell any paid shadcn/ui products. Everything we build for shadcn/ui is free and open source.<br><br>The official website is https://ui.shadcn.com.</p><p><img src="https://pbs.twimg.com/media/HXy91vdWEAAKtn1?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>we spent a little while figuring out how we could do migrations from various products during onboarding for</title>
-      <link>https://x.com/almonk/status/2125177769726243241</link>
-      <guid isPermaLink="true">https://x.com/almonk/status/2125177769726243241</guid>
-      <pubDate>Tue, 24 Nov 2026 10:40:38 GMT</pubDate>
-      <author>@almonk</author>
-      <description><![CDATA[<p>we spent a little while figuring out how we could do migrations from various products during onboarding for Rex, but decided that really the best experience is just letting agents do it. <br><br>users have migrated from all sorts of apps and terminals  that we would never have been</p><p><img src="https://pbs.twimg.com/media/HX4lpf6XMAAA1YT?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>

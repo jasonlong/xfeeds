@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>In the next version of Rex Server, Lua scripting gets new capabilities and improved ergonomics. People are doing</title>
+      <link>https://x.com/mitchellh/status/2130050786050908635</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2130050786050908635</guid>
+      <pubDate>Mon, 07 Dec 2026 21:24:16 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>In the next version of Rex Server, Lua scripting gets new capabilities and improved ergonomics. People are doing really cool stuff with Lua and agents are great at writing it, but we hope this unlocks more and makes the code look cleaner. :)<br><br>The &quot;remote session execution&quot; API is</p><p><img src="https://pbs.twimg.com/media/HY90SS6bEAAlCuT?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HY90SS8b0AAO6LM?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HY90SS-aYAAFclx?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HY90SS6bAAAo7gZ?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>It’s crazy how many VC outreach emails are like “we have money and we have funded tech companies.”</title>
       <link>https://x.com/mitchellh/status/2129654043643686951</link>
       <guid isPermaLink="true">https://x.com/mitchellh/status/2129654043643686951</guid>
@@ -58,7 +66,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2128542537535365125</guid>
       <pubDate>Thu, 03 Dec 2026 17:31:02 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128541293550993408/img/fsDnA03bDbq0zqkb.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p>]]></description>
     </item>
     <item>
       <title>Sometimes you need to look at the way things have been for decades and say &quot;let&apos;s change that.&quot;</title>
@@ -98,7 +106,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125713695233970521</guid>
       <pubDate>Wed, 25 Nov 2026 22:10:13 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125712417690910720/img/FXS_6AaTz9bpqGBV.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p>]]></description>
     </item>
     <item>
       <title>libghostty-vt 1.0.2 released: correct widths for skin tone emoji, insert/delete line (IL/DL) fixes, up to 1.8x faster scrolling</title>
@@ -114,7 +122,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125290821394276589</guid>
       <pubDate>Tue, 24 Nov 2026 18:09:52 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p>]]></description>
+      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship</title>
@@ -154,7 +162,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2123167959686496690</guid>
       <pubDate>Wed, 18 Nov 2026 21:34:22 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex has really powerful Lua scripting that our beta group has been using to huge effect. We expanded it today with `rex.ui`: a way to build automations that require user interaction. <br><br>The way this works with multiple clients: the choice pops up on all attached clients. The first</p>]]></description>
+      <description><![CDATA[<p>Rex has really powerful Lua scripting that our beta group has been using to huge effect. We expanded it today with `rex.ui`: a way to build automations that require user interaction. <br><br>The way this works with multiple clients: the choice pops up on all attached clients. The first</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2123043561985765377/img/ExjNTsFbWc870vHz.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>The Rex for Windows alpha begins today! I think this is a better terminal than Windows Terminal, and</title>
@@ -803,14 +811,6 @@
       <pubDate>Mon, 17 Aug 2026 20:18:08 GMT</pubDate>
       <author>@mitchellh</author>
       <description><![CDATA[<p>Good moment today to remind everyone to stay frosty with AI. I was working on making a server stoppable via the CLI, and Codex decided the best path forward was to implement an unauthenticated network API to every server to shut itself down. Excellent work.<br><br>I responded with &quot;I</p>]]></description>
-    </item>
-    <item>
-      <title>I&apos;ve moved on to optimizing libghostty Wasm runtime memory usage and I am learning a lot! The first</title>
-      <link>https://x.com/mitchellh/status/2089351136839090387</link>
-      <guid isPermaLink="true">https://x.com/mitchellh/status/2089351136839090387</guid>
-      <pubDate>Mon, 17 Aug 2026 13:58:23 GMT</pubDate>
-      <author>@mitchellh</author>
-      <description><![CDATA[<p>I&apos;ve moved on to optimizing libghostty Wasm runtime memory usage and I am learning a lot! The first discovery: Zig&apos;s `std.heap.MemoryPool` is very bad for Wasm! We replaced it with a custom Wasm-specific pool that lowered libghostty&apos;s required terminal memory by 75% without any</p>]]></description>
     </item>
   </channel>
 </rss>
