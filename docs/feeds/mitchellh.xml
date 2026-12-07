@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>In the next version of Rex Server, administrators on all supported systems can apply policy to fully disable</title>
+      <link>https://x.com/mitchellh/status/2130075599268134983</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2130075599268134983</guid>
+      <pubDate>Mon, 07 Dec 2026 23:02:52 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>In the next version of Rex Server, administrators on all supported systems can apply policy to fully disable the more security sensitive features of Rex. This is compatible with popular endpoint/MDM solutions like Jamf, Intune, etc. <br><br>This is part of a broader set of security</p><p><img src="https://pbs.twimg.com/media/HY-KNdjbgAAFmSj?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>In the next version of Rex Server, Lua scripting gets new capabilities and improved ergonomics. People are doing</title>
       <link>https://x.com/mitchellh/status/2130050786050908635</link>
       <guid isPermaLink="true">https://x.com/mitchellh/status/2130050786050908635</guid>
@@ -130,7 +138,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125005793883980054</guid>
       <pubDate>Mon, 23 Nov 2026 23:17:16 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125005315276218369/img/fUK0a3CIqjGJwlb6.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship with full Linux and FreeBSD server support soon, but clients will come later. Why? Let&apos;s talk about it!<br><br>If you don&apos;t want to watch a [short] video, here is some</p>]]></description>
     </item>
     <item>
       <title>It&apos;s magic being able to easily connect to a Windows Rex server from macOS (or vice versa), and</title>
@@ -803,14 +811,6 @@
       <pubDate>Tue, 18 Aug 2026 14:20:01 GMT</pubDate>
       <author>@mitchellh</author>
       <description><![CDATA[<p>Synced web and desktop clients. Mobile (Apple) coming soon. All still very WIP.</p><p><img src="https://pbs.twimg.com/media/HQANFs-W8AAseGR?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Good moment today to remind everyone to stay frosty with AI. I was working on making a server</title>
-      <link>https://x.com/mitchellh/status/2089446702285758559</link>
-      <guid isPermaLink="true">https://x.com/mitchellh/status/2089446702285758559</guid>
-      <pubDate>Mon, 17 Aug 2026 20:18:08 GMT</pubDate>
-      <author>@mitchellh</author>
-      <description><![CDATA[<p>Good moment today to remind everyone to stay frosty with AI. I was working on making a server stoppable via the CLI, and Codex decided the best path forward was to implement an unauthenticated network API to every server to shut itself down. Excellent work.<br><br>I responded with &quot;I</p>]]></description>
     </item>
   </channel>
 </rss>

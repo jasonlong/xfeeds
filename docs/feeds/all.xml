@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>In the next version of Rex Server, administrators on all supported systems can apply policy to fully disable</title>
+      <link>https://x.com/mitchellh/status/2130075599268134983</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2130075599268134983</guid>
+      <pubDate>Mon, 07 Dec 2026 23:02:52 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>In the next version of Rex Server, administrators on all supported systems can apply policy to fully disable the more security sensitive features of Rex. This is compatible with popular endpoint/MDM solutions like Jamf, Intune, etc. <br><br>This is part of a broader set of security</p><p><img src="https://pbs.twimg.com/media/HY-KNdjbgAAFmSj?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>In the next version of Rex Server, Lua scripting gets new capabilities and improved ergonomics. People are doing</title>
       <link>https://x.com/mitchellh/status/2130050786050908635</link>
       <guid isPermaLink="true">https://x.com/mitchellh/status/2130050786050908635</guid>
@@ -1597,14 +1605,6 @@
       <pubDate>Tue, 24 Nov 2026 12:05:42 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>thanks for the heads up @IAmTuomo</p>]]></description>
-    </item>
-    <item>
-      <title>psa: this is not from us. I don&apos;t sell any paid shadcn/ui products. Everything we build for shadcn/ui</title>
-      <link>https://x.com/shadcn/status/2125198133164655081</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2125198133164655081</guid>
-      <pubDate>Tue, 24 Nov 2026 12:01:33 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>psa: this is not from us. I don&apos;t sell any paid shadcn/ui products. Everything we build for shadcn/ui is free and open source.<br><br>The official website is https://ui.shadcn.com.</p><p><img src="https://pbs.twimg.com/media/HXy91vdWEAAKtn1?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
