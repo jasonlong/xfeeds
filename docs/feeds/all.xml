@@ -7,6 +7,38 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>ear read here</title>
+      <link>https://x.com/tldraw/status/2130348750258483521</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2130348750258483521</guid>
+      <pubDate>Tue, 08 Dec 2026 17:08:16 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>ear read here</p>]]></description>
+    </item>
+    <item>
+      <title>We hired an AI to read the articles on our wonderful blog</title>
+      <link>https://x.com/tldraw/status/2130348747200606531</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2130348747200606531</guid>
+      <pubDate>Tue, 08 Dec 2026 17:08:15 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>We hired an AI to read the articles on our wonderful blog</p><p><img src="https://pbs.twimg.com/media/HZB-UhBXYAA62MV?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
+      <title>Read more about how we&apos;ve been using tldraw office:</title>
+      <link>https://x.com/tldraw/status/2130347458031194249</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2130347458031194249</guid>
+      <pubDate>Tue, 08 Dec 2026 17:03:08 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>Read more about how we&apos;ve been using tldraw office:</p>]]></description>
+    </item>
+    <item>
+      <title>We made a loupe for tldraw office. You can drag it over any image on the canvas, and</title>
+      <link>https://x.com/tldraw/status/2130347446169633129</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2130347446169633129</guid>
+      <pubDate>Tue, 08 Dec 2026 17:03:05 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>We made a loupe for tldraw office. You can drag it over any image on the canvas, and it reads off the hex values underneath.<br><br>You and your agents can make one too, on tldraw office. Once it&apos;s on your team&apos;s server, everyone gets it.</p>]]></description>
+    </item>
+    <item>
       <title>Every canvas app resizes, rotates and drags a selection, but almost none agree on where you have to</title>
       <link>https://x.com/tldraw/status/2130270668268900407</link>
       <guid isPermaLink="true">https://x.com/tldraw/status/2130270668268900407</guid>
@@ -124,7 +156,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2130005490729984446</guid>
       <pubDate>Mon, 07 Dec 2026 18:24:17 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>this format is actually really fun</p>]]></description>
+      <description><![CDATA[<p>this format is actually really fun</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2130002161392041985/img/1uVO78Vy1vREW3pb.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>works on iPhone, iPad, iPhone Duo get it here: https://apps.apple.com/us/app/ryos-mobile/id6818007240…</title>
@@ -364,7 +396,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128897412442059147</guid>
       <pubDate>Fri, 04 Dec 2026 17:01:10 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Every other week, we run our team retro on a tldraw file. Team members vote on what to discuss by adding shapes to sticky notes.<br><br>Before, we&apos;d nominate someone to count them and decide a running order. Now, the MCP does it for us.</p>]]></description>
+      <description><![CDATA[<p>Every other week, we run our team retro on a tldraw file. Team members vote on what to discuss by adding shapes to sticky notes.<br><br>Before, we&apos;d nominate someone to count them and decide a running order. Now, the MCP does it for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128897376685531136/img/CsYMibKqsHJvMFNv.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>god is moving</title>
@@ -404,7 +436,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128866433111339068</guid>
       <pubDate>Fri, 04 Dec 2026 14:58:04 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>We&apos;ve long admired the team over at Good Systems - the creators of<br>@GoodnotesApp - so we&apos;re very excited to be powering exciting products launching soon. Watch this space, more to come.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128866417189732352/img/GK7chS8gvQs4_KC3.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>We&apos;ve long admired the team over at Good Systems - the creators of<br>@GoodnotesApp - so we&apos;re very excited to be powering exciting products launching soon. Watch this space, more to come.</p>]]></description>
     </item>
     <item>
       <title>I&apos;ve created starter kits for @laravel and @uisdk. Available for Laravel PHP, Rust and Go. UI SDK means</title>
@@ -724,7 +756,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2128186970086277237</guid>
       <pubDate>Wed, 02 Dec 2026 17:58:08 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As of this release, you can press Cmd+K (Ctrl+K on Windows and Linux) to open the new command palette, then start typing to search and run actions, jump to pages, or change</p>]]></description>
+      <description><![CDATA[<p>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As of this release, you can press Cmd+K (Ctrl+K on Windows and Linux) to open the new command palette, then start typing to search and run actions, jump to pages, or change</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128186953862623232/img/F92c71LsgAFYHdYz.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>We’ve just released version 5.7 of the tldraw SDK. This release adds a new command palette, task lists</title>
@@ -1573,38 +1605,6 @@
       <pubDate>Wed, 25 Nov 2026 01:10:55 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p></p>]]></description>
-    </item>
-    <item>
-      <title>AI SDK just added WebMCP support. So we tried it with @uisdk. You say &quot;add two mugs&quot;. The</title>
-      <link>https://x.com/shadcn/status/2125396779591925850</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2125396779591925850</guid>
-      <pubDate>Wed, 25 Nov 2026 01:10:54 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>AI SDK just added WebMCP support. So we tried it with @uisdk.<br><br>You say &quot;add two mugs&quot;. The model calls the page&apos;s WebMCP tools and the components update. No screenshots. No clicking around. It&apos;s really fast.<br><br>UI built with UI SDK comes with its own tools. The MCP client reads</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125395962281570304/img/0_Gb1MnFlww8rUNY.jpg" alt=""></p><p><img src="https://pbs.twimg.com/media/HX6LZtjakAA7IgH?format=jpg&amp;name=240x240" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>So beautiful, thank you!</title>
-      <link>https://x.com/zerocam_app/status/2125345605299945709</link>
-      <guid isPermaLink="true">https://x.com/zerocam_app/status/2125345605299945709</guid>
-      <pubDate>Tue, 24 Nov 2026 21:47:33 GMT</pubDate>
-      <author>@zerocam_app</author>
-      <description><![CDATA[<p>So beautiful, thank you!</p><p><img src="https://pbs.twimg.com/media/HX6PdgDbgAEqpDN?format=jpg&amp;name=360x360" alt=""></p><p><img src="https://pbs.twimg.com/media/HX6PdgEaoAAgBU8?format=jpg&amp;name=360x360" alt=""></p><p><img src="https://pbs.twimg.com/media/HX6PdgBbEAABF_G?format=jpg&amp;name=360x360" alt=""></p><p><img src="https://pbs.twimg.com/media/HX6PdgDa4AAJpcq?format=jpg&amp;name=360x360" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>You can now use ⌘K to search on https://tldraw.com.</title>
-      <link>https://x.com/tldraw/status/2125302716000084235</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2125302716000084235</guid>
-      <pubDate>Tue, 24 Nov 2026 18:57:08 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p>You can now use ⌘K to search on https://tldraw.com.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125302686140784640/img/q62ztKdfftEvJyqQ.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>libghostty-vt 1.0.2 released: correct widths for skin tone emoji, insert/delete line (IL/DL) fixes, up to 1.8x faster scrolling</title>
-      <link>https://x.com/mitchellh/status/2125299061020610770</link>
-      <guid isPermaLink="true">https://x.com/mitchellh/status/2125299061020610770</guid>
-      <pubDate>Tue, 24 Nov 2026 18:42:36 GMT</pubDate>
-      <author>@mitchellh</author>
-      <description><![CDATA[<p>libghostty-vt 1.0.2 released: correct widths for skin tone emoji, insert/delete line (IL/DL) fixes, up to 1.8x faster scrolling inside left/right margins (think tmux side-by-side panes or Neovim vertical splits), and more. Release notes below.<br><br>https://lib.ghostty.org/vt/release-notes.html…<br><br>Bug Fixes:</p>]]></description>
     </item>
   </channel>
 </rss>
