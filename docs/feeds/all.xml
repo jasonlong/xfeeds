@@ -7,6 +7,22 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>I found a Gem in my Pi! 🫶</title>
+      <link>https://x.com/pidotdev/status/2130797961454239757</link>
+      <guid isPermaLink="true">https://x.com/pidotdev/status/2130797961454239757</guid>
+      <pubDate>Wed, 09 Dec 2026 22:53:16 GMT</pubDate>
+      <author>@pidotdev</author>
+      <description><![CDATA[<p>I found a Gem in my Pi! 🫶</p><p><img src="https://pbs.twimg.com/media/HZIYPsNXUAA0nRC?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
+      <title>@karrisaarinen in the orbit</title>
+      <link>https://x.com/tinkadoic/status/2130792151227552005</link>
+      <guid isPermaLink="true">https://x.com/tinkadoic/status/2130792151227552005</guid>
+      <pubDate>Wed, 09 Dec 2026 22:30:11 GMT</pubDate>
+      <author>@tinkadoic</author>
+      <description><![CDATA[<p>@karrisaarinen in the orbit</p><p><img src="https://pbs.twimg.com/media/HZIYK2BaUAAKlV-?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>Mermaid shapes grow to fit their labels. Before, a long question in a decision diamond could spill out</title>
       <link>https://x.com/tldraw/status/2130723453070463397</link>
       <guid isPermaLink="true">https://x.com/tldraw/status/2130723453070463397</guid>
@@ -644,7 +660,7 @@
       <guid isPermaLink="true">https://x.com/tinkadoic/status/2128557337942343969</guid>
       <pubDate>Thu, 03 Dec 2026 18:29:50 GMT</pubDate>
       <author>@tinkadoic</author>
-      <description><![CDATA[<p>this is my coworker now 🫠</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2031390781911740419/img/TccJliSH7g_iSCMQ.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>this is my coworker now 🫠</p>]]></description>
     </item>
     <item>
       <title>In case anyone forgot what original, creative, tasteful web design looked like, it looked like this. And it&apos;s</title>
@@ -988,7 +1004,7 @@
       <guid isPermaLink="true">https://x.com/tinkadoic/status/2127888749912842368</guid>
       <pubDate>Tue, 01 Dec 2026 22:13:06 GMT</pubDate>
       <author>@tinkadoic</author>
-      <description><![CDATA[<p>Didn&apos;t think the Jony Square neighborhood could become even more exciting!</p>]]></description>
+      <description><![CDATA[<p>Didn&apos;t think the Jony Square neighborhood could become even more exciting!</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127798662881550336/img/z4guWNwLZ2PATQj4.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Rasmus has been such a huge influence since the very beginning. A true polymath of the digital arts.</title>
@@ -1589,22 +1605,6 @@
       <pubDate>Wed, 25 Nov 2026 19:51:47 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>Time to watch Project Hail Mary again.</p>]]></description>
-    </item>
-    <item>
-      <title>Your agents can now send feedback to the team from the canvas. A new send_feedback tool means your</title>
-      <link>https://x.com/tldraw/status/2125666621708755209</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2125666621708755209</guid>
-      <pubDate>Wed, 25 Nov 2026 19:03:10 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p>Your agents can now send feedback to the team from the canvas.<br><br>A new send_feedback tool means your agents can report bugs and file feature requests directly to us.</p>]]></description>
-    </item>
-    <item>
-      <title>Agents now keep working on your files in the background when you switch tabs. Set an agent to</title>
-      <link>https://x.com/tldraw/status/2125666609889149421</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2125666609889149421</guid>
-      <pubDate>Wed, 25 Nov 2026 19:03:07 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p>Agents now keep working on your files in the background when you switch tabs.<br><br>Set an agent to work on https://tldraw.com, and leave it running in the background while you do other things. It&apos;ll still be working when you come back.<br><br>Here&apos;s what else is new on</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125666583406415872/img/EhwpVAgd0zOdu41c.jpg" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
