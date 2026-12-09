@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>this is so fucking metal i love it.</title>
+      <link>https://x.com/almonk/status/2130695221273059603</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2130695221273059603</guid>
+      <pubDate>Wed, 09 Dec 2026 16:05:01 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p>this is so fucking metal i love it.</p><p><img src="https://pbs.twimg.com/media/HZB9jYFWsAAT71O?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>custom views are now in Notion! i prototyped this back in 2024 with Cursor and Claude 3.5. defining</title>
       <link>https://x.com/ryolu_/status/2130575864945602692</link>
       <guid isPermaLink="true">https://x.com/ryolu_/status/2130575864945602692</guid>
@@ -220,7 +228,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2130005490729984446</guid>
       <pubDate>Mon, 07 Dec 2026 18:24:17 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>this format is actually really fun</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2130002161392041985/img/1uVO78Vy1vREW3pb.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>this format is actually really fun</p>]]></description>
     </item>
     <item>
       <title>works on iPhone, iPad, iPhone Duo get it here: https://apps.apple.com/us/app/ryos-mobile/id6818007240…</title>
@@ -540,7 +548,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2128604614530641954</guid>
       <pubDate>Thu, 03 Dec 2026 21:37:42 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>I love this little QR code boi. The web animation apis are absolutely goated.</p>]]></description>
+      <description><![CDATA[<p>I love this little QR code boi. The web animation apis are absolutely goated.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128604196110749697/img/pTMRKiWy0tyxjxI3.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into</title>
@@ -548,7 +556,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2128604610914848771</guid>
       <pubDate>Thu, 03 Dec 2026 21:37:41 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into some of the cool things about it. First off, the blocks on the site resemble Rex blocks. Hold cmd and drag, and they move like them too...</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128603994989768704/img/_64ZOZ2pHKD212Z2.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into some of the cool things about it. First off, the blocks on the site resemble Rex blocks. Hold cmd and drag, and they move like them too...</p>]]></description>
     </item>
     <item>
       <title>Ok but I really want @bot x Rex integration rn</title>
@@ -636,7 +644,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2128540500143849507</guid>
       <pubDate>Thu, 03 Dec 2026 17:22:56 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>After 2 months of beta testing, today we&apos;re releasing Rex for everyone. No more waitlist. It&apos;s time.<br>https://superlogical.com/rex</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128539984755912704/img/P5UlC7YpGjp0StCW.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>After 2 months of beta testing, today we&apos;re releasing Rex for everyone. No more waitlist. It&apos;s time.<br>https://superlogical.com/rex</p>]]></description>
     </item>
     <item>
       <title>Download free for Mac, Linux, and Windows</title>
@@ -1597,14 +1605,6 @@
       <pubDate>Wed, 25 Nov 2026 18:01:59 GMT</pubDate>
       <author>@stephenhaney</author>
       <description><![CDATA[<p>So stoked for my first ever trip to Japan to visit Tokyo Design Forum!<br><br>We&apos;re bringing the entire Paper team, so if you&apos;re interested in cool design conferences, check out TDF</p><p><img src="https://pbs.twimg.com/media/HX-thRLbkAAld0p?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Why do we need agent-first UI or why agents still need UI? Handing an agent a task and</title>
-      <link>https://x.com/shadcn/status/2125650883761332700</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2125650883761332700</guid>
-      <pubDate>Wed, 25 Nov 2026 18:00:38 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>Why do we need agent-first UI or why agents still need UI?<br><br>Handing an agent a task and waiting works for a lot of things. But some work you want to see, and do together. Like tweaking a design, trying fonts until one feels right, or filling out a form and fixing one field before</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125648567733821440/img/LP3mnV_cRaM6f41h.jpg" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
