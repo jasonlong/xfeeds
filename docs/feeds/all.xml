@@ -7,6 +7,22 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>I’m OOO btw. Before I left, I made sure my agent can take over when I’m not here.</title>
+      <link>https://x.com/shadcn/status/2131041669810401446</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2131041669810401446</guid>
+      <pubDate>Thu, 10 Dec 2026 15:01:41 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>I’m OOO btw. Before I left, I made sure my agent can take over when I’m not here. We live in times.</p>]]></description>
+    </item>
+    <item>
+      <title>quick fun toys for the @paper booths at @linear&apos;s Orbit even if it&apos;s a street sign, just pour</title>
+      <link>https://x.com/agusegui/status/2131036422127968367</link>
+      <guid isPermaLink="true">https://x.com/agusegui/status/2131036422127968367</guid>
+      <pubDate>Thu, 10 Dec 2026 14:40:50 GMT</pubDate>
+      <author>@agusegui</author>
+      <description><![CDATA[<p>quick fun toys for the @paper booths at @linear&apos;s Orbit<br><br>even if it&apos;s a street sign, just pour love and joy into it 💫</p><p><img src="https://pbs.twimg.com/media/HZL05UIWEAAZrfa?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HZL07gsW4AAwpx3?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HZL088PW0AA0plp?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HZH_vweaAAAgRlz?format=jpg&amp;name=240x240" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>Easter egg</title>
       <link>https://x.com/avstorm/status/2130948712478498914</link>
       <guid isPermaLink="true">https://x.com/avstorm/status/2130948712478498914</guid>
@@ -924,7 +940,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128197253508870485</guid>
       <pubDate>Wed, 02 Dec 2026 18:38:59 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>To help you better understand UI SDK behaviors and what you can build with them, we&apos;ve put together new docs. <br><br>One page per behavior: what it does, how to use it and 200+ examples you can try and your agent can reference.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128196525863968768/img/wO92FGGkTMqoTam5.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>To help you better understand UI SDK behaviors and what you can build with them, we&apos;ve put together new docs. <br><br>One page per behavior: what it does, how to use it and 200+ examples you can try and your agent can reference.</p>]]></description>
     </item>
     <item>
       <title>pine, new agent harness by @0xca0a, using UI SDK 🔥</title>
@@ -932,7 +948,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128188094880878891</guid>
       <pubDate>Wed, 02 Dec 2026 18:02:36 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p>]]></description>
+      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128167142965092352/img/8gJFvqHB5cbN67lB.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>This month&apos;s headliner is the new command palette. Before, you could only reach the menu by right-clicking. As</title>
@@ -1589,22 +1605,6 @@
       <pubDate>Thu, 26 Nov 2026 14:57:01 GMT</pubDate>
       <author>@tldraw</author>
       <description><![CDATA[<p>Introducing the tldraw MCP.<br><br>Connect any agent to your tldraw account, and it can create boards, search your files, and edit them. Every file is a real tldraw file, saved to your account.<br><br>Here&apos;s how we&apos;ve been using it already:</p>]]></description>
-    </item>
-    <item>
-      <title>damn</title>
-      <link>https://x.com/agusegui/status/2125944048024260777</link>
-      <guid isPermaLink="true">https://x.com/agusegui/status/2125944048024260777</guid>
-      <pubDate>Thu, 26 Nov 2026 13:25:33 GMT</pubDate>
-      <author>@agusegui</author>
-      <description><![CDATA[<p>damn</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125836520393441280/img/Bw5Xk-rO31PpL1ri.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>One of those invisible details: accessibility isn’t only screen readers. it’s also “can someone in Tokyo type into</title>
-      <link>https://x.com/shuding/status/2125938673820856469</link>
-      <guid isPermaLink="true">https://x.com/shuding/status/2125938673820856469</guid>
-      <pubDate>Thu, 26 Nov 2026 13:04:12 GMT</pubDate>
-      <author>@shuding</author>
-      <description><![CDATA[<p>One of those invisible details: accessibility isn’t only screen readers. it’s also “can someone in Tokyo type into your search box without it picking the wrong thing.” <br><br>@uisdk handles Input Method Editor (IME) input so keystroke/Enter/Escape/arrows don’t fire mid-word.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125938008125829120/img/OB97BCoCFQT6gVXL.jpg" alt=""></p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2121161743993114624/img/AleRHzEosyDoKOwf?format=jpg&amp;name=240x240" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>

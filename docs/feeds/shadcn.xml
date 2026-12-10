@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>I’m OOO btw. Before I left, I made sure my agent can take over when I’m not here.</title>
+      <link>https://x.com/shadcn/status/2131041669810401446</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2131041669810401446</guid>
+      <pubDate>Thu, 10 Dec 2026 15:01:41 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>I’m OOO btw. Before I left, I made sure my agent can take over when I’m not here. We live in times.</p>]]></description>
+    </item>
+    <item>
       <title>We&apos;re working with the Google Chrome team to make WebMCP in UI SDK better and faster. We&apos;ve already</title>
       <link>https://x.com/shadcn/status/2129228618672808118</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2129228618672808118</guid>
@@ -90,7 +98,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128197253508870485</guid>
       <pubDate>Wed, 02 Dec 2026 18:38:59 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>To help you better understand UI SDK behaviors and what you can build with them, we&apos;ve put together new docs. <br><br>One page per behavior: what it does, how to use it and 200+ examples you can try and your agent can reference.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128196525863968768/img/wO92FGGkTMqoTam5.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>To help you better understand UI SDK behaviors and what you can build with them, we&apos;ve put together new docs. <br><br>One page per behavior: what it does, how to use it and 200+ examples you can try and your agent can reference.</p>]]></description>
     </item>
     <item>
       <title>pine, new agent harness by @0xca0a, using UI SDK 🔥</title>
@@ -98,7 +106,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128188094880878891</guid>
       <pubDate>Wed, 02 Dec 2026 18:02:36 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p>]]></description>
+      <description><![CDATA[<p>pine, new agent harness by @0xca0a, using UI SDK 🔥</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128167142965092352/img/8gJFvqHB5cbN67lB.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>can p = np wait until January please? December holidays booked. non-refundable.</title>
@@ -803,14 +811,6 @@
       <pubDate>Fri, 16 Oct 2026 17:10:32 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>It&apos;s only been a year.</p><p><img src="https://pbs.twimg.com/media/G3ZimOMbUAA7qkE?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>AI is going to eat through our dependencies. We&apos;ll be using fewer and fewer external code/system. You will</title>
-      <link>https://x.com/shadcn/status/2111075909318873228</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2111075909318873228</guid>
-      <pubDate>Fri, 16 Oct 2026 12:44:53 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>AI is going to eat through our dependencies. We&apos;ll be using fewer and fewer external code/system. You will want an internal &quot;open code&quot; registry not buried inside node_modules. Agents pull from your registry and reshape it. on demand.<br><br>Less code reuse. More knowledge reuse.</p>]]></description>
     </item>
   </channel>
 </rss>
