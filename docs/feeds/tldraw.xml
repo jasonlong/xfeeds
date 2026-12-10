@@ -13,6 +13,22 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>Thank you @kepano</title>
+      <link>https://x.com/tldraw/status/2131096691176853710</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2131096691176853710</guid>
+      <pubDate>Thu, 10 Dec 2026 18:40:19 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>Thank you @kepano</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2130723403690844160/img/zot3mMGjGnf21tSL.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
+      <title>at this point tldraw is basically just an sdk for creating infinite canvas apps used by large enterprises</title>
+      <link>https://x.com/tldraw/status/2131083921802580375</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2131083921802580375</guid>
+      <pubDate>Thu, 10 Dec 2026 17:49:35 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>at this point tldraw is basically just an sdk for creating infinite canvas apps used by large enterprises and hobbyists alike, well loved and frankly a friend to all</p>]]></description>
+    </item>
+    <item>
       <title>We built the tldraw MCP at least three times, because our editor needs a browser to run and</title>
       <link>https://x.com/tldraw/status/2131072452797350077</link>
       <guid isPermaLink="true">https://x.com/tldraw/status/2131072452797350077</guid>
@@ -42,7 +58,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2130723453070463397</guid>
       <pubDate>Wed, 09 Dec 2026 17:57:12 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Mermaid shapes grow to fit their labels. Before, a long question in a decision diamond could spill out of its sides.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2130723437090164736/img/uhsbYwnkrJ2it4q6.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Mermaid shapes grow to fit their labels. Before, a long question in a decision diamond could spill out of its sides.</p>]]></description>
     </item>
     <item>
       <title>Mermaid diagrams now paste onto a board more cleanly. They also paste faster than before. Here’s what else</title>
@@ -50,7 +66,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2130723424142307747</guid>
       <pubDate>Wed, 09 Dec 2026 17:57:05 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Mermaid diagrams now paste onto a board more cleanly. They also paste faster than before.<br><br>Here’s what else shipped to https://tldraw.com this week.</p>]]></description>
+      <description><![CDATA[<p>Mermaid diagrams now paste onto a board more cleanly. They also paste faster than before.<br><br>Here’s what else shipped to https://tldraw.com this week.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2130723403690844160/img/zot3mMGjGnf21tSL.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Earlier this year, @steveruizok soft-launched tldraw office at @localfirstconf, describing it as a desktop app that can do</title>
@@ -122,7 +138,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2130005490729984446</guid>
       <pubDate>Mon, 07 Dec 2026 18:24:17 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>this format is actually really fun</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2130002161392041985/img/1uVO78Vy1vREW3pb.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>this format is actually really fun</p>]]></description>
     </item>
     <item>
       <title>Charts, traces, and query cards on @honeycombio&apos;s Canvas are custom shapes, all multiplayer and all as readable to</title>
@@ -146,7 +162,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2129596603908628923</guid>
       <pubDate>Sun, 06 Dec 2026 15:19:31 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>you guys like eduslop</p>]]></description>
+      <description><![CDATA[<p>you guys like eduslop</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2129596476518998017/img/W1GLpIP01pHZtXGT.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>*almost all</title>
@@ -795,22 +811,6 @@
       <pubDate>Mon, 26 Oct 2026 17:03:08 GMT</pubDate>
       <author>@tldraw</author>
       <description><![CDATA[<p>@anikrisn explores how this works in tldraw, from a single shape to nested frames to rotated selections:</p>]]></description>
-    </item>
-    <item>
-      <title>If you rotate a 100×50 rectangle by 45°, its bounding box grows to roughly 106×106. That might seem</title>
-      <link>https://x.com/tldraw/status/2114764768410230909</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2114764768410230909</guid>
-      <pubDate>Mon, 26 Oct 2026 17:03:05 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p>If you rotate a 100×50 rectangle by 45°, its bounding box grows to roughly 106×106.<br><br>That might seem wasteful, but it’s deliberate. Axis-aligned boxes can be checked for overlap with four comparisons. Rotated ones need the separating axis theorem and a lot more math.<br><br>tldraw lets</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2114764747145089024/img/cvRt-K3_DlMVxfxg.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>look at the examples</title>
-      <link>https://x.com/tldraw/status/2114751816168775721</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2114751816168775721</guid>
-      <pubDate>Mon, 26 Oct 2026 16:11:37 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p>look at the examples</p>]]></description>
     </item>
   </channel>
 </rss>
