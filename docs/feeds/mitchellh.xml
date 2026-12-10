@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>The biggest problem with the internet is when people forget that we&apos;re all people. Almost everyone is good</title>
+      <link>https://x.com/mitchellh/status/2131101169477210323</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2131101169477210323</guid>
+      <pubDate>Thu, 10 Dec 2026 18:58:07 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>The biggest problem with the internet is when people forget that we&apos;re all people. Almost everyone is good intentioned and nice. To this day, I reach out to haters (some are REALLY mean online) and just say &quot;hey, here&apos;s a phone number, let&apos;s just talk, get to know each other.&quot;</p><p><img src="https://pbs.twimg.com/media/HZMukTHW0AEgaEE?format=jpg&amp;name=360x360" alt=""></p><p><img src="https://pbs.twimg.com/media/HZMukTYXYAAnq4W?format=jpg&amp;name=360x360" alt=""></p><p><img src="https://pbs.twimg.com/media/HZMukTIXkAAqOz0?format=jpg&amp;name=360x360" alt=""></p><p><img src="https://pbs.twimg.com/media/HZMukTOW8AEU7sQ?format=jpg&amp;name=360x360" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>The next version of libghostty-vt gets support for the win32 input encoding spec (mode 9001). To validate, I</title>
       <link>https://x.com/mitchellh/status/2130801903730827466</link>
       <guid isPermaLink="true">https://x.com/mitchellh/status/2130801903730827466</guid>
@@ -90,7 +98,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2128542537535365125</guid>
       <pubDate>Thu, 03 Dec 2026 17:31:02 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128541293550993408/img/fsDnA03bDbq0zqkb.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p>]]></description>
     </item>
     <item>
       <title>Sometimes you need to look at the way things have been for decades and say &quot;let&apos;s change that.&quot;</title>
@@ -130,7 +138,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125713695233970521</guid>
       <pubDate>Wed, 25 Nov 2026 22:10:13 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125712417690910720/img/FXS_6AaTz9bpqGBV.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p>]]></description>
     </item>
     <item>
       <title>libghostty-vt 1.0.2 released: correct widths for skin tone emoji, insert/delete line (IL/DL) fixes, up to 1.8x faster scrolling</title>
@@ -146,7 +154,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125290821394276589</guid>
       <pubDate>Tue, 24 Nov 2026 18:09:52 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p>]]></description>
+      <description><![CDATA[<p>I&apos;ve seen Rob in Discord relentlessly improving terminal-browser in Rex! Note that some of his experience also resulted in finding issues in Rex as well (mainly performance issues in some of our Kitty graphics stack). It&apos;s been a good benchmark for us.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125271361215963136/img/MaCOCNjxyCuBDtcZ.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Some folks are shocked we&apos;re doing Windows (client) before Linux (client) for Rex. Note we will publicly ship</title>
@@ -803,14 +811,6 @@
       <pubDate>Mon, 24 Aug 2026 21:31:00 GMT</pubDate>
       <author>@mitchellh</author>
       <description><![CDATA[<p>Ghostty (and libghostty) now fully implement the Kitty clipboard protocol to allow apps to read/write non-textual data (like images!). Ghostty is the first to implement the full protocol outside Kitty. The biggest program to support this is probably Claude Code. Demo below.<br><br>This</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2092000584065036288/img/_1QaF0_tQWMqNoAB.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Part of the LLM-assisted work here is that Fable+Sol put together a test suite of over 400 cases</title>
-      <link>https://x.com/mitchellh/status/2090893729469268109</link>
-      <guid isPermaLink="true">https://x.com/mitchellh/status/2090893729469268109</guid>
-      <pubDate>Fri, 21 Aug 2026 20:08:06 GMT</pubDate>
-      <author>@mitchellh</author>
-      <description><![CDATA[<p>Part of the LLM-assisted work here is that Fable+Sol put together a test suite of over 400 cases that are bare shell scripts plus a harness that runs Kitty and Ghostty GUIs and captures their full pty stream AND screenshots (multiple, for animations).  <br><br>For the pty stream we</p>]]></description>
     </item>
   </channel>
 </rss>
