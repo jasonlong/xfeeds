@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>libghostty-vt 1.1 is out. The minor bump is due to the new APIs added to support win32 input</title>
+      <link>https://x.com/mitchellh/status/2131128286558531752</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2131128286558531752</guid>
+      <pubDate>Thu, 10 Dec 2026 20:45:52 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>libghostty-vt 1.1 is out. The minor bump is due to the new APIs added to support win32 input encoding. Otherwise, this is a nice, ABI compatible release with a handful of improvements and a dozen bug fixes. https://libghostty.tip.ghostty.org/vt/release-notes.html…</p>]]></description>
+    </item>
+    <item>
       <title>The biggest problem with the internet is when people forget that we&apos;re all people. Almost everyone is good</title>
       <link>https://x.com/mitchellh/status/2131101169477210323</link>
       <guid isPermaLink="true">https://x.com/mitchellh/status/2131101169477210323</guid>
@@ -803,14 +811,6 @@
       <pubDate>Mon, 24 Aug 2026 21:39:57 GMT</pubDate>
       <author>@mitchellh</author>
       <description><![CDATA[<p>@jarredsumner btw, sorry it took so long.</p>]]></description>
-    </item>
-    <item>
-      <title>Ghostty (and libghostty) now fully implement the Kitty clipboard protocol to allow apps to read/write non-textual data (like</title>
-      <link>https://x.com/mitchellh/status/2092001755055972800</link>
-      <guid isPermaLink="true">https://x.com/mitchellh/status/2092001755055972800</guid>
-      <pubDate>Mon, 24 Aug 2026 21:31:00 GMT</pubDate>
-      <author>@mitchellh</author>
-      <description><![CDATA[<p>Ghostty (and libghostty) now fully implement the Kitty clipboard protocol to allow apps to read/write non-textual data (like images!). Ghostty is the first to implement the full protocol outside Kitty. The biggest program to support this is probably Claude Code. Demo below.<br><br>This</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2092000584065036288/img/_1QaF0_tQWMqNoAB.jpg" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>

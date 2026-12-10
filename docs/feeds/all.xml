@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>libghostty-vt 1.1 is out. The minor bump is due to the new APIs added to support win32 input</title>
+      <link>https://x.com/mitchellh/status/2131128286558531752</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2131128286558531752</guid>
+      <pubDate>Thu, 10 Dec 2026 20:45:52 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>libghostty-vt 1.1 is out. The minor bump is due to the new APIs added to support win32 input encoding. Otherwise, this is a nice, ABI compatible release with a handful of improvements and a dozen bug fixes. https://libghostty.tip.ghostty.org/vt/release-notes.html…</p>]]></description>
+    </item>
+    <item>
       <title>Welcome aboard, @_pactto. Pactto gives teams a room for every project, where people and AI agents work together</title>
       <link>https://x.com/tldraw/status/2131102165141967212</link>
       <guid isPermaLink="true">https://x.com/tldraw/status/2131102165141967212</guid>
@@ -764,7 +772,7 @@
       <guid isPermaLink="true">https://x.com/tinkadoic/status/2128588124846727180</guid>
       <pubDate>Thu, 03 Dec 2026 20:32:10 GMT</pubDate>
       <author>@tinkadoic</author>
-      <description><![CDATA[<p>figgy 🤙 chat</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128554528928571393/img/xOTvnI7e_RFpNQsa.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>figgy 🤙 chat</p>]]></description>
     </item>
     <item>
       <title>Travess, who also designed this years cover, writes about his practice and how it relates to other creative</title>
@@ -788,7 +796,7 @@
       <guid isPermaLink="true">https://x.com/tinkadoic/status/2128557337942343969</guid>
       <pubDate>Thu, 03 Dec 2026 18:29:50 GMT</pubDate>
       <author>@tinkadoic</author>
-      <description><![CDATA[<p>this is my coworker now 🫠</p>]]></description>
+      <description><![CDATA[<p>this is my coworker now 🫠</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2031390781911740419/img/TccJliSH7g_iSCMQ.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>In case anyone forgot what original, creative, tasteful web design looked like, it looked like this. And it&apos;s</title>
@@ -1132,7 +1140,7 @@
       <guid isPermaLink="true">https://x.com/tinkadoic/status/2127888749912842368</guid>
       <pubDate>Tue, 01 Dec 2026 22:13:06 GMT</pubDate>
       <author>@tinkadoic</author>
-      <description><![CDATA[<p>Didn&apos;t think the Jony Square neighborhood could become even more exciting!</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2127798662881550336/img/z4guWNwLZ2PATQj4.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Didn&apos;t think the Jony Square neighborhood could become even more exciting!</p>]]></description>
     </item>
     <item>
       <title>Rasmus has been such a huge influence since the very beginning. A true polymath of the digital arts.</title>
@@ -1597,14 +1605,6 @@
       <pubDate>Thu, 26 Nov 2026 20:17:29 GMT</pubDate>
       <author>@mitchellh</author>
       <description><![CDATA[<p>Rex is live in the App Store. It requires a Rex Server running on another device so maybe a hint that a full public release is imminent… in the meantime enjoy the startup animation and screenshots. 😎 https://apps.apple.com/us/app/rex-by-superlogical/id6813649254…</p>]]></description>
-    </item>
-    <item>
-      <title>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</title>
-      <link>https://x.com/shadcn/status/2126032449582813307</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2126032449582813307</guid>
-      <pubDate>Thu, 26 Nov 2026 19:16:50 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>Alright, let&apos;s talk about shadcn/ui, Base UI and why we&apos;re building UI SDK.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2126030160692391936/img/pEzXLPmn24EKevBX.jpg" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
