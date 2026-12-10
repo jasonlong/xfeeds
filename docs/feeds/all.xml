@@ -7,6 +7,22 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>Media post</title>
+      <link>https://x.com/tinkadoic/status/2130920267807613029</link>
+      <guid isPermaLink="true">https://x.com/tinkadoic/status/2130920267807613029</guid>
+      <pubDate>Thu, 10 Dec 2026 06:59:17 GMT</pubDate>
+      <author>@tinkadoic</author>
+      <description><![CDATA[<p></p>]]></description>
+    </item>
+    <item>
+      <title>I see AI as a tool. When designers master that tool, they can expand their ability. That is</title>
+      <link>https://x.com/tinkadoic/status/2130920163323396313</link>
+      <guid isPermaLink="true">https://x.com/tinkadoic/status/2130920163323396313</guid>
+      <pubDate>Thu, 10 Dec 2026 06:58:52 GMT</pubDate>
+      <author>@tinkadoic</author>
+      <description><![CDATA[<p>I see AI as a tool. When designers master that tool, they can expand their ability. That is what happened with previous tools.<br>– @curiousoctopus in 2018</p>]]></description>
+    </item>
+    <item>
       <title>it&apos;s December at tldraw</title>
       <link>https://x.com/tldraw/status/2130897589956682009</link>
       <guid isPermaLink="true">https://x.com/tldraw/status/2130897589956682009</guid>
@@ -660,7 +676,7 @@
       <guid isPermaLink="true">https://x.com/tinkadoic/status/2128588124846727180</guid>
       <pubDate>Thu, 03 Dec 2026 20:32:10 GMT</pubDate>
       <author>@tinkadoic</author>
-      <description><![CDATA[<p>figgy 🤙 chat</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128554528928571393/img/xOTvnI7e_RFpNQsa.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>figgy 🤙 chat</p>]]></description>
     </item>
     <item>
       <title>Travess, who also designed this years cover, writes about his practice and how it relates to other creative</title>
@@ -684,7 +700,7 @@
       <guid isPermaLink="true">https://x.com/tinkadoic/status/2128557337942343969</guid>
       <pubDate>Thu, 03 Dec 2026 18:29:50 GMT</pubDate>
       <author>@tinkadoic</author>
-      <description><![CDATA[<p>this is my coworker now 🫠</p>]]></description>
+      <description><![CDATA[<p>this is my coworker now 🫠</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2031390781911740419/img/TccJliSH7g_iSCMQ.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>In case anyone forgot what original, creative, tasteful web design looked like, it looked like this. And it&apos;s</title>
@@ -1589,22 +1605,6 @@
       <pubDate>Thu, 26 Nov 2026 10:45:23 GMT</pubDate>
       <author>@tldraw</author>
       <description><![CDATA[<p>If code is &quot;free, ephemeral, malleable, discardable after single use,&quot; the question stops being about what to build and becomes about what to maintain. <br><br>Our thoughts on disposable software, and the throwaway tools we build on a canvas in tldraw office:</p>]]></description>
-    </item>
-    <item>
-      <title>OSC7577 is our new, open protocol that allows any app to tell the runtime (Rex, in our case)</title>
-      <link>https://x.com/almonk/status/2125858278999761161</link>
-      <guid isPermaLink="true">https://x.com/almonk/status/2125858278999761161</guid>
-      <pubDate>Thu, 26 Nov 2026 07:44:44 GMT</pubDate>
-      <author>@almonk</author>
-      <description><![CDATA[<p>OSC7577 is our new, open protocol that allows any app to tell the runtime (Rex, in our case) how to safely restart it. This has already been excellent, not just for agent TUIs, but also web servers, and personal apps.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125712417690910720/img/FXS_6AaTz9bpqGBV.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>oh in @uisdk you can make any popup responsive by using the presentation=auto prop. Popover on desktop and</title>
-      <link>https://x.com/shadcn/status/2125840476817269029</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2125840476817269029</guid>
-      <pubDate>Thu, 26 Nov 2026 06:34:00 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>oh in @uisdk you can make any popup responsive by using the presentation=auto prop. Popover on desktop and sheet on mobile.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125840302413852672/img/kHYTe0cQNfS3SXXo.jpg" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
