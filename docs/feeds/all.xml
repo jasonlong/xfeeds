@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>The next version of libghostty-vt gets support for the win32 input encoding spec (mode 9001). To validate, I</title>
+      <link>https://x.com/mitchellh/status/2130801903730827466</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2130801903730827466</guid>
+      <pubDate>Wed, 09 Dec 2026 23:08:56 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>The next version of libghostty-vt gets support for the win32 input encoding spec (mode 9001). To validate, I wrote up a harness that utilized a Win VM to send every possible key combo and recorded the results across terminals. <br><br>As background, ConPty (Windows) unconditionally</p>]]></description>
+    </item>
+    <item>
       <title>I found a Gem in my Pi! 🫶</title>
       <link>https://x.com/pidotdev/status/2130797961454239757</link>
       <guid isPermaLink="true">https://x.com/pidotdev/status/2130797961454239757</guid>
@@ -684,7 +692,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2128542537535365125</guid>
       <pubDate>Thu, 03 Dec 2026 17:31:02 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p>]]></description>
+      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128541293550993408/img/fsDnA03bDbq0zqkb.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>After 2 months of beta testing, today we&apos;re releasing Rex for everyone. No more waitlist. It&apos;s time. https://superlogical.com/rex</title>
@@ -1596,15 +1604,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125713695233970521</guid>
       <pubDate>Wed, 25 Nov 2026 22:10:13 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p>]]></description>
-    </item>
-    <item>
-      <title>Time to watch Project Hail Mary again.</title>
-      <link>https://x.com/shadcn/status/2125678858674262260</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2125678858674262260</guid>
-      <pubDate>Wed, 25 Nov 2026 19:51:47 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>Time to watch Project Hail Mary again.</p>]]></description>
+      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125712417690910720/img/FXS_6AaTz9bpqGBV.jpg" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
