@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>Whatever, dude</title>
+      <link>https://x.com/pidotdev/status/2130889573341241456</link>
+      <guid isPermaLink="true">https://x.com/pidotdev/status/2130889573341241456</guid>
+      <pubDate>Thu, 10 Dec 2026 04:57:18 GMT</pubDate>
+      <author>@pidotdev</author>
+      <description><![CDATA[<p>Whatever, dude</p>]]></description>
+    </item>
+    <item>
       <title>The next version of libghostty-vt gets support for the win32 input encoding spec (mode 9001). To validate, I</title>
       <link>https://x.com/mitchellh/status/2130801903730827466</link>
       <guid isPermaLink="true">https://x.com/mitchellh/status/2130801903730827466</guid>
@@ -1597,14 +1605,6 @@
       <pubDate>Thu, 26 Nov 2026 02:31:52 GMT</pubDate>
       <author>@karpathy</author>
       <description><![CDATA[<p>I asked Claude to populate a Civilization-style game map with real data from the US. Opus 5.5 downloaded and parse a ton of public data and 7 hours and 45K lines of code later... it works :)<br><br>- 31 real data sources including Census, BEA, BLS, EIA, NOAA, USGS, DoD, NPS, FAA, FEMA,</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125775560517570561/img/GDE8h47dSgwy5uSy.jpg" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>Rex can now resume your programs through a server restart! This is based on a brand new terminal</title>
-      <link>https://x.com/mitchellh/status/2125713695233970521</link>
-      <guid isPermaLink="true">https://x.com/mitchellh/status/2125713695233970521</guid>
-      <pubDate>Wed, 25 Nov 2026 22:10:13 GMT</pubDate>
-      <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125712417690910720/img/FXS_6AaTz9bpqGBV.jpg" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
