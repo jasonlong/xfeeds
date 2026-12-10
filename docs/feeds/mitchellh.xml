@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>We want to make sure you can adopt Rex at work. We&apos;ve published two important pages. First, a</title>
+      <link>https://x.com/mitchellh/status/2131154603278524585</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2131154603278524585</guid>
+      <pubDate>Thu, 10 Dec 2026 22:30:27 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>We want to make sure you can adopt Rex at work. <br><br>We&apos;ve published two important pages. First, a page detailing answers to the questions your IT, Security, or Procurement departments will have. Second, a page detailing Rex plus Post-Quantum Cryptography (PQC). <br><br>First, &quot;Adopt Rex</p>]]></description>
+    </item>
+    <item>
       <title>libghostty-vt 1.1 is out. The minor bump is due to the new APIs added to support win32 input</title>
       <link>https://x.com/mitchellh/status/2131128286558531752</link>
       <guid isPermaLink="true">https://x.com/mitchellh/status/2131128286558531752</guid>
@@ -803,14 +811,6 @@
       <pubDate>Tue, 25 Aug 2026 13:57:42 GMT</pubDate>
       <author>@mitchellh</author>
       <description><![CDATA[<p>OSC parsing in libghostty was our last non-SIMD optimized VT stream path. OSCs are usually small so it just never showed up on benchmarks. But now that we are potentially passing megabytes of data (Kitty clipboard), it got the SIMD treatment. 🫡</p><p><img src="https://pbs.twimg.com/media/HQkqMJZbEAA1UyG?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>@jarredsumner btw, sorry it took so long.</title>
-      <link>https://x.com/mitchellh/status/2092004007707648196</link>
-      <guid isPermaLink="true">https://x.com/mitchellh/status/2092004007707648196</guid>
-      <pubDate>Mon, 24 Aug 2026 21:39:57 GMT</pubDate>
-      <author>@mitchellh</author>
-      <description><![CDATA[<p>@jarredsumner btw, sorry it took so long.</p>]]></description>
     </item>
   </channel>
 </rss>
