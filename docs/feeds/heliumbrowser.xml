@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>hell froze over: helium just got support for DRM playback, on all platforms, with privacy in mind netflix,</title>
+      <link>https://x.com/heliumbrowser/status/2130935998674534461</link>
+      <guid isPermaLink="true">https://x.com/heliumbrowser/status/2130935998674534461</guid>
+      <pubDate>Thu, 10 Dec 2026 08:01:47 GMT</pubDate>
+      <author>@heliumbrowser</author>
+      <description><![CDATA[<p>hell froze over: helium just got support for DRM playback, on all platforms, with privacy in mind<br><br>netflix, spotify, apple tv, prime video, and hundreds of other streaming sites now work flawlessly in helium. update to the latest version of helium (0.23.1.1+) and enjoy!<br><br>as</p><p><img src="https://pbs.twimg.com/media/HZKalYIWwAAuBe9?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>we do know one thing: if you see this tweet, you probably want your browser to be fast,</title>
       <link>https://x.com/heliumbrowser/status/2129664938977190246</link>
       <guid isPermaLink="true">https://x.com/heliumbrowser/status/2129664938977190246</guid>
@@ -59,6 +67,14 @@
       <pubDate>Wed, 04 Nov 2026 10:50:03 GMT</pubDate>
       <author>@heliumbrowser</author>
       <description><![CDATA[<p>helium was one of top open source projects on github in 2026 :D</p><p><img src="https://pbs.twimg.com/media/HWRoRRBWIAAFGVx?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
+      <title>if any nerds follow our work on github, we’ve also been working on optimizing CI workflows, migrating to</title>
+      <link>https://x.com/heliumbrowser/status/2101027444178165831</link>
+      <guid isPermaLink="true">https://x.com/heliumbrowser/status/2101027444178165831</guid>
+      <pubDate>Fri, 18 Sep 2026 19:15:52 GMT</pubDate>
+      <author>@heliumbrowser</author>
+      <description><![CDATA[<p>if any nerds follow our work on github, we’ve also been working on optimizing CI workflows, migrating to siso, supporting RBE, and cleaning up building pipelines to reduce unnecessary extra maintenance, increase flexibility and modularity, and improve general readability. we also</p>]]></description>
     </item>
     <item>
       <title>recently new in the helium browser: - cname uncloaking in built-in ublock origin, enabled by default - important</title>
