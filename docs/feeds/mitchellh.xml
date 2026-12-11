@@ -114,7 +114,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2128542537535365125</guid>
       <pubDate>Thu, 03 Dec 2026 17:31:02 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p>]]></description>
+      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128541293550993408/img/fsDnA03bDbq0zqkb.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Sometimes you need to look at the way things have been for decades and say &quot;let&apos;s change that.&quot;</title>
@@ -154,7 +154,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125713695233970521</guid>
       <pubDate>Wed, 25 Nov 2026 22:10:13 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125712417690910720/img/FXS_6AaTz9bpqGBV.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p>]]></description>
     </item>
     <item>
       <title>libghostty-vt 1.0.2 released: correct widths for skin tone emoji, insert/delete line (IL/DL) fixes, up to 1.8x faster scrolling</title>
