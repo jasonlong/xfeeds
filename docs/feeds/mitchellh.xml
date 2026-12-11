@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>I’ve been getting asked a lot about HashiCorps ongoing issues. I don’t typically comment on anything HC related</title>
+      <link>https://x.com/mitchellh/status/2131409696053461387</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2131409696053461387</guid>
+      <pubDate>Fri, 11 Dec 2026 15:24:05 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>I’ve been getting asked a lot about HashiCorps ongoing issues. I don’t typically comment on anything HC related anymore but I think due to the overwhelming questions I’ve been getting asked and the extraneous circumstances this demands some statement.<br><br>First, this is terrible for</p>]]></description>
+    </item>
+    <item>
       <title>We want to make sure you can adopt Rex at work. We&apos;ve published two important pages. First, a</title>
       <link>https://x.com/mitchellh/status/2131154603278524585</link>
       <guid isPermaLink="true">https://x.com/mitchellh/status/2131154603278524585</guid>
@@ -114,7 +122,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2128542537535365125</guid>
       <pubDate>Thu, 03 Dec 2026 17:31:02 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p>]]></description>
+      <description><![CDATA[<p>Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://superlogical.com/rex</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128541293550993408/img/fsDnA03bDbq0zqkb.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Sometimes you need to look at the way things have been for decades and say &quot;let&apos;s change that.&quot;</title>
@@ -154,7 +162,7 @@
       <guid isPermaLink="true">https://x.com/mitchellh/status/2125713695233970521</guid>
       <pubDate>Wed, 25 Nov 2026 22:10:13 GMT</pubDate>
       <author>@mitchellh</author>
-      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p>]]></description>
+      <description><![CDATA[<p>Rex can now resume your programs through a server restart! This is based on a brand new terminal protocol we&apos;re also publishing today (OSC 7577) that we worked on in collaboration with @herdrdev with review from multiple terminal emulator and terminal program authors. Link:</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2125712417690910720/img/FXS_6AaTz9bpqGBV.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>libghostty-vt 1.0.2 released: correct widths for skin tone emoji, insert/delete line (IL/DL) fixes, up to 1.8x faster scrolling</title>
@@ -803,14 +811,6 @@
       <pubDate>Tue, 25 Aug 2026 19:01:04 GMT</pubDate>
       <author>@mitchellh</author>
       <description><![CDATA[<p>The Ghostty memory usage memes are dead with the upcoming 1.4 release, much to the dismay of internet trolls everywhere. ~10x less memory for a visible window. ~450x lower for a non-visible window. Very reasonable compared to other terminals with 10 tabs.<br><br>This was the result of</p><p><img src="https://pbs.twimg.com/media/HQluN0VaUAAEuDV?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HQlvi0xaIAA4Q9-?format=jpg&amp;name=small" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>OSC parsing in libghostty was our last non-SIMD optimized VT stream path. OSCs are usually small so it</title>
-      <link>https://x.com/mitchellh/status/2092250065582895509</link>
-      <guid isPermaLink="true">https://x.com/mitchellh/status/2092250065582895509</guid>
-      <pubDate>Tue, 25 Aug 2026 13:57:42 GMT</pubDate>
-      <author>@mitchellh</author>
-      <description><![CDATA[<p>OSC parsing in libghostty was our last non-SIMD optimized VT stream path. OSCs are usually small so it just never showed up on benchmarks. But now that we are potentially passing megabytes of data (Kitty clipboard), it got the SIMD treatment. 🫡</p><p><img src="https://pbs.twimg.com/media/HQkqMJZbEAA1UyG?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
