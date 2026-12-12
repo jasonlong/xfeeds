@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>GPT 6.3 was the first model to make a meaningful improvement to our bespoke high performance signals library.</title>
+      <link>https://x.com/tldraw/status/2131725835144921278</link>
+      <guid isPermaLink="true">https://x.com/tldraw/status/2131725835144921278</guid>
+      <pubDate>Sat, 12 Dec 2026 12:20:19 GMT</pubDate>
+      <author>@tldraw</author>
+      <description><![CDATA[<p>GPT 6.3 was the first model to make a meaningful improvement to our bespoke high performance signals library. This is pure algorithmic gain and affects nearly everything in tldraw</p><p><img src="https://pbs.twimg.com/media/HZVpWScWoAAe_OQ?format=jpg&amp;name=small" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>Features that would be a nightmare on the internet are okay on your computer and mostly okay on</title>
       <link>https://x.com/tldraw/status/2131433079919313121</link>
       <guid isPermaLink="true">https://x.com/tldraw/status/2131433079919313121</guid>
@@ -50,7 +58,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2131096691176853710</guid>
       <pubDate>Thu, 10 Dec 2026 18:40:19 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Thank you @kepano</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2130723403690844160/img/zot3mMGjGnf21tSL.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Thank you @kepano</p>]]></description>
     </item>
     <item>
       <title>at this point tldraw is basically just an sdk for creating infinite canvas apps used by large enterprises</title>
@@ -90,7 +98,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2130723453070463397</guid>
       <pubDate>Wed, 09 Dec 2026 17:57:12 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Mermaid shapes grow to fit their labels. Before, a long question in a decision diamond could spill out of its sides.</p>]]></description>
+      <description><![CDATA[<p>Mermaid shapes grow to fit their labels. Before, a long question in a decision diamond could spill out of its sides.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2130723437090164736/img/uhsbYwnkrJ2it4q6.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Mermaid diagrams now paste onto a board more cleanly. They also paste faster than before. Here’s what else</title>
@@ -98,7 +106,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2130723424142307747</guid>
       <pubDate>Wed, 09 Dec 2026 17:57:05 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>Mermaid diagrams now paste onto a board more cleanly. They also paste faster than before.<br><br>Here’s what else shipped to https://tldraw.com this week.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2130723403690844160/img/zot3mMGjGnf21tSL.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Mermaid diagrams now paste onto a board more cleanly. They also paste faster than before.<br><br>Here’s what else shipped to https://tldraw.com this week.</p>]]></description>
     </item>
     <item>
       <title>Earlier this year, @steveruizok soft-launched tldraw office at @localfirstconf, describing it as a desktop app that can do</title>
@@ -154,7 +162,7 @@
       <guid isPermaLink="true">https://x.com/tldraw/status/2130347446169633129</guid>
       <pubDate>Tue, 08 Dec 2026 17:03:05 GMT</pubDate>
       <author>@tldraw</author>
-      <description><![CDATA[<p>We made a loupe for tldraw office. You can drag it over any image on the canvas, and it reads off the hex values underneath.<br><br>You and your agents can make one too, on tldraw office. Once it&apos;s on your team&apos;s server, everyone gets it.</p>]]></description>
+      <description><![CDATA[<p>We made a loupe for tldraw office. You can drag it over any image on the canvas, and it reads off the hex values underneath.<br><br>You and your agents can make one too, on tldraw office. Once it&apos;s on your team&apos;s server, everyone gets it.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2130347428809519104/img/aafzXninElpIV0cT.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Every canvas app resizes, rotates and drags a selection, but almost none agree on where you have to</title>
@@ -803,14 +811,6 @@
       <pubDate>Thu, 29 Oct 2026 09:21:00 GMT</pubDate>
       <author>@tldraw</author>
       <description><![CDATA[<p>“A good creative tool doesn’t fight you, but it doesn’t give you everything you want either.”<br><br>@steveruizok on building good tools in service of creativity, sharing unfinished work, and why people thinking deeply about AI UX should probably read some fairy lore.</p>]]></description>
-    </item>
-    <item>
-      <title>We tweaked undo to be more precise. Among other fixes, you can double-click a frame’s corner or edge</title>
-      <link>https://x.com/tldraw/status/2115510721584968003</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2115510721584968003</guid>
-      <pubDate>Wed, 28 Oct 2026 18:27:14 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p>We tweaked undo to be more precise.<br><br>Among other fixes, you can double-click a frame’s corner or edge to fit it to its content, and undo will put it back exactly as you drew it. Before, that undo could delete the frame altogether.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2115510674784944128/img/YBxyVnT6Tp2C5b2Z.jpg" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
