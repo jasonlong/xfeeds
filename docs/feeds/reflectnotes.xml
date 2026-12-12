@@ -13,6 +13,22 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>What&apos;s new: • Check for and install updates directly from Settings (Desktop) • SSH Git remotes now use</title>
+      <link>https://x.com/reflectnotes/status/2131758541329576280</link>
+      <guid isPermaLink="true">https://x.com/reflectnotes/status/2131758541329576280</guid>
+      <pubDate>Sat, 12 Dec 2026 14:30:17 GMT</pubDate>
+      <author>@reflectnotes</author>
+      <description><![CDATA[<p>What&apos;s new:<br><br>• Check for and install updates directly from Settings (Desktop)<br>• SSH Git remotes now use your system SSH, so your SSH config, agent, and hardware keys work (macOS, Linux)<br>• Window title bar now matches your Reflect theme (Windows)</p>]]></description>
+    </item>
+    <item>
+      <title>Reflect v0.22.0 is out across macOS, Windows, Linux, and iOS. A focused release with better Git sync, smoother</title>
+      <link>https://x.com/reflectnotes/status/2131758529338089752</link>
+      <guid isPermaLink="true">https://x.com/reflectnotes/status/2131758529338089752</guid>
+      <pubDate>Sat, 12 Dec 2026 14:30:14 GMT</pubDate>
+      <author>@reflectnotes</author>
+      <description><![CDATA[<p>Reflect v0.22.0 is out across macOS, Windows, Linux, and iOS.<br><br>A focused release with better Git sync, smoother updates, and a handful of quality-of-life fixes. 🧵</p>]]></description>
+    </item>
+    <item>
       <title>Download for Mac / Windows / Linux / iOS: https://reflect.app/download</title>
       <link>https://x.com/reflectnotes/status/2128519394741633378</link>
       <guid isPermaLink="true">https://x.com/reflectnotes/status/2128519394741633378</guid>
@@ -114,7 +130,7 @@
       <guid isPermaLink="true">https://x.com/reflectnotes/status/1889353306541326540</guid>
       <pubDate>Tue, 11 Feb 2025 16:38:25 GMT</pubDate>
       <author>@reflectnotes</author>
-      <description><![CDATA[<p>🎙️ We’ve added an in-line voice transcriber to Reflect. It lets you transcribe text in real-time, anywhere in your notes.<br><br>Hit the Option key twice (or press Option + Space) to toggle the transcriber on and off. On Windows, use Alt instead of Option.</p>]]></description>
+      <description><![CDATA[<p>🎙️ We’ve added an in-line voice transcriber to Reflect. It lets you transcribe text in real-time, anywhere in your notes.<br><br>Hit the Option key twice (or press Option + Space) to toggle the transcriber on and off. On Windows, use Alt instead of Option.</p><p><img src="https://pbs.twimg.com/tweet_video_thumb/GjhUz6GaEAACXHu.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>We just switched our &quot;Chat with Notes&quot; feature to use Google&apos;s Gemini which has a much larger context</title>
