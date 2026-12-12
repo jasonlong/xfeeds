@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>Neovim was the first major existing project to look into libghostty seriously, many months before any tagged release.</title>
+      <link>https://x.com/mitchellh/status/2131872026248048926</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2131872026248048926</guid>
+      <pubDate>Sat, 12 Dec 2026 22:01:13 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>Neovim was the first major existing project to look into libghostty seriously, many months before any tagged release. They brought up dozens of issues with the Ghostty project that blocked their adoption. <br><br>We worked together to resolve those and made libghostty better for</p>]]></description>
+    </item>
+    <item>
       <title>Neovim terminal, now powered by libghostty!</title>
       <link>https://x.com/mitchellh/status/2131860509561606196</link>
       <guid isPermaLink="true">https://x.com/mitchellh/status/2131860509561606196</guid>
@@ -916,7 +924,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2128604614530641954</guid>
       <pubDate>Thu, 03 Dec 2026 21:37:42 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>I love this little QR code boi. The web animation apis are absolutely goated.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128604196110749697/img/pTMRKiWy0tyxjxI3.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>I love this little QR code boi. The web animation apis are absolutely goated.</p>]]></description>
     </item>
     <item>
       <title>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into</title>
@@ -924,7 +932,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2128604610914848771</guid>
       <pubDate>Thu, 03 Dec 2026 21:37:41 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into some of the cool things about it. First off, the blocks on the site resemble Rex blocks. Hold cmd and drag, and they move like them too...</p>]]></description>
+      <description><![CDATA[<p>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into some of the cool things about it. First off, the blocks on the site resemble Rex blocks. Hold cmd and drag, and they move like them too...</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128603994989768704/img/_64ZOZ2pHKD212Z2.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>Ok but I really want @bot x Rex integration rn</title>
@@ -1597,14 +1605,6 @@
       <pubDate>Sat, 28 Nov 2026 17:27:55 GMT</pubDate>
       <author>@almonk</author>
       <description><![CDATA[<p>this is my vibe for @superlogical winter onsite 2027</p><p><img src="https://pbs.twimg.com/media/HYOiCGBa8AA9ltv?format=jpg&amp;name=360x360" alt=""></p><p><img src="https://pbs.twimg.com/media/HYOiCGCbgAAnoDt?format=jpg&amp;name=360x360" alt=""></p><p><img src="https://pbs.twimg.com/media/HYOiCF9bMAA4OXr?format=jpg&amp;name=360x360" alt=""></p><p><img src="https://pbs.twimg.com/media/HYOiCF8bYAAFzSb?format=jpg&amp;name=360x360" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>The first thing people notice about Rex is how beautiful, robust and fast the UI is. The second</title>
-      <link>https://x.com/almonk/status/2126665373399601218</link>
-      <guid isPermaLink="true">https://x.com/almonk/status/2126665373399601218</guid>
-      <pubDate>Sat, 28 Nov 2026 13:11:51 GMT</pubDate>
-      <author>@almonk</author>
-      <description><![CDATA[<p>The first thing people notice about Rex is how beautiful, robust and fast the UI is. <br><br>The second thing is this:</p>]]></description>
     </item>
   </channel>
 </rss>
