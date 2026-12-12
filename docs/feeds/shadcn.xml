@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>It’s amazing that we can now build all sorts of animations, visual effects, and interactions with very little</title>
+      <link>https://x.com/shadcn/status/2131779314433814707</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2131779314433814707</guid>
+      <pubDate>Sat, 12 Dec 2026 15:52:49 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>It’s amazing that we can now build all sorts of animations, visual effects, and interactions with very little effort.<br><br>But not every website needs to be a showcase of what’s possible.<br><br>Just because your agent can doesn’t mean you should.</p>]]></description>
+    </item>
+    <item>
       <title>I’m OOO btw. Before I left, I made sure my agent can take over when I’m not here.</title>
       <link>https://x.com/shadcn/status/2131041669810401446</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2131041669810401446</guid>
@@ -122,7 +130,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128117452911362229</guid>
       <pubDate>Wed, 02 Dec 2026 13:21:53 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128117249017823232/img/avQm6GnNs3iSasYz.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>I remember how much code you&apos;d have to write to get something like this working properly a few months ago. Remember building an emoji picker and getting up, down left right to work for selection?<br><br>Now (and thanks to AI), it&apos;s a few @uisdk behaviors put together. And it&apos;s fully</p>]]></description>
     </item>
     <item>
       <title>I guess you can, using ui-sdk/web components and Html.customElement. I tried it. It works and quite well. But</title>
@@ -803,14 +811,6 @@
       <pubDate>Fri, 16 Oct 2026 21:34:59 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>Claude just gave me a sus answer. Asked it to go check. It came back, apologized for getting it wrong, then went back to its previous answer, struck through the incorrect paragraph, and added an [Edit: ...]<br>First time seeing this. Any other harnesses do this? retroactive edits?</p>]]></description>
-    </item>
-    <item>
-      <title>It&apos;s only been a year.</title>
-      <link>https://x.com/shadcn/status/2111142762036781368</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2111142762036781368</guid>
-      <pubDate>Fri, 16 Oct 2026 17:10:32 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>It&apos;s only been a year.</p><p><img src="https://pbs.twimg.com/media/G3ZimOMbUAA7qkE?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
