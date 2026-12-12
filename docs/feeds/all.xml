@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>if you&apos;re coming to Rex from tmux, this video is really all you need to migrate</title>
+      <link>https://x.com/almonk/status/2131823292763795839</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2131823292763795839</guid>
+      <pubDate>Sat, 12 Dec 2026 18:47:35 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p>if you&apos;re coming to Rex from tmux, this video is really all you need to migrate</p>]]></description>
+    </item>
+    <item>
       <title>It’s amazing that we can now build all sorts of animations, visual effects, and interactions with very little</title>
       <link>https://x.com/shadcn/status/2131779314433814707</link>
       <guid isPermaLink="true">https://x.com/shadcn/status/2131779314433814707</guid>
@@ -900,7 +908,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2128604614530641954</guid>
       <pubDate>Thu, 03 Dec 2026 21:37:42 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>I love this little QR code boi. The web animation apis are absolutely goated.</p>]]></description>
+      <description><![CDATA[<p>I love this little QR code boi. The web animation apis are absolutely goated.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128604196110749697/img/pTMRKiWy0tyxjxI3.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into</title>
@@ -908,7 +916,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2128604610914848771</guid>
       <pubDate>Thu, 03 Dec 2026 21:37:41 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into some of the cool things about it. First off, the blocks on the site resemble Rex blocks. Hold cmd and drag, and they move like them too...</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128603994989768704/img/_64ZOZ2pHKD212Z2.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into some of the cool things about it. First off, the blocks on the site resemble Rex blocks. Hold cmd and drag, and they move like them too...</p>]]></description>
     </item>
     <item>
       <title>Ok but I really want @bot x Rex integration rn</title>
@@ -1597,14 +1605,6 @@
       <pubDate>Sat, 28 Nov 2026 07:10:53 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>I&apos;d say I&apos;m at ~90% voice now and I just started earlier this year.</p>]]></description>
-    </item>
-    <item>
-      <title>And when we get WebMCP support in Claude, every artifact you generate can be operated by agents.</title>
-      <link>https://x.com/shadcn/status/2126422477551341657</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2126422477551341657</guid>
-      <pubDate>Fri, 27 Nov 2026 21:06:40 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>And when we get WebMCP support in Claude, every artifact you generate can be operated by agents.</p><p><img src="https://pbs.twimg.com/media/HYKHvLvXgAAN4cu?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
