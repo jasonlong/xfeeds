@@ -13,6 +13,14 @@
     </image>
     <ttl>120</ttl>
     <item>
+      <title>Neovim terminal, now powered by libghostty!</title>
+      <link>https://x.com/mitchellh/status/2131860509561606196</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2131860509561606196</guid>
+      <pubDate>Sat, 12 Dec 2026 21:15:28 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>Neovim terminal, now powered by libghostty!</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2131838753765294080/img/gLLS1eAWE25adzMv.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>I’ve been getting asked a lot about HashiCorps ongoing issues. I don’t typically comment on anything HC related</title>
       <link>https://x.com/mitchellh/status/2131409696053461387</link>
       <guid isPermaLink="true">https://x.com/mitchellh/status/2131409696053461387</guid>
@@ -803,14 +811,6 @@
       <pubDate>Thu, 27 Aug 2026 17:29:13 GMT</pubDate>
       <author>@mitchellh</author>
       <description><![CDATA[<p>Respect for anyone who objectively reassesses their priors. Also grateful because it’s genuinely hard to get diverse benchmark numbers across hardware and this was another good data point on a machine that isn’t typical for the maintainers we have. Ghostty is fast. ❤️</p><p><img src="https://pbs.twimg.com/media/HQvl2FEWIAAxPaW?format=jpg&amp;name=large" alt=""></p><p><img src="https://pbs.twimg.com/media/HQvoAPUWkAAcSAE?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HQvo4akXMAAVvVP?format=png&amp;name=360x360" alt=""></p>]]></description>
-    </item>
-    <item>
-      <title>The Ghostty memory usage memes are dead with the upcoming 1.4 release, much to the dismay of internet</title>
-      <link>https://x.com/mitchellh/status/2092326409071198210</link>
-      <guid isPermaLink="true">https://x.com/mitchellh/status/2092326409071198210</guid>
-      <pubDate>Tue, 25 Aug 2026 19:01:04 GMT</pubDate>
-      <author>@mitchellh</author>
-      <description><![CDATA[<p>The Ghostty memory usage memes are dead with the upcoming 1.4 release, much to the dismay of internet trolls everywhere. ~10x less memory for a visible window. ~450x lower for a non-visible window. Very reasonable compared to other terminals with 10 tabs.<br><br>This was the result of</p><p><img src="https://pbs.twimg.com/media/HQluN0VaUAAEuDV?format=jpg&amp;name=small" alt=""></p><p><img src="https://pbs.twimg.com/media/HQlvi0xaIAA4Q9-?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>

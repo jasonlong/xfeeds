@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>Neovim terminal, now powered by libghostty!</title>
+      <link>https://x.com/mitchellh/status/2131860509561606196</link>
+      <guid isPermaLink="true">https://x.com/mitchellh/status/2131860509561606196</guid>
+      <pubDate>Sat, 12 Dec 2026 21:15:28 GMT</pubDate>
+      <author>@mitchellh</author>
+      <description><![CDATA[<p>Neovim terminal, now powered by libghostty!</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2131838753765294080/img/gLLS1eAWE25adzMv.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>if you&apos;re coming to Rex from tmux, this video is really all you need to migrate</title>
       <link>https://x.com/almonk/status/2131823292763795839</link>
       <guid isPermaLink="true">https://x.com/almonk/status/2131823292763795839</guid>
@@ -1597,14 +1605,6 @@
       <pubDate>Sat, 28 Nov 2026 13:11:51 GMT</pubDate>
       <author>@almonk</author>
       <description><![CDATA[<p>The first thing people notice about Rex is how beautiful, robust and fast the UI is. <br><br>The second thing is this:</p>]]></description>
-    </item>
-    <item>
-      <title>I&apos;d say I&apos;m at ~90% voice now and I just started earlier this year.</title>
-      <link>https://x.com/shadcn/status/2126574535583687153</link>
-      <guid isPermaLink="true">https://x.com/shadcn/status/2126574535583687153</guid>
-      <pubDate>Sat, 28 Nov 2026 07:10:53 GMT</pubDate>
-      <author>@shadcn</author>
-      <description><![CDATA[<p>I&apos;d say I&apos;m at ~90% voice now and I just started earlier this year.</p>]]></description>
     </item>
   </channel>
 </rss>
