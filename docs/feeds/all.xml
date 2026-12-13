@@ -7,6 +7,14 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>The multiplexing will not stop until everything that can be multiplexed has been multiplexed</title>
+      <link>https://x.com/almonk/status/2132145303126171812</link>
+      <guid isPermaLink="true">https://x.com/almonk/status/2132145303126171812</guid>
+      <pubDate>Sun, 13 Dec 2026 16:07:08 GMT</pubDate>
+      <author>@almonk</author>
+      <description><![CDATA[<p>The multiplexing will not stop until everything that can be multiplexed has been multiplexed</p>]]></description>
+    </item>
+    <item>
       <title>was just at 日月潭 (sun moon lake) in taiwan 🇹🇼 made this on my way back with gpt-6.3</title>
       <link>https://x.com/ryolu_/status/2131953317786083708</link>
       <guid isPermaLink="true">https://x.com/ryolu_/status/2131953317786083708</guid>
@@ -940,7 +948,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2128604614530641954</guid>
       <pubDate>Thu, 03 Dec 2026 21:37:42 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>I love this little QR code boi. The web animation apis are absolutely goated.</p>]]></description>
+      <description><![CDATA[<p>I love this little QR code boi. The web animation apis are absolutely goated.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128604196110749697/img/pTMRKiWy0tyxjxI3.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into</title>
@@ -948,7 +956,7 @@
       <guid isPermaLink="true">https://x.com/almonk/status/2128604610914848771</guid>
       <pubDate>Thu, 03 Dec 2026 21:37:41 GMT</pubDate>
       <author>@almonk</author>
-      <description><![CDATA[<p>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into some of the cool things about it. First off, the blocks on the site resemble Rex blocks. Hold cmd and drag, and they move like them too...</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128603994989768704/img/_64ZOZ2pHKD212Z2.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>The https://superlogical.com/rex website has been a labour of love for me the last week. Let me delve into some of the cool things about it. First off, the blocks on the site resemble Rex blocks. Hold cmd and drag, and they move like them too...</p>]]></description>
     </item>
     <item>
       <title>Ok but I really want @bot x Rex integration rn</title>
@@ -1597,14 +1605,6 @@
       <pubDate>Sun, 29 Nov 2026 16:01:17 GMT</pubDate>
       <author>@almonk</author>
       <description><![CDATA[<p>damn wait maybe we’re hot and crazy</p>]]></description>
-    </item>
-    <item>
-      <title>officially crazy hot.</title>
-      <link>https://x.com/almonk/status/2127058496092884997</link>
-      <guid isPermaLink="true">https://x.com/almonk/status/2127058496092884997</guid>
-      <pubDate>Sun, 29 Nov 2026 15:13:58 GMT</pubDate>
-      <author>@almonk</author>
-      <description><![CDATA[<p>officially crazy hot.</p><p><img src="https://pbs.twimg.com/media/HYRDel2bQAAuwtA?format=jpg&amp;name=small" alt=""></p>]]></description>
     </item>
   </channel>
 </rss>
