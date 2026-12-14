@@ -7,6 +7,22 @@
     <atom:link href="https://jasonlong.github.io/xfeeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
     <ttl>120</ttl>
     <item>
+      <title>Alright. That’s cool.</title>
+      <link>https://x.com/shadcn/status/2132588948274950643</link>
+      <guid isPermaLink="true">https://x.com/shadcn/status/2132588948274950643</guid>
+      <pubDate>Mon, 14 Dec 2026 21:30:01 GMT</pubDate>
+      <author>@shadcn</author>
+      <description><![CDATA[<p>Alright. That’s cool.</p><p><img src="https://pbs.twimg.com/media/HZhJMW5W0AAMiv2.jpg" alt=""></p>]]></description>
+    </item>
+    <item>
+      <title>App icon and UI icon</title>
+      <link>https://x.com/avstorm/status/2132587613597163987</link>
+      <guid isPermaLink="true">https://x.com/avstorm/status/2132587613597163987</guid>
+      <pubDate>Mon, 14 Dec 2026 21:24:43 GMT</pubDate>
+      <author>@avstorm</author>
+      <description><![CDATA[<p>App icon and UI icon</p><p><img src="https://pbs.twimg.com/media/HZh4572XQAAgSTP?format=jpg&amp;name=360x360" alt=""></p><p><img src="https://pbs.twimg.com/media/HZh46thW4AAfPy3?format=png&amp;name=360x360" alt=""></p>]]></description>
+    </item>
+    <item>
       <title>https://openai.com/index/meet-skydive/…</title>
       <link>https://x.com/tinkadoic/status/2132557592719458653</link>
       <guid isPermaLink="true">https://x.com/tinkadoic/status/2132557592719458653</guid>
@@ -28,7 +44,7 @@
       <guid isPermaLink="true">https://x.com/avstorm/status/2132552542735274419</guid>
       <pubDate>Mon, 14 Dec 2026 19:05:21 GMT</pubDate>
       <author>@avstorm</author>
-      <description><![CDATA[<p>OpenAI has introduced Skydive<br><br>https://openai.com/index/meet-skydive/…</p>]]></description>
+      <description><![CDATA[<p>OpenAI has introduced Skydive<br><br>https://openai.com/index/meet-skydive/…</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2132552173879689216/img/Yc5MhIPgTNdWMvAC.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>This will be a fun one to dive into. See you at 11am</title>
@@ -412,7 +428,7 @@
       <guid isPermaLink="true">https://x.com/avstorm/status/2130948712478498914</guid>
       <pubDate>Thu, 10 Dec 2026 08:52:18 GMT</pubDate>
       <author>@avstorm</author>
-      <description><![CDATA[<p>Easter egg</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2130948579279753216/img/X4BzZ_YIL-o-s2fn.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>Easter egg</p>]]></description>
     </item>
     <item>
       <title>A new like animation is on its way</title>
@@ -1012,7 +1028,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128869004983030215</guid>
       <pubDate>Fri, 04 Dec 2026 15:08:17 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>If you&apos;re wondering why we&apos;re building @uisdk, why we&apos;re rethinking the primitives and why we rebuilt the component library layer, watch this clip from @mitchellh <br><br>&quot;No human interaction should be possible without that same interaction being computer-driveable...&quot;</p>]]></description>
+      <description><![CDATA[<p>If you&apos;re wondering why we&apos;re building @uisdk, why we&apos;re rethinking the primitives and why we rebuilt the component library layer, watch this clip from @mitchellh <br><br>&quot;No human interaction should be possible without that same interaction being computer-driveable...&quot;</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128866283194138624/img/R9F0u55dyA7iAstt.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>We&apos;ve long admired the team over at Good Systems - the creators of @GoodnotesApp - so we&apos;re very</title>
@@ -1228,7 +1244,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128482685714837748</guid>
       <pubDate>Thu, 03 Dec 2026 13:33:12 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>ui-sdk is now available as a base in shadcn/ui.</p>]]></description>
+      <description><![CDATA[<p>ui-sdk is now available as a base in shadcn/ui.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128482335523786752/img/pLXiTESN-q2ZNLC-.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>1) What This is built using UI SDK and then agents using the tools to operate the mixer</title>
@@ -1236,7 +1252,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128467563319267600</guid>
       <pubDate>Thu, 03 Dec 2026 12:33:06 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>1) What<br><br>This is built using UI SDK and then agents using the tools to operate the mixer 🤯<br><br>Insane demo.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128464217237757952/img/D6-fIEGXCLIwNM69.jpg" alt=""></p>]]></description>
+      <description><![CDATA[<p>1) What<br><br>This is built using UI SDK and then agents using the tools to operate the mixer 🤯<br><br>Insane demo.</p>]]></description>
     </item>
     <item>
       <title>me on yr timeline today, telling you to use Rex</title>
@@ -1324,7 +1340,7 @@
       <guid isPermaLink="true">https://x.com/shadcn/status/2128197253508870485</guid>
       <pubDate>Wed, 02 Dec 2026 18:38:59 GMT</pubDate>
       <author>@shadcn</author>
-      <description><![CDATA[<p>To help you better understand UI SDK behaviors and what you can build with them, we&apos;ve put together new docs. <br><br>One page per behavior: what it does, how to use it and 200+ examples you can try and your agent can reference.</p>]]></description>
+      <description><![CDATA[<p>To help you better understand UI SDK behaviors and what you can build with them, we&apos;ve put together new docs. <br><br>One page per behavior: what it does, how to use it and 200+ examples you can try and your agent can reference.</p><p><img src="https://pbs.twimg.com/amplify_video_thumb/2128196525863968768/img/wO92FGGkTMqoTam5.jpg" alt=""></p>]]></description>
     </item>
     <item>
       <title>pine, new agent harness by @0xca0a, using UI SDK 🔥</title>
@@ -1589,22 +1605,6 @@
       <pubDate>Mon, 30 Nov 2026 20:41:51 GMT</pubDate>
       <author>@shadcn</author>
       <description><![CDATA[<p>We just published UI SDK for @angular with 50+ components.<br><br>Try it and tell us what you think.</p>]]></description>
-    </item>
-    <item>
-      <title>the ultimate compliment ♥️</title>
-      <link>https://x.com/AREdotNA/status/2127453118308728999</link>
-      <guid isPermaLink="true">https://x.com/AREdotNA/status/2127453118308728999</guid>
-      <pubDate>Mon, 30 Nov 2026 17:22:04 GMT</pubDate>
-      <author>@AREdotNA</author>
-      <description><![CDATA[<p>the ultimate compliment  ♥️</p>]]></description>
-    </item>
-    <item>
-      <title>.@Vidsy makes video ads for enterprise brands such as Amazon, PepsiCo, and Unilever. They used to wait a</title>
-      <link>https://x.com/tldraw/status/2127448069952373130</link>
-      <guid isPermaLink="true">https://x.com/tldraw/status/2127448069952373130</guid>
-      <pubDate>Mon, 30 Nov 2026 17:02:00 GMT</pubDate>
-      <author>@tldraw</author>
-      <description><![CDATA[<p>.@Vidsy makes video ads for enterprise brands such as Amazon, PepsiCo, and Unilever.<br><br>They used to wait a week or more to find out what a meticulously planned video would look like once it was made. Now, they get a strong steer in about three minutes, using a tool built on the</p>]]></description>
     </item>
   </channel>
 </rss>
